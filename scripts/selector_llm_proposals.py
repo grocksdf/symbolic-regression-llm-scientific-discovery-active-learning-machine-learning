@@ -3,13 +3,19 @@ from dataclasses import asdict
 import json
 from pathlib import Path
 
+from hypothesis_mvp.data.roles import DataRole, RoleDataset
 from hypothesis_mvp.discovery.equation_runtime import EquationRuntime
 from hypothesis_mvp.discovery.proposal_runtime import ProposalRuntime, ProviderSettings, ProviderRoute
 from hypothesis_mvp.discovery.region_site_attribution import digest
 from hypothesis_mvp.discovery.structural_plan_pool import StructuralPlan
+from hypothesis_mvp.discovery.bank_search_feedback import (
+    BankSearchFeedback, validate_feedback_source, validate_bank_prompt_feedback,
+)
 from scripts.provider_transport_preflight import _key
 from scripts.run_regional_structural_matrix import write
 
+
+CONTEXT_CONTRACT = 'selector-bank-context-generation-v1'
 
 SYSTEM = ('Return one JSON object with candidates: an array of exactly four objects '
           'with equation (complete RHS), parent_index (integer) and rationale (string). '
@@ -20,8 +26,52 @@ SYSTEM = ('Return one JSON object with candidates: an array of exactly four obje
           'Different formulas should express different structural hypotheses.')
 
 
-def generate(freeze, shared, fit, regions, output):
+def generation_feedback_packet(freeze, fit, *, feedback=None,
+                               expected_bank_identity=None, forbidden_row_ids=()):
+    """Validate generation-side evidence before transport, with an explicit opt-in.
+
+    The blind/local comparison shares the same inventory and grammar. Local is
+    a fitting-side descriptive cue, not evidence for admission or AST utility.
+    Legacy freezes remain byte-for-byte prompt compatible.
+    """
+    contract = freeze.get('proposal_context_contract', 'legacy')
+    mode = freeze.get('proposal_context_mode', 'legacy')
+    if contract == 'legacy':
+        if mode != 'legacy' or feedback is not None:
+            raise ValueError('legacy generation cannot acquire new feedback')
+        return None
+    if contract != CONTEXT_CONTRACT or mode not in {'blind', 'local'}:
+        raise ValueError('unknown explicit generation context contract')
+    if not isinstance(feedback, BankSearchFeedback):
+        raise ValueError('generation needs frozen BankSearchFeedback')
+    if not isinstance(fit, RoleDataset) or fit.role is not DataRole.DEVELOPMENT:
+        raise ValueError('generation diagnostics require the typed development fitting role')
+    if not expected_bank_identity or feedback.bank_identity != expected_bank_identity:
+        raise ValueError('generation feedback Bank identity mismatch')
+    if (not forbidden_row_ids or any(not isinstance(v,str) or not v for v in forbidden_row_ids)
+            or set(feedback.search_row_ids).intersection(forbidden_row_ids)):
+        raise ValueError('generation feedback overlaps independent roles')
+    validate_feedback_source(feedback, fit.X, fit.y)
+    packet = feedback.prompt_payload('blind' if mode == 'blind' else 'bank',
+                                     diagnostic_scope='none' if mode == 'blind' else 'local')
+    validate_bank_prompt_feedback(packet)
+    return packet
+
+
+def generate(freeze, shared, fit, regions, output, *, feedback=None,
+             expected_bank_identity=None, forbidden_row_ids=()):
+    packet = generation_feedback_packet(
+        freeze, fit, feedback=feedback, expected_bank_identity=expected_bank_identity,
+        forbidden_row_ids=forbidden_row_ids)
     output=Path(output); output.mkdir(parents=True,exist_ok=False)
+    if packet is not None:
+        write(output/'GENERATION_CONTEXT_FROZEN.json', {
+            'contract': CONTEXT_CONTRACT, 'mode': freeze['proposal_context_mode'],
+            'bank_identity': expected_bank_identity, 'feedback_identity': feedback.identity,
+            'source_data_identity': feedback.search_data_identity,
+            'search_row_ids': feedback.search_row_ids, 'packet': packet,
+            'independent_responses_used': False,
+            'claim_boundary': 'Fitting-side generation cue; no posterior authority or efficacy claim.'})
     settings=ProviderSettings(routes=(ProviderRoute(base_url=freeze['provider_url'],model=freeze['provider_model'],
         api_key=_key(Path(freeze['provider_env']))),),attempts=1,max_tokens=4096,
         thinking_type=freeze['thinking_type'],reasoning_effort=freeze['reasoning_effort'])
@@ -38,6 +88,10 @@ def generate(freeze, shared, fit, regions, output):
                      {'x':fit.X[i].tolist(),'y':float(fit.y[i])} for i in indices],
                  'previous_equations':[p.expression for p in plans],
                  'allowed_parent_indices':list(range(len(parents)))}
+        if packet is not None:
+            payload['contract'] = CONTEXT_CONTRACT
+            # JSON copy prevents a provider adapter from mutating later requests.
+            payload['bank_predictive_search_feedback'] = json.loads(json.dumps(packet, allow_nan=False))
         write(output/f'REQUEST_{call:02d}.json',{'system':SYSTEM,'payload':payload})
         raw,telemetry=runtime.complete_json(system_message=SYSTEM,payload=payload)
         write(output/f'RESPONSE_{call:02d}.json',{'raw':raw,'telemetry':telemetry})

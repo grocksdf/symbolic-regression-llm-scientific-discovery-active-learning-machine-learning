@@ -10,7 +10,7 @@ from hypothesis_mvp.data.roles import DataRole, RoleDataset, AcquisitionCovariat
 from hypothesis_mvp.discovery.predictive_bank_expansion import ExpansionDesign
 from hypothesis_mvp.discovery.proposal_runtime import ProposalBatch, ProposalCandidate
 from hypothesis_mvp.discovery.structural_plan_pool import StructuralPlan, plans_from_proposal_batch
-from scripts.predictive_plan_search import CONTRACT, MODES, run_predictive_plan_comparison
+from scripts.predictive_plan_search import CONTRACT, PRIMARY_ONLY_CONTRACT, MODES, run_predictive_plan_comparison
 
 
 def setup():
@@ -39,8 +39,9 @@ def setup():
     return kw, ids, data
 
 
-def execute(root, report_shift=0, admission_shift=0):
+def execute(root, report_shift=0, admission_shift=0, contract=CONTRACT):
     kw, ids, data = setup()
+    kw["implementation_contract"] = contract
     def calibration():
         assert (root/"GENERATION_FROZEN.json").exists()
         return ids["cal"], data(.05)
@@ -107,3 +108,82 @@ def test_negative_rewards_are_not_clamped_or_screened_before_independent_admissi
         scored = [s["outcome"] for r in g["records"] for s in r["slots"] if s["outcome"]["status"]=="scored"]
         assert scored and len(g["candidates"]) == len(scored)
         assert all(o["fold_gains"]==[-.5,-.2] for o in scored)
+
+
+@pytest.mark.parametrize("contract", [CONTRACT, PRIMARY_ONLY_CONTRACT])
+def test_high_reward_control_is_training_only_under_explicit_contract(monkeypatch, tmp_path, contract):
+    import scripts.predictive_plan_search as module
+    calls = []
+    def scored(self, expression):
+        calls.append(expression)
+        # Every second score is the random control; high reward must not grant
+        # an independent eligibility exception under primary-only allocation.
+        value = 1000. if len(calls) % 2 == 0 else -.5
+        return value, value
+    monkeypatch.setattr(module.DirectCrossfitBankScorer, "crossfit_gain", scored)
+    kw, ids, data = setup()
+    kw.update(implementation_contract=contract, blocks_per_arm=1, proposal_audits=[],
+              plans=tuple(StructuralPlan(e, "x0", "upper", "complete_edit", "program", f"v{i}")
+                          for i,e in enumerate(("x0**2", "x1**2", "sin(x0)", "exp(x0)"))))
+    root = tmp_path / "run"
+    events = []
+    def reader(role, offset, required):
+        def read():
+            assert all((root / f).exists() for f in required)
+            events.append(role)
+            return ids[role], data(offset)
+        return read
+    run_predictive_plan_comparison(**kw, output_root=root,
+        read_calibration=reader("cal", .05, ["GENERATION_FROZEN.json"]),
+        read_admission=reader("adm", .06, [f"{m}_CALIBRATION_FROZEN.json" for m in MODES]),
+        read_reporting=reader("report", .07, [f"{m}_ADMISSION_FROZEN.json" for m in MODES]))
+    assert events == ["cal", "adm", "report"]
+    pool = json.loads((root/"PROPOSAL_POOL_FROZEN.json").read_text())
+    expressions = {r["plan_id"]:r["plan"]["expression"] for r in pool["rows"]}
+    generations = [json.loads((root/f"{m}_GENERATION.json").read_text()) for m in MODES]
+    assert generations[0]["initial_policy"] == generations[1]["initial_policy"]
+    assert all(g["initial_policy"]["observation_count"] == 0 for g in generations)
+    for g in generations:
+        primary, control = g["records"][0]["slots"]
+        assert primary["outcome"]["fold_gains"] == [-.5, -.5]
+        assert control["outcome"]["fold_gains"] == [1000., 1000.]
+        assert g["policy"]["observations"][0]["contrast_mean"] == -1000.5
+        bank = {r["expression"] for r in g["candidates"]}
+        assert expressions[primary["plan_id"]] in bank
+        assert (expressions[control["plan_id"]] in bank) == (contract == CONTRACT)
+        assert control["entered_candidate_bank"] == (contract == CONTRACT)
+        assert g["executed_slots"] == 2
+        assert g["cost_by_role"]["primary"]["slots"] == g["cost_by_role"]["control"]["slots"] == 1
+        for name in ("density_evaluations", "optimizer_fits", "model_fits"):
+            assert g["scorer_setup_cost"][name] + sum(cost[name] for cost in g["cost_by_role"].values()) == g[name]
+
+
+def test_primary_only_sealed_roles_cannot_change_selection(tmp_path):
+    execute(tmp_path/"one", contract=PRIMARY_ONLY_CONTRACT)
+    execute(tmp_path/"two", report_shift=100, admission_shift=-100, contract=PRIMARY_ONLY_CONTRACT)
+    for mode in MODES:
+        assert (tmp_path/"one"/f"{mode}_GENERATION.json").read_bytes() == (tmp_path/"two"/f"{mode}_GENERATION.json").read_bytes()
+
+
+def test_contract_changes_scoring_identity(tmp_path):
+    execute(tmp_path/"legacy")
+    execute(tmp_path/"primary", contract=PRIMARY_ONLY_CONTRACT)
+    read = lambda p: json.loads(p.read_text())
+    old = read(tmp_path/"legacy"/"random_GENERATION.json")
+    new = read(tmp_path/"primary"/"random_GENERATION.json")
+    assert old["policy"]["scoring_identity"] != new["policy"]["scoring_identity"]
+    assert old["pool_identity"] == new["pool_identity"]
+
+
+def test_expected_pool_mismatch_precedes_scoring_and_sealed_reads(monkeypatch, tmp_path):
+    import scripts.predictive_plan_search as module
+    def closed(*a, **kw): pytest.fail("score/independent role accessed on pool mismatch")
+    monkeypatch.setattr(module.DirectCrossfitBankScorer, "crossfit_gain", closed)
+    kw, _, _ = setup()
+    root=tmp_path/"bad-pool"
+    with pytest.raises(ValueError,match="pool identity mismatch before selection"):
+        module.run_predictive_plan_comparison(**kw, expected_pool_identity="wrong",
+            output_root=root,read_calibration=closed,read_admission=closed,read_reporting=closed)
+    assert not (root/"PROPOSAL_POOL_FROZEN.json").exists()
+    assert not (root/"GENERATION_FROZEN.json").exists()
+    assert json.loads((root/"FAILURE.json").read_text())["stage"]=="pool"

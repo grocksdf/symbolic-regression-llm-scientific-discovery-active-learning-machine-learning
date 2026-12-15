@@ -54,3 +54,72 @@ def test_bad_parent_rejects_candidate_without_remapping_or_aborting_batch(monkey
     assert len(plans)==8
     frozen=json.loads((tmp_path/'partial'/'COLLECTION_FROZEN.json').read_text())
     assert len(frozen['rejections'])==24 and len(audits)==8
+
+
+def _generation_fixture():
+    from hypothesis_mvp.data.roles import DataRole, RoleDataset
+    from hypothesis_mvp.discovery.bank_search_feedback import feedback_from_posterior
+    from hypothesis_mvp.discovery.pcpi_adapter import freeze_expanded_formula_model, EXPANDED_FORMULA_POLICY
+    from hypothesis_mvp.pcpi.reference import NormalInverseGammaPrior
+    x=np.linspace(-1.,1.,24)[:,None]
+    fit=RoleDataset(DataRole.DEVELOPMENT,x,1.+x[:,0]+.2*x[:,0]**2)
+    rows=[{'expression':'x0','source':'fixture'}]
+    model=freeze_expanded_formula_model(rows,n_features=1,prior=NormalInverseGammaPrior(),
+        exploration_identity=module.digest('correctness-fixture'),coefficient_policy=EXPANDED_FORMULA_POLICY,minimum_supports=1)
+    engine=model.engine(model.stable_hash)
+    feedback=feedback_from_posterior(engine,engine.fit_batch(fit.X,fit.y),fit,
+        search_row_ids=tuple(f'fit-{i}' for i in range(len(x))),forbidden_row_ids=('sealed-0',),
+        bank_identity=model.stable_hash,include_bank_inventory=True,diagnostic_axes=(0,))
+    return fit,rows,feedback
+
+
+def test_local_is_in_every_request_before_generation_and_blind_shares_inventory(monkeypatch,tmp_path):
+    fit,rows,feedback=_generation_fixture()
+    monkeypatch.setattr(module,'_key',lambda p:'not-a-real-key')
+    calls=[]
+    def complete(*args,**kwargs):
+        payload=kwargs['payload'];calls.append(payload)
+        assert payload['bank_predictive_search_feedback']['diagnostic_scope']=='local'
+        assert (tmp_path/'local'/'GENERATION_CONTEXT_FROZEN.json').exists()
+        return {'candidates':[{'equation':'x0','parent_index':0,'rationale':'fixture'} for _ in range(4)]}, {
+            'provider_outcomes':[{'provider_http_status':200}]}
+    monkeypatch.setattr(module.ProposalRuntime,'complete_json',complete)
+    freeze={'provider_url':'https://example.test/v1','provider_model':'test','provider_env':'unused',
+            'thinking_type':'enabled','reasoning_effort':'low','proposal_context_contract':module.CONTEXT_CONTRACT,
+            'proposal_context_mode':'local'}
+    args={'feedback':feedback,'expected_bank_identity':feedback.bank_identity,'forbidden_row_ids':('sealed-0',)}
+    module.generate(freeze,{'E0_rows':rows},fit,[{'id':'r'}],tmp_path/'local',**args)
+    assert len(calls)==8
+    local=calls[0]['bank_predictive_search_feedback']
+    blind=module.generation_feedback_packet({**freeze,'proposal_context_mode':'blind'},fit,**args)
+    assert local['regions'] and local['global_summary'] is None
+    assert blind['regions']==[] and blind['global_summary'] is None
+    assert local['bank_inventory']==blind['bank_inventory']
+    assert local['bank_inventory_identity']==blind['bank_inventory_identity']
+    assert all(c['allowed_parent_indices']==[0] for c in calls)
+
+
+@pytest.mark.parametrize('defect',['rows','bank','overlap','contract','role'])
+def test_bad_generation_context_rejected_before_credentials_or_transport(defect,monkeypatch,tmp_path):
+    fit,rows,feedback=_generation_fixture()
+    freeze={'proposal_context_contract':module.CONTEXT_CONTRACT,'proposal_context_mode':'local'}
+    args={'feedback':feedback,'expected_bank_identity':feedback.bank_identity,'forbidden_row_ids':('sealed-0',)}
+    if defect=='rows': fit=SimpleNamespace(X=fit.X,y=fit.y+1.)
+    elif defect=='role':
+        from hypothesis_mvp.data.roles import DataRole, RoleDataset
+        fit=RoleDataset(DataRole.VALIDATION,fit.X,fit.y)
+    elif defect=='bank': args['expected_bank_identity']='wrong-bank'
+    elif defect=='overlap': args['forbidden_row_ids']=('fit-0',)
+    else: freeze['proposal_context_contract']='unregistered'
+    def forbidden(*args,**kwargs): raise AssertionError('provider/credential accessed')
+    monkeypatch.setattr(module,'_key',forbidden)
+    monkeypatch.setattr(module.ProposalRuntime,'complete_json',forbidden)
+    with pytest.raises(ValueError):
+        module.generate(freeze,{'E0_rows':rows},fit,[{'id':'r'}],tmp_path/'bad',**args)
+    assert not (tmp_path/'bad').exists()
+
+
+def test_legacy_cannot_silently_receive_feedback():
+    fit,_,feedback=_generation_fixture()
+    with pytest.raises(ValueError,match='legacy generation'):
+        module.generation_feedback_packet({},fit,feedback=feedback)

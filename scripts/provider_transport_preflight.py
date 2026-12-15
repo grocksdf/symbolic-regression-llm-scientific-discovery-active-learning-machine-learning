@@ -6,6 +6,7 @@ The tool never prints the token or a raw provider error body.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import time
@@ -66,6 +67,7 @@ def main(argv=None):
     if args.reasoning_effort:
         payload["reasoning_effort"] = args.reasoning_effort
     data = json.dumps(payload, ensure_ascii=True).encode("utf-8")
+    credential_identity = hashlib.sha256(args.provider_env.read_bytes()).hexdigest()
     request = Request(endpoint, data=data, method="POST", headers={
         "Authorization": "Bearer " + _key(args.provider_env),
         "Content-Type": "application/json"})
@@ -100,7 +102,11 @@ def main(argv=None):
         and isinstance(choices, list) and len(choices) == 1
         and isinstance(completion, dict)
         and completion == {"ok": True})
+    credential_unchanged = hashlib.sha256(args.provider_env.read_bytes()).hexdigest() == credential_identity
+    contract_valid = contract_valid and credential_unchanged
     result = {"schema": "response-free-provider-transport-preflight-v2",
+              "provider_env_sha256": credential_identity,
+              "credential_file_unchanged": credential_unchanged,
               "base_url": args.base_url.rstrip("/"),
               "model": args.model,
               "provider_env_path": str(args.provider_env.resolve()),
