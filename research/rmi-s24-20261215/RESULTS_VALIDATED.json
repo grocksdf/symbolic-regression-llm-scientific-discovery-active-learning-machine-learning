@@ -1,0 +1,351 @@
+{
+  "tasks": 240,
+  "summary": {
+    "A": {
+      "top": {
+        "NO_HIT": 191,
+        "UNKNOWN": 38,
+        "HIT": 11
+      },
+      "pool": {
+        "NO_HIT": 185,
+        "UNKNOWN": 38,
+        "HIT": 17
+      },
+      "status": {
+        "SELECTED": 240
+      },
+      "top_exact": 0,
+      "added_hit": 0,
+      "added_hit_resolved": 0,
+      "common_cpu_hit": 0,
+      "new_count": 0,
+      "mean_selection_mse": 2.2318505475155486,
+      "incremental_cpu": 0,
+      "counts": {}
+    },
+    "G0": {
+      "top": {
+        "NO_HIT": 191,
+        "UNKNOWN": 38,
+        "HIT": 11
+      },
+      "pool": {
+        "NO_HIT": 185,
+        "UNKNOWN": 38,
+        "HIT": 17
+      },
+      "status": {
+        "COMPLETE": 240
+      },
+      "top_exact": 0,
+      "added_hit": 0,
+      "added_hit_resolved": 0,
+      "common_cpu_hit": 0,
+      "new_count": 6698,
+      "mean_selection_mse": 2.2318505475155486,
+      "incremental_cpu": 25.5625,
+      "counts": {
+        "PROBE_REJECT": 2,
+        "designs": 244782,
+        "LOCAL_DIRECTION_UNRESOLVED": 1471,
+        "svd": 119032,
+        "ast_attempts": 101758
+      }
+    },
+    "G1": {
+      "top": {
+        "NO_HIT": 191,
+        "UNKNOWN": 38,
+        "HIT": 11
+      },
+      "pool": {
+        "NO_HIT": 185,
+        "UNKNOWN": 38,
+        "HIT": 17
+      },
+      "status": {
+        "COMPLETE": 240
+      },
+      "top_exact": 0,
+      "added_hit": 0,
+      "added_hit_resolved": 0,
+      "common_cpu_hit": 0,
+      "new_count": 6688,
+      "mean_selection_mse": 2.229473032703868,
+      "incremental_cpu": 30.421875,
+      "counts": {
+        "STRICTLY_POSITIVE_LOG_ARGUMENT": 1317,
+        "PROBE_REJECT": 274,
+        "svd": 117584,
+        "NONZERO_BASE_FOR_NONPOSITIVE_POWER": 866,
+        "NONZERO_DENOMINATOR": 3498,
+        "NOT_PROVEN": 7135,
+        "designs": 241553,
+        "FIT_REJECT": 30,
+        "POSITIVE_BASE_OR_NONNEGATIVE_BASE_WITH_POSITIVE_EXPONENT": 641,
+        "LOCAL_DIRECTION_UNRESOLVED": 9684,
+        "NONNEGATIVE_SQRT_ARGUMENT": 1024,
+        "ast_attempts": 109669
+      }
+    },
+    "G2": {
+      "top": {
+        "NO_HIT": 191,
+        "UNKNOWN": 38,
+        "HIT": 11
+      },
+      "pool": {
+        "NO_HIT": 185,
+        "UNKNOWN": 38,
+        "HIT": 17
+      },
+      "status": {
+        "COMPLETE": 237,
+        "BUDGET_EXHAUSTED:optimizer": 3
+      },
+      "top_exact": 0,
+      "added_hit": 0,
+      "added_hit_resolved": 0,
+      "common_cpu_hit": 0,
+      "new_count": 6683,
+      "mean_selection_mse": 2.229473032491971,
+      "incremental_cpu": 51.75,
+      "counts": {
+        "objective_calls": 79274,
+        "numeric_or_rank": 90,
+        "STRICTLY_POSITIVE_LOG_ARGUMENT": 1358,
+        "PROBE_REJECT": 281,
+        "svd": 190911,
+        "NONZERO_BASE_FOR_NONPOSITIVE_POWER": 860,
+        "NONZERO_DENOMINATOR": 3522,
+        "optimizer": 11790,
+        "NOT_PROVEN": 7224,
+        "bounds": 0,
+        "designs": 314816,
+        "FIT_REJECT": 30,
+        "POSITIVE_BASE_OR_NONNEGATIVE_BASE_WITH_POSITIVE_EXPONENT": 658,
+        "LOCAL_DIRECTION_UNRESOLVED": 8505,
+        "NONNEGATIVE_SQRT_ARGUMENT": 1040,
+        "ast_attempts": 183099,
+        "domain": 0
+      }
+    },
+    "G3": {
+      "top": {
+        "NO_HIT": 191,
+        "UNKNOWN": 38,
+        "HIT": 11
+      },
+      "pool": {
+        "NO_HIT": 185,
+        "UNKNOWN": 38,
+        "HIT": 17
+      },
+      "status": {
+        "COMPLETE": 238,
+        "BUDGET_EXHAUSTED:optimizer": 2
+      },
+      "top_exact": 0,
+      "added_hit": 0,
+      "added_hit_resolved": 0,
+      "common_cpu_hit": 0,
+      "new_count": 6686,
+      "mean_selection_mse": 2.228887569170829,
+      "incremental_cpu": 51.953125,
+      "counts": {
+        "objective_calls": 82870,
+        "numeric_or_rank": 94,
+        "STRICTLY_POSITIVE_LOG_ARGUMENT": 1378,
+        "PROBE_REJECT": 282,
+        "svd": 194291,
+        "NONZERO_BASE_FOR_NONPOSITIVE_POWER": 864,
+        "NONZERO_DENOMINATOR": 3479,
+        "optimizer": 12228,
+        "NOT_PROVEN": 7214,
+        "bounds": 0,
+        "designs": 318201,
+        "FIT_REJECT": 30,
+        "POSITIVE_BASE_OR_NONNEGATIVE_BASE_WITH_POSITIVE_EXPONENT": 642,
+        "LOCAL_DIRECTION_UNRESOLVED": 8606,
+        "NONNEGATIVE_SQRT_ARGUMENT": 1056,
+        "ast_attempts": 186477,
+        "domain": 0
+      }
+    },
+    "G4": {
+      "top": {
+        "NO_HIT": 191,
+        "UNKNOWN": 38,
+        "HIT": 11
+      },
+      "pool": {
+        "NO_HIT": 185,
+        "UNKNOWN": 38,
+        "HIT": 17
+      },
+      "status": {
+        "COMPLETE": 238,
+        "BUDGET_EXHAUSTED:optimizer": 2
+      },
+      "top_exact": 0,
+      "added_hit": 0,
+      "added_hit_resolved": 0,
+      "common_cpu_hit": 0,
+      "new_count": 6686,
+      "mean_selection_mse": 2.228887569170829,
+      "incremental_cpu": 51.796875,
+      "counts": {
+        "objective_calls": 83668,
+        "numeric_or_rank": 86,
+        "STRICTLY_POSITIVE_LOG_ARGUMENT": 1428,
+        "PROBE_REJECT": 308,
+        "svd": 194872,
+        "NONZERO_BASE_FOR_NONPOSITIVE_POWER": 842,
+        "NONZERO_DENOMINATOR": 3426,
+        "PLACEBO_MOVED": 7656,
+        "optimizer": 12404,
+        "NOT_PROVEN": 7163,
+        "bounds": 0,
+        "designs": 318627,
+        "FIT_REJECT": 30,
+        "POSITIVE_BASE_OR_NONNEGATIVE_BASE_WITH_POSITIVE_EXPONENT": 630,
+        "LOCAL_DIRECTION_UNRESOLVED": 8673,
+        "NONNEGATIVE_SQRT_ARGUMENT": 1057,
+        "ast_attempts": 187085,
+        "domain": 0
+      }
+    }
+  },
+  "contrasts": {
+    "G1-G0": {
+      "mean": 0.0,
+      "transitions": {
+        "0": 240
+      },
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "family": {
+        "lsr_synth/bio_pop_growth": {
+          "n": 24,
+          "mean": 0.0
+        },
+        "lsr_synth/chem_react": {
+          "n": 36,
+          "mean": 0.0
+        },
+        "lsr_synth/matsci": {
+          "n": 25,
+          "mean": 0.0
+        },
+        "lsr_synth/phys_osc": {
+          "n": 44,
+          "mean": 0.0
+        },
+        "lsr_transform": {
+          "n": 111,
+          "mean": 0.0
+        }
+      }
+    },
+    "G2-G1": {
+      "mean": 0.0,
+      "transitions": {
+        "0": 240
+      },
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "family": {
+        "lsr_synth/bio_pop_growth": {
+          "n": 24,
+          "mean": 0.0
+        },
+        "lsr_synth/chem_react": {
+          "n": 36,
+          "mean": 0.0
+        },
+        "lsr_synth/matsci": {
+          "n": 25,
+          "mean": 0.0
+        },
+        "lsr_synth/phys_osc": {
+          "n": 44,
+          "mean": 0.0
+        },
+        "lsr_transform": {
+          "n": 111,
+          "mean": 0.0
+        }
+      }
+    },
+    "G3-G2": {
+      "mean": 0.0,
+      "transitions": {
+        "0": 240
+      },
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "family": {
+        "lsr_synth/bio_pop_growth": {
+          "n": 24,
+          "mean": 0.0
+        },
+        "lsr_synth/chem_react": {
+          "n": 36,
+          "mean": 0.0
+        },
+        "lsr_synth/matsci": {
+          "n": 25,
+          "mean": 0.0
+        },
+        "lsr_synth/phys_osc": {
+          "n": 44,
+          "mean": 0.0
+        },
+        "lsr_transform": {
+          "n": 111,
+          "mean": 0.0
+        }
+      }
+    },
+    "G3-G4": {
+      "mean": 0.0,
+      "transitions": {
+        "0": 240
+      },
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "family": {
+        "lsr_synth/bio_pop_growth": {
+          "n": 24,
+          "mean": 0.0
+        },
+        "lsr_synth/chem_react": {
+          "n": 36,
+          "mean": 0.0
+        },
+        "lsr_synth/matsci": {
+          "n": 25,
+          "mean": 0.0
+        },
+        "lsr_synth/phys_osc": {
+          "n": 44,
+          "mean": 0.0
+        },
+        "lsr_transform": {
+          "n": 111,
+          "mean": 0.0
+        }
+      }
+    }
+  },
+  "interpretation": "Historical development. Intervals are grouped descriptive bootstrap. S2 independent 0/8 NOT_RUN."
+}

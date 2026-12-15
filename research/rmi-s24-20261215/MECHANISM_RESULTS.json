@@ -1,0 +1,39 @@
+{
+  "stat": {
+    "paired": 1156,
+    "better": 595,
+    "tied": 285,
+    "worse": 276,
+    "G3_differs_G2": 240,
+    "G3_differs_G4": 240,
+    "G4_moved": 7656
+  },
+  "costs": {
+    "G0_NOT_PROVEN": 0,
+    "G0_CAP": 0,
+    "G0_FIT_REJECT": 0,
+    "G0_PROBE_REJECT": 2,
+    "G0_EXPORT_MISMATCH": 0,
+    "G1_NOT_PROVEN": 7135,
+    "G1_CAP": 0,
+    "G1_FIT_REJECT": 30,
+    "G1_PROBE_REJECT": 274,
+    "G1_EXPORT_MISMATCH": 0,
+    "G2_NOT_PROVEN": 7224,
+    "G2_CAP": 0,
+    "G2_FIT_REJECT": 30,
+    "G2_PROBE_REJECT": 281,
+    "G2_EXPORT_MISMATCH": 0,
+    "G3_NOT_PROVEN": 7214,
+    "G3_CAP": 0,
+    "G3_FIT_REJECT": 30,
+    "G3_PROBE_REJECT": 282,
+    "G3_EXPORT_MISMATCH": 0,
+    "G4_NOT_PROVEN": 7163,
+    "G4_CAP": 0,
+    "G4_FIT_REJECT": 30,
+    "G4_PROBE_REJECT": 308,
+    "G4_EXPORT_MISMATCH": 0
+  },
+  "median_delta": -2.0760587652546292e-05
+}
