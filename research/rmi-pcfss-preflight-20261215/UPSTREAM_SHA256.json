@@ -1,0 +1,27 @@
+{
+  "nesty": {
+    "LICENSE": "4a16667fa434566fd02d66b82e4bb8bc652863078723be2cc11b1d776e0ff287",
+    "pyproject.toml": "3b3c198878fe41d3b09b065dc8930f1f8ab0ca43c6d806f4995331c106e327cc",
+    "nestynet_sr/run_SR.py": "ab87bfdff6f553b869cdcf81a8518667d8b2b17888612300e676b34d6e809a33",
+    "nestynet_sr/sr_search/factorized_search/bridge.py": "df840aeaa0627476e7d77c09e0596670915954bb76ff57b5d54a9547832f1ac6",
+    "nestynet_sr/sr_search/factorized_search/config.py": "e778cbfa7f3abb75f077205dbb5cb321a2056c665f0ee36e7b370ae509ff77b9",
+    "docs/source/user_guide/factorized_search_closure_machine.rst": "e7847c1185600f2b7d029a61e08aace3213597fccbe29fb7c252cc84cd05fa85",
+    "nestynet_sr/sr_search/truth_eval.py": "a19fba852cfa9fd424c6e3f35c1b04614b192cf11685069bc7ff099021c33e82",
+    "examples/oracle_factorized_search/README.md": "e6343361e402a96ceca55e6e065d85e9874d480e4efe2cc0c2ca0bc218137977"
+  },
+  "restart": {
+    "LICENSE": "ace3ea0d1ab7fed8d1840d8e781a86c932913d044d772d0a70d01ada0644c447",
+    "README.md": "6b55b2041146968f0a823da85e7ee7e1afd432a04d7e93f658be43776068e46e",
+    "eval.py": "2387e83632c1a2bed0e9beb381a14600b698809df950354668ea01e3df57df36",
+    "configs/RESTART_qwen3_8b.yaml": "eba53c4a2a56bf66fdd91b7e8592fab4f7d3049b4dd4c6609e32320e6ecd9eda"
+  },
+  "hybrid": {
+    "README.md": "f12c1087f067461d6bcfcfe912d95386b92e9472e97faae09d71b44df55ef43b"
+  },
+  "isal": {
+    "LICENSE": "e3e92bba0757a9c9340f8e728f5a8d0d7a3f6f29df77b52355f9bfce3832c551",
+    "README.md": "978577a93ab6f9bc695955e062369ecca93f44e16012504ae21a52935c24f448",
+    "code/src/isalsr/core/canonical.py": "c61ef6286811b61d467c1e39da1e7c927a25aeea232d3634be5c36fbd1a470fc",
+    "code/src/isalsr/core/string_to_dag.py": "356b59a0e26cfab2fef71c5b80c06c70c7bbb78e75da0bfe9cf4780d2eb91a89"
+  }
+}

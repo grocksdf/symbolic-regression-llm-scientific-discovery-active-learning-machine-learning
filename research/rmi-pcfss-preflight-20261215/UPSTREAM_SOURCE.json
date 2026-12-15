@@ -1,0 +1,98 @@
+{
+  "nesty": {
+    "repo": "RodrigoIbata/NestyNet_SR",
+    "commit": "f9a2c8ab3c848078db2bb4217274a3824ae38164",
+    "files": [
+      {
+        "path": "LICENSE",
+        "git_blob": "8effcbef7d22470d620f6147fc6695cc2beb4e43"
+      },
+      {
+        "path": "pyproject.toml",
+        "git_blob": "1d3381e60511e55562c50b4b91dcd00feb571120"
+      },
+      {
+        "path": "nestynet_sr/run_SR.py",
+        "git_blob": "3a088aea48e47390c3990e7b5284f52dfbdf1f74"
+      },
+      {
+        "path": "nestynet_sr/sr_search/factorized_search/bridge.py",
+        "git_blob": "b42d82103a250c6643fdd3e7d4df929cd80a344a"
+      },
+      {
+        "path": "nestynet_sr/sr_search/factorized_search/config.py",
+        "git_blob": "3e718f08007075246c138348b3227e1f172515ef"
+      },
+      {
+        "path": "docs/source/user_guide/factorized_search_closure_machine.rst",
+        "git_blob": "80dce4ed4c4645becae60c88298043e3d626cc39"
+      },
+      {
+        "path": "nestynet_sr/sr_search/truth_eval.py",
+        "git_blob": "0918989f92c5f8426a2ddad4f0fd92c680ad5e1e"
+      },
+      {
+        "path": "examples/oracle_factorized_search/README.md",
+        "git_blob": "708c0a481210b195b4355a86834696ca3c0c3346"
+      }
+    ],
+    "top_level_changes": 300
+  },
+  "restart": {
+    "repo": "Liyunlun/RESTART",
+    "commit": "c92e1c91ea7a8d74e9a7c2c42c39730ecdaf53f4",
+    "files": [
+      {
+        "path": "LICENSE",
+        "git_blob": "8f47f9a0853e3589314f838540d4e7c860139065"
+      },
+      {
+        "path": "README.md",
+        "git_blob": "b6673dcd963c79e31736774aba0bb63feb063b6a"
+      },
+      {
+        "path": "eval.py",
+        "git_blob": "782f687e22725e065379b118fff272a8b099e8b8"
+      },
+      {
+        "path": "configs/RESTART_qwen3_8b.yaml",
+        "git_blob": "faed7f307fbf6fd154504b56c0ce97acb2573475"
+      }
+    ],
+    "top_level_changes": 1
+  },
+  "hybrid": {
+    "repo": "hennsn/hybrid_sr",
+    "commit": "5f3517f486d0dfea62609d453c0852f2cae5bc73",
+    "files": [
+      {
+        "path": "README.md",
+        "git_blob": "7e59600739c96546163833214c36459e324bad0a"
+      }
+    ],
+    "top_level_changes": 1
+  },
+  "isal": {
+    "repo": "MarioPasc/IsalSR",
+    "commit": "8ae10490480d781425a5881f2596c218e5ef55cc",
+    "files": [
+      {
+        "path": "LICENSE",
+        "git_blob": "bbee5e65f9c17216b521d68560644ef286f9d1fe"
+      },
+      {
+        "path": "README.md",
+        "git_blob": "8dc8e867b9603cbf0a1118840d27e113f41e46d5"
+      },
+      {
+        "path": "code/src/isalsr/core/canonical.py",
+        "git_blob": "e992f011514ed7d8c3c3191c4299238af66c77c2"
+      },
+      {
+        "path": "code/src/isalsr/core/string_to_dag.py",
+        "git_blob": "3fa8015e04ded205cbcba5aec9c8e4d82bbbad75"
+      }
+    ],
+    "top_level_changes": 1
+  }
+}

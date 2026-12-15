@@ -1,0 +1,494 @@
+{
+  "status": "FROZEN_ROSTER_NOT_AUTHORIZED_TO_RUN",
+  "gates": {
+    "memory": "PASS",
+    "production_runner": "NOT_READY",
+    "production_firewall": "NOT_VERIFIED",
+    "developer_review": "PENDING",
+    "comparator_health": "PARTIAL"
+  },
+  "upstream_plan": "6d8be866e67f81c794e319e441750bafd5e8770b7e04b7b44f00da0d3802e1bf",
+  "historical_inputs": "cd55abfa873e297501ec3b94ffd033670f22c02cb68a87581ca82240fd3f2f1a",
+  "data_identity": "d4812a0a4ddac943955e4943723d81feb18c2f27d09c80cc903d8573933be85c",
+  "budget": {
+    "minimum_available_ram_bytes": 4294967296,
+    "notes": "These are proposed caps, not yet frozen. Local AI must measure resources and verify all comparators can be run before hashing the final pilot contract. If a method cannot fit the cap, retain TIMEOUT/UNAVAILABLE; do not silently grant extra budget. Report a separate paper-native run only as a non-matched comparison.",
+    "target_cpu_seconds_per_task_per_arm": 120,
+    "wall_seconds_per_task_arm": 180,
+    "workers": 1
+  },
+  "arms": [
+    {
+      "description": "Corrected baseline candidate pool; no additional search.",
+      "id": "A"
+    },
+    {
+      "description": "Carrier enumeration + outer-map battery; no residual head or adaptive archive.",
+      "id": "F0"
+    },
+    {
+      "description": "F0 + additive residual head.",
+      "id": "F1"
+    },
+    {
+      "description": "F1 + residual-basin archive and UCB action allocation.",
+      "id": "F2"
+    },
+    {
+      "description": "F2 + proof-gated inverse steering / local recursive repair.",
+      "id": "F3"
+    },
+    {
+      "description": "F3 + multi-parameter continuous skeleton refinement.",
+      "id": "F4"
+    },
+    {
+      "description": "Official NestyNet-SR full pipeline and/or non-oracle FSS mode, same data and resource cap; no exact target gradients.",
+      "id": "NESTYNET"
+    },
+    {
+      "description": "Pinned PySR/SymbolicRegression.jl, operator set and maxsize mapped to RMI 20-node cap.",
+      "id": "PYSR"
+    }
+  ],
+  "selection_rows": 50,
+  "fit_rows": 150,
+  "folds": 5,
+  "node_cap": 20,
+  "generator_inputs": [
+    "anonymous fit X",
+    "fit y",
+    "declared domain",
+    "seed"
+  ],
+  "preserved_baseline": "Set union of full A and proved new candidates after sealed generation",
+  "placebo": "Matched random allocation and frozen within-stratum permutation auxiliaries required before F2/F3 efficacy claims.",
+  "historical_development": true,
+  "independent": {
+    "qualified": 0,
+    "required": 8,
+    "status": "NOT_RUN"
+  },
+  "roster": [
+    {
+      "q": "q0220",
+      "family": "lsr_transform",
+      "stratum": "Transform:2",
+      "dimension": 2,
+      "fit_seed": 12589005792987161619,
+      "ordering_hash": "1a9d5467f85be021cee82876835a6e881f877e4bc199da6b86592a194b4089ec",
+      "request": "2796003a685347d98736defd30a0eae56c0df3a37e1d424b78fe93b3902ec23a",
+      "baseline_files": {
+        "A.json": "5db7a102c5fb1ac26d763d0a2023a7b3e3510d64efc47c694f92843fb35f7a06",
+        "A.json.gz": "76c1495622deee913049d91aaeb1465d8f0a3921c9a17daf6036b232ae17e2ae",
+        "dictionary.json.gz": "b5ed586111349ef6c7ca505df30034ac5cc4a2be18ab2eb67d2527da573d603c"
+      }
+    },
+    {
+      "q": "q0187",
+      "family": "lsr_transform",
+      "stratum": "Transform:3",
+      "dimension": 3,
+      "fit_seed": 13073832412381468658,
+      "ordering_hash": "11175839bccf501ca5fc4cfd50fe519f956635f77e058c4466ff031797df1359",
+      "request": "de7cf526c34dc8928237c45bfd032bd1c889af592060216a3ea3ee604cdc4082",
+      "baseline_files": {
+        "A.json": "47f8cc28c21ad5e6f30cb50e2917a0d34d93ad62193e19311b77e636eb138f69",
+        "A.json.gz": "40a839ec1c849a11e15aafbdedd7562d9b87fa1f9eb6a262123942ba0294645d",
+        "dictionary.json.gz": "d1d08d28f60448e9a06a57a24a67682f511cf2ed9ba02a7407cfbdf369d5c486"
+      }
+    },
+    {
+      "q": "q0143",
+      "family": "lsr_transform",
+      "stratum": "Transform:4",
+      "dimension": 4,
+      "fit_seed": 72465244157019597,
+      "ordering_hash": "09aac01ceb9af596acb0ea6568b1871560b75e760bcae2d3e46c3b09646f8186",
+      "request": "421676f6b5b4f7d328bdad2d8bd77e87a49d7e7a8c480fadf792224746411fae",
+      "baseline_files": {
+        "A.json": "a9d163e339315e2a5e6330ac3fc8144370bfaa394fd03036b7377ffd30de5b8c",
+        "A.json.gz": "029a185204cff656daf79aa43e1e0cc6ebba35fce7fde5f807c4003c122c9223",
+        "dictionary.json.gz": "e4575a5e35bd0712fac7d36a5c063861a30e01eb4e06335ef3620fb1b7e2f5d6"
+      }
+    },
+    {
+      "q": "q0171",
+      "family": "lsr_transform",
+      "stratum": "Transform:5",
+      "dimension": 5,
+      "fit_seed": 13834720194795770390,
+      "ordering_hash": "04f771ffd97e4f545930b0d4956d05c10485a6834b1f339102a8caf31cbed8ad",
+      "request": "0972c96f844de01c91b13b9654580695732154f69fdc13bdecef8ee1142924f6",
+      "baseline_files": {
+        "A.json": "aa877d1eb9ea75e6f5e19b4125caaaf2ef42456a65183d9db0e612ad6e59ec5b",
+        "A.json.gz": "cd8ce244356c0e1af5d67a4721fb713d3b2078a72b72998a38734907fd9eae77",
+        "dictionary.json.gz": "646be05ff97c6640ddfb36affca3d2c23542fe6d1b88d837942afaf8747b5b10"
+      }
+    },
+    {
+      "q": "q0159",
+      "family": "lsr_transform",
+      "stratum": "Transform:6",
+      "dimension": 6,
+      "fit_seed": 2728210194196622377,
+      "ordering_hash": "0ae01591c3e61133d8499c20cefaea7d29b28371de01b79ba69fadd723b36893",
+      "request": "fa8f052efe44293aa54ba46a6768cb103be3d39f93d03269a03cfb3cf4224760",
+      "baseline_files": {
+        "A.json": "acc3dc1d00ad3788e229dd92cbcfcb37b8fedf013cbd70ccfe7bf5a414a1e06f",
+        "A.json.gz": "a87f80293b8f41a989b39d0441b06ba5acd1651a7661df77c149da50e0dc181d",
+        "dictionary.json.gz": "b7464b29eac5d61e48d9a0b687a4648da028674e9c498bef8ca46f34ee1d3d5c"
+      }
+    },
+    {
+      "q": "q0204",
+      "family": "lsr_transform",
+      "stratum": "Transform:8",
+      "dimension": 8,
+      "fit_seed": 10958914521943378493,
+      "ordering_hash": "1e7c68327c558d257563ffa081ee5ce278582efe355d619c917eaa07abb58820",
+      "request": "c5047d96192e681e319288a45d7fe217c8b26a5d22f42a43883afd513397996d",
+      "baseline_files": {
+        "A.json": "c0254f20f2ace44624b39488f22c994cda47afb44e240ee643c6aca1b499d546",
+        "A.json.gz": "3bbeeafb0d095493ec84ac0019cb5d9ddf5698b70c87fb6325a88415f21c3a76",
+        "dictionary.json.gz": "956ada179eb7ecb48cad720a3db5d1c68c0f2f7086d87b73cccafc5c4287714d"
+      }
+    },
+    {
+      "q": "q0016",
+      "family": "lsr_synth/bio_pop_growth",
+      "stratum": "lsr_synth/bio_pop_growth",
+      "dimension": 2,
+      "fit_seed": 7860291642230229782,
+      "ordering_hash": "0c03a5dd3b9e8c95a8a28600d677113d4ce6faafe049ea098f9c07d281e50276",
+      "request": "f8f4cc33a97ca2a3a9e98079553d8ef967c447cd836c58fa9ce1e5269f0be5fd",
+      "baseline_files": {
+        "A.json": "06ab7b36b14eb28673c28e4eab1b68b1fa6712d99b61d62ba894c8c20cebd5cb",
+        "A.json.gz": "3906c876fc0c8802af5d5794386c45cef960f1b5adbf9fe9db80b4eef26ba6a5",
+        "dictionary.json.gz": "9444968bd20a7f64f3d2d14a9d260ea86555aa776f7241355da550ed1b88ef12"
+      }
+    },
+    {
+      "q": "q0012",
+      "family": "lsr_synth/bio_pop_growth",
+      "stratum": "lsr_synth/bio_pop_growth",
+      "dimension": 2,
+      "fit_seed": 16716810795848130789,
+      "ordering_hash": "18a9b4601fc2e14ea29f449b6297bba8af15a30c0dc9136443347963d701d1d0",
+      "request": "a8c9c9b9e49defe9e50991d62710e18f9438a9d52c6190ab9c49bdf576d8208a",
+      "baseline_files": {
+        "A.json": "826d03a8d6cb7aa282e51dd01c5fd0ccbfd221f3a3c570aeba9bca4522871fdf",
+        "A.json.gz": "17e29178fb6d415e02a140f78d7e620f63fa69ef33eb9410f05bfbd1381a5345",
+        "dictionary.json.gz": "5c031296804914d0bcaa7a81f90a62e3ce3bd12817662320ffd9f1a92538aff8"
+      }
+    },
+    {
+      "q": "q0017",
+      "family": "lsr_synth/bio_pop_growth",
+      "stratum": "lsr_synth/bio_pop_growth",
+      "dimension": 2,
+      "fit_seed": 15592293807268579055,
+      "ordering_hash": "2a9bec1f59ef55f1e57b8b418dc2f47d68c7e7291d1040f6aadcfdfd96a0171e",
+      "request": "274227ef5458ed2bef31f9e46ea3381c608e80e051999fa829098ee09ce26622",
+      "baseline_files": {
+        "A.json": "a898d9fb9c2c7aaf905b4a8bef2e1c956ccfef2febef3e394890ea9e5cdeaa16",
+        "A.json.gz": "125b5f32bee22eb4b1877d06e9767d60ba91af5e9e12715f2bd213d6121c7f72",
+        "dictionary.json.gz": "fdf307b6b5175f61ac7bdb1712ee8abeb021df6c8332d8f518bcc8c7e3660845"
+      }
+    },
+    {
+      "q": "q0007",
+      "family": "lsr_synth/bio_pop_growth",
+      "stratum": "lsr_synth/bio_pop_growth",
+      "dimension": 2,
+      "fit_seed": 6658199151915940796,
+      "ordering_hash": "3af39af83ecf80aa842364bc62427f768acb04aa21c1b36e6259652f7c921c64",
+      "request": "c549dc89afb3ebd55c7e8ed8c6e5d1f17af25fb01687838b94daeb09f7f4472c",
+      "baseline_files": {
+        "A.json": "9c89964bf3189d569468061ca7971b82440f0a26b0842bdc06de595cc16c4ed8",
+        "A.json.gz": "a8c5b3ec6ab591339d0f34272219dbb0892171a86167844d6e2767b5775de238",
+        "dictionary.json.gz": "22191087c1cbd18ce1b3fa78d987d5d160dad90191154ee789bbef1e69a1b2af"
+      }
+    },
+    {
+      "q": "q0018",
+      "family": "lsr_synth/bio_pop_growth",
+      "stratum": "lsr_synth/bio_pop_growth",
+      "dimension": 2,
+      "fit_seed": 4441155489272802652,
+      "ordering_hash": "4238aac99f40d6c85e7999f2bcb7a27abb624df2dc4c4c4f3c9dd0bde7401c17",
+      "request": "e5d3dfdc487b4ed54f0faeb491a7059388a8f5950f0481195f8ba85b49825dc3",
+      "baseline_files": {
+        "A.json": "e7511b79a7ed3730b8aadd70fc0383f21dd9fdfab2280cb84084f1c4e32600f4",
+        "A.json.gz": "48604c7766333d707fefcd0b46fffc1ecd1136291d8515f124cb95da1956cd98",
+        "dictionary.json.gz": "96b579dc4fde6e5497dc6fb034eee430bb06644ca2c334ea85bdebb8abee450f"
+      }
+    },
+    {
+      "q": "q0000",
+      "family": "lsr_synth/bio_pop_growth",
+      "stratum": "lsr_synth/bio_pop_growth",
+      "dimension": 2,
+      "fit_seed": 8236338216762689854,
+      "ordering_hash": "5d1fc9300181e5cc6f2d53d2613b432130afad43e2761ffdc9a7bd4f289ef449",
+      "request": "c6cc5088d2c0007563a045827d9bca24c859edab04fd4aef95d0da756fc953ad",
+      "baseline_files": {
+        "A.json": "7d452691fcdd48ba12f537c9680343af7ef0c7bd55fc40324ac3a5a9b3ee8f54",
+        "A.json.gz": "be8302ebc4bb95e6807c159b16080bec6e610b7306fc08458d2c7dd8577594f1",
+        "dictionary.json.gz": "4c412ad68c604902e4653032cc542f9a71066fab44c4e06c45876e2bd4dcc7b6"
+      }
+    },
+    {
+      "q": "q0048",
+      "family": "lsr_synth/chem_react",
+      "stratum": "lsr_synth/chem_react",
+      "dimension": 2,
+      "fit_seed": 731810688689662140,
+      "ordering_hash": "00c8ddeb2268ed56bdb2563320ce7622b696b5c488b0fae1c14cc4261c095a50",
+      "request": "5e75ed07d6463925e79de823118ad06044474d5131ee76334c94b504a871b081",
+      "baseline_files": {
+        "A.json": "e6047a6747ecc86abae934a62f96fbba4a128c4657ad6a0998dc5bd5784afd56",
+        "A.json.gz": "e1df446594875f74381fd1e3789133680ef26ebaed6d0e896c4963a5a76b46ab",
+        "dictionary.json.gz": "21864244db84288087091118645da2f5ad38d7dae12040a644c7b3ba6ef54d18"
+      }
+    },
+    {
+      "q": "q0059",
+      "family": "lsr_synth/chem_react",
+      "stratum": "lsr_synth/chem_react",
+      "dimension": 2,
+      "fit_seed": 3761449382609964148,
+      "ordering_hash": "018e60afcadb329d3916663f181980c3f87d96c92cfdbaf8d94a14abdde20593",
+      "request": "7f20e56afce441c500e70b99477ea2534529edd91a1128ca968bf1732d67f084",
+      "baseline_files": {
+        "A.json": "88e412bac04e284159e50869fd22e4154d58ed7e372eb861e0099c28d498f090",
+        "A.json.gz": "f2852f6452acc3db273728168d79c1ec1365c22c4d151b1179d79de37bdeb217",
+        "dictionary.json.gz": "ef2dd87bf83bb3567f4201927b91dee268e0ea0e533ffa88dc7b1490d2db1e6e"
+      }
+    },
+    {
+      "q": "q0026",
+      "family": "lsr_synth/chem_react",
+      "stratum": "lsr_synth/chem_react",
+      "dimension": 2,
+      "fit_seed": 11678176999704013806,
+      "ordering_hash": "0b8f91c31e28449dadbcef02918164ed853c0755a0d36f4de3cdcf50f002de6d",
+      "request": "876497a5813d34249ae19e34228609519351c8280a82ddf855bd5e419a14d3f2",
+      "baseline_files": {
+        "A.json": "923e6831d3cb1dadfcbdbbb80a8514811eaf686a43aae7a5d19d4f8b9f57cd23",
+        "A.json.gz": "1ae2d58bf69873e1933e2c8587c65f5bc1165c5ea78d34592169fa441cad1118",
+        "dictionary.json.gz": "455e04e785f5cf743fea17727f18d482a4d5fa47fdbc6feed19ba4e2463fca71"
+      }
+    },
+    {
+      "q": "q0043",
+      "family": "lsr_synth/chem_react",
+      "stratum": "lsr_synth/chem_react",
+      "dimension": 2,
+      "fit_seed": 11055677591397975081,
+      "ordering_hash": "196945aadc8d9544a29259ac4620d1c997883cd83f290d97e8c84e9be0ed9aed",
+      "request": "d71f1ee63aa5d4c5525af8473dd2ae93a8f264a8ee779c2aded52f2757621a82",
+      "baseline_files": {
+        "A.json": "3e7556bde86093b1f0be4e59dd920243e104fadd13014e87d9c123ad43b7ed43",
+        "A.json.gz": "e119355053ee677f7c6d86cfc22aded575ba0de857c28a6645d73a38562f2521",
+        "dictionary.json.gz": "0cb6b761df2d4af2d4a13c4e233ecdce1b62974de02891dc62568e5f0424ab4f"
+      }
+    },
+    {
+      "q": "q0044",
+      "family": "lsr_synth/chem_react",
+      "stratum": "lsr_synth/chem_react",
+      "dimension": 2,
+      "fit_seed": 2572078331693783547,
+      "ordering_hash": "1c3cfdfbc7403729e1fd99722423fd605d4ad4574b8aea98e21859379df421bb",
+      "request": "ac4108a1e45939f1ca5605805ac7834509d55d95222e4f548f3d1ae24b89c947",
+      "baseline_files": {
+        "A.json": "c584fc28d746f2fca9622c53722176cffeaa10297a6fe5fbfd72cb30cb0b7303",
+        "A.json.gz": "468a0551e690067b04d4309784bbad536512a0a8ca664f2418491c46e215328d",
+        "dictionary.json.gz": "2059753b22017fae80d81ff1b7769ff47d890967b5a07035641eb87b78d35a5e"
+      }
+    },
+    {
+      "q": "q0040",
+      "family": "lsr_synth/chem_react",
+      "stratum": "lsr_synth/chem_react",
+      "dimension": 2,
+      "fit_seed": 4045095928871665579,
+      "ordering_hash": "26e33534499741a1a3b7181f135317d3f64d00ca42cf3939dc768d2b5800d6ee",
+      "request": "2ce7f29199920fd569f17c5d75f77ca0e3dc042be936bc8c54931a9249d59601",
+      "baseline_files": {
+        "A.json": "e5ad2645c9f73a3cede8d924279c9221aec4faec5fc27c3ded22629f3ab719c6",
+        "A.json.gz": "71ac89b046fc9aa948b38fc54cb3b37e2722f304238c92ecdb3e55d3788e5d07",
+        "dictionary.json.gz": "97c265ef7f54e78af3dd46a60a6ac499dac431a95eac82a6fdabeac1cc5f9075"
+      }
+    },
+    {
+      "q": "q0077",
+      "family": "lsr_synth/matsci",
+      "stratum": "lsr_synth/matsci",
+      "dimension": 2,
+      "fit_seed": 16709851313004311408,
+      "ordering_hash": "00f82bde272dd6f7b372c27c8c6c44cb069553b245d9b59f17e1a5d0462f68eb",
+      "request": "c651f198a14fdc8a30233c717fa7b8f34a816d4488c99bb88e2e4e17c953c13a",
+      "baseline_files": {
+        "A.json": "ea44dcfa7f076d6cd6d74955461838fa5f5c417656f10f94b00760c7a5474330",
+        "A.json.gz": "dc8e400f08f8e1c0fa5539676682b920d01393468810040cd76cef9fdbc90933",
+        "dictionary.json.gz": "861e3eeb99c3a74c522d78e6eac9614e0dcb9bb096438a66e3a61ea25ff29a43"
+      }
+    },
+    {
+      "q": "q0061",
+      "family": "lsr_synth/matsci",
+      "stratum": "lsr_synth/matsci",
+      "dimension": 2,
+      "fit_seed": 12728635366593566835,
+      "ordering_hash": "02858a9a71b5134a2c22d7f8d80c078ab08321d41f09c6f1a4054aff1b563ece",
+      "request": "44e7a09dd77b697d69425caa63f22827933ab0d840a56020f6dd52feffc0d8b6",
+      "baseline_files": {
+        "A.json": "286ac3a27883669dc7b9e75a91a5beb9d217956711d090c271122dfbf2fed8cd",
+        "A.json.gz": "d3237192f25d24bc9f42be2f89267b89617fefd9a02d72e3d849daa5f7c7f99d",
+        "dictionary.json.gz": "b65834aff9166977e321afbf7afd8efd02bb7d467b5a277b7885afae5820c9af"
+      }
+    },
+    {
+      "q": "q0063",
+      "family": "lsr_synth/matsci",
+      "stratum": "lsr_synth/matsci",
+      "dimension": 2,
+      "fit_seed": 11280351608279748650,
+      "ordering_hash": "09c82addd0a6e4166d2e3c3312517d346b3454a34ea2cb7d7f4227f1d8a46462",
+      "request": "59528285bcf4cfc8dee29faad38bffc7de2c5da99fc9538efd024151cbf546d4",
+      "baseline_files": {
+        "A.json": "7dd09f156558416d1841e581eee5789f193fdf3a61050857c7f0a3eab3a8c477",
+        "A.json.gz": "3ad99938bf18ae928136ab7f9e53a2b85c92f66d975dbfb08f6312c6e700095d",
+        "dictionary.json.gz": "dcc14bfec6a4ea78d8bf432c97c0a6f0308c67be61b48339c30ff5e2db234dc7"
+      }
+    },
+    {
+      "q": "q0064",
+      "family": "lsr_synth/matsci",
+      "stratum": "lsr_synth/matsci",
+      "dimension": 2,
+      "fit_seed": 8417614815851345126,
+      "ordering_hash": "112c3f9714de6fb9156b957f54484a3faa1e4e9bd1c0a146f48ac6f2c9978b43",
+      "request": "055f9e709560f02c56593ffd552436b672704d42e388c06a6d4ebbddedd6b9a4",
+      "baseline_files": {
+        "A.json": "2706d1a9f6a60f98ccef5e6a29d5155b490556faa2c4789973da1f8c0fcc41d9",
+        "A.json.gz": "956b494077470f6538de261b185b764a6d4d34e6cf6c76203ccbc06d29fb1761",
+        "dictionary.json.gz": "7289c016e7f592008d7a0f6c9fa688e931c31649aca8badcb05045fb9113ece4"
+      }
+    },
+    {
+      "q": "q0081",
+      "family": "lsr_synth/matsci",
+      "stratum": "lsr_synth/matsci",
+      "dimension": 2,
+      "fit_seed": 7088446870954316502,
+      "ordering_hash": "11d262c3beb626ea1b201a83d0c689556815c24de3e06af330c9ac81d0c242c1",
+      "request": "07e6522719daf193011951cb03ce0688bdc41a38f5b3c86be779041bfd707854",
+      "baseline_files": {
+        "A.json": "54ac7beb40a7ec9fe71defc9a87b62a1206a362255d28c84dca5a305f9f31e91",
+        "A.json.gz": "f654b89c4c6c36674b441bf1a7d73e6b166b1a6aed609c646b781a6151e4ea96",
+        "dictionary.json.gz": "e0cbf83d7436f2123ed7c3d94d93751af58ecb2b079101d94e4f8a3ef0a6cc15"
+      }
+    },
+    {
+      "q": "q0083",
+      "family": "lsr_synth/matsci",
+      "stratum": "lsr_synth/matsci",
+      "dimension": 2,
+      "fit_seed": 3319975293485679330,
+      "ordering_hash": "218ec748164531b9cab45a1598a02c15a094a310096d2a131e69dd5055d8247c",
+      "request": "2b1d2125893baaa8b953c481938292edd19d41c0196d2fe4f426d56439fece8e",
+      "baseline_files": {
+        "A.json": "c395dd33aa7bbc93fe3332fbb872a5369ab221d6f973d410cb503c79a708ca48",
+        "A.json.gz": "1e6781a7f8bf3f36eb2371ec15a118f1f1a6b52e3b4f235dbc09eb9922bb91e8",
+        "dictionary.json.gz": "4a3fe4466db59aac2f9f7880bfb69f416f1bbca752345ca8db31e2c3c1f97384"
+      }
+    },
+    {
+      "q": "q0098",
+      "family": "lsr_synth/phys_osc",
+      "stratum": "lsr_synth/phys_osc",
+      "dimension": 3,
+      "fit_seed": 12266475613356443796,
+      "ordering_hash": "0314065f09189852dc2f141d88fb2c2bbb1c80d5d1903df43771bc78ac713374",
+      "request": "ab33bb3cc4612089c13875599a45562814c1ff5e22e1a30ecca35d7650bfb20e",
+      "baseline_files": {
+        "A.json": "c042eee4819b87fd00a3e1b64334d9febe733c4b4cc96960adbe74475cb9bd5c",
+        "A.json.gz": "4812fb49174fd1b2b9bdcd3d0e8d989d33fb2285b8b8b30ceb4f7b2c64fd4c95",
+        "dictionary.json.gz": "0c10271697da7e51e3136d095963df682de9538df266dc8d024eef8bf9c6728b"
+      }
+    },
+    {
+      "q": "q0090",
+      "family": "lsr_synth/phys_osc",
+      "stratum": "lsr_synth/phys_osc",
+      "dimension": 3,
+      "fit_seed": 2901976228425333372,
+      "ordering_hash": "075b01a08e3155192f6db9c615226099ee6933cd87fe4886d56b6095181ac1b9",
+      "request": "14fc952e509f3c637a1c05b613ed8edc5a28958899cea0402e0776119d581fa8",
+      "baseline_files": {
+        "A.json": "900236fda0d2595cbe1ce371bba5e5d6b89019a9c1912cf10401fbe7e13e3692",
+        "A.json.gz": "9e15f9e9f616da4bbfe80c65934dc188156fe14a708ad124fecd64fb52de496e",
+        "dictionary.json.gz": "cfebfeef54df75c1d7299715d0a7eb7ec4a7b34c5a57a40b62f25e58b2fdb43f"
+      }
+    },
+    {
+      "q": "q0094",
+      "family": "lsr_synth/phys_osc",
+      "stratum": "lsr_synth/phys_osc",
+      "dimension": 3,
+      "fit_seed": 11336993815427212263,
+      "ordering_hash": "0de397665a601c48e3f39020a4642b4d3f19ac2804a4072f70de360667ef3c19",
+      "request": "59f503e5f4f1d05ec06bd6036b1089dd9357ac1046601d4cf8a7761153002b10",
+      "baseline_files": {
+        "A.json": "b51bde064c9aa2c3222c90ee8c6e21515e934b1bbb1726025d3b835f62e4286b",
+        "A.json.gz": "34ca30f7aa4021a619b06bea6f3ed2f77a7ad12014c5eebc9f876d2ba7318d65",
+        "dictionary.json.gz": "f235724e457495b4e0f7073060c5eb37656b5ec38ff24030e7be7ca905c14b04"
+      }
+    },
+    {
+      "q": "q0124",
+      "family": "lsr_synth/phys_osc",
+      "stratum": "lsr_synth/phys_osc",
+      "dimension": 3,
+      "fit_seed": 4495868009967021274,
+      "ordering_hash": "1282b821ad8aeaaa0ccc26df0e9357e05445ffa71b7b3de961931007e19425d0",
+      "request": "ee6d3133b3e176dba4a8e0aa1662162f5830543058014f002bc95afcac5fa1f6",
+      "baseline_files": {
+        "A.json": "9703b8cb1a8a68d4d3207e502083b9918027161df7c16355eb645bdf68f5f177",
+        "A.json.gz": "69fe6380511cb3d2b5861909f9f322f96c1c3ec1894feb8fb04e3aaad8697990",
+        "dictionary.json.gz": "b113bb97ca893ccd72848f89b4431bdaa0c01621e47c15965f879f7c26b3c772"
+      }
+    },
+    {
+      "q": "q0115",
+      "family": "lsr_synth/phys_osc",
+      "stratum": "lsr_synth/phys_osc",
+      "dimension": 3,
+      "fit_seed": 2140931802079757775,
+      "ordering_hash": "133e1635ffe2e2422e25eb14bdddae4c402bfb66981e5aa1084e0a1c940f62ca",
+      "request": "d5a2aa898d7b4139d2c33884f48254177670bff6208574af01bb90f74c7acb33",
+      "baseline_files": {
+        "A.json": "cd1a927f4067a48a9fac06a34f906de5f262345bb224d47fe79efb4e90c9b071",
+        "A.json.gz": "671cff6d85dc3989d582aba2258a64d947f3063d8b7e3cf75776c2e5569e4daa",
+        "dictionary.json.gz": "acbe15f3ef9abfc81834d4b4719d86927ec6264f728e547be6776237de097edf"
+      }
+    },
+    {
+      "q": "q0102",
+      "family": "lsr_synth/phys_osc",
+      "stratum": "lsr_synth/phys_osc",
+      "dimension": 2,
+      "fit_seed": 15227897273196044026,
+      "ordering_hash": "1ff2d7ef361248800ba14a95bf04c97b91b967645ca7796bbb085415b3538a47",
+      "request": "c9e5225a3b96e5dffab8b593589caea9ab3729f770a166b1bc790693b7f34904",
+      "baseline_files": {
+        "A.json": "7fd23cceb6b8652026b539750e4b5631144f414d80f0bb0beaf3e9ceddc16c65",
+        "A.json.gz": "27aa15ebf0123e63563fc252cb101c8ce3bf58fa20797ba33acef51a68a10032",
+        "dictionary.json.gz": "fa785643bb534d6b5594a73ea1bfc40817c94ed5ed8d165ca8bebe3b8a34d953"
+      }
+    }
+  ]
+}
