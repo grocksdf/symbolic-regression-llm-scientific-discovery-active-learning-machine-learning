@@ -1,0 +1,2728 @@
+{
+  "source": {
+    "audit24.py": "63b7768dd4b563de35bb79caa7d8827b0b3ef1288bf7e73618fc4658e29559b4",
+    "run24.py": "e00a1ccda7b4823fe546351ecc5c4b09c42fd2b45fc9f30dbca3924bf4a8a9b2",
+    "nested.py": "2d852fe36fdb287112c167f21554a5e0fbc435a3b61089fb8ee14e5ebbe0ddd9",
+    "evaluate24.py": "a96133dfe669a0d02255e14e99b1c05bb75dccd9479fb5f414c39748a43b7586",
+    "test24.py": "b55c19205e512592d1d15c85dff432f9c0d362ec107a1c48a7e4f888dc462bf3",
+    "TECHNICAL_PREFLIGHT.json": "0d9ba9602cd6c6db4253b09b885764646bff33e89895bb1c0573ae42abb580d3",
+    "KERNEL_RESULTS.json": "0ea28b30fa3cee391e61d582161041d79b2ba75b1e4776ac951e41fa6bd785b8",
+    "OLD_POOL_SUMMARY.json": "4ee910a2dc6583a986131a148cc0d70ca4730359a8868143cccca280aeebcf9a",
+    "RMI_S24_RESEARCH_SYNC_AND_SOLUTION/context_kernel.py": "9e13fb95cf61e2c8a8ab9f34ff9cac9598a4164db9140608d7c413a145efadd0",
+    "RMI_S24_RESEARCH_SYNC_AND_SOLUTION/PROPOSED_RESEARCH_CONTRACT.json": "5809a44bacd80eda84fbdb8babee1aae790c3e135a9519bf8c752fa3ad02e204"
+  },
+  "repaired": {
+    "budget_induction.py": "d30225b7329fe4ef2c2aeb991e3dd33937bc21429d1a2d7df39811b3d3f4eecd",
+    "coefficient_relations.py": "638b8aa61b7f043981374163148fb2a5a24a242b44d176e594ec6938a3228876",
+    "conditioned_induction.py": "b40b653e1b482dd56fc6352f2fcee4e81071091e6b46a39f4635217e48346908",
+    "coupled.py": "94daa710589699631ca5deb989b1493608e182c88a8993c1c13d34c0b7ed9f66",
+    "domain_induction.py": "06a375e292fa98c003a0aad172d384cbfb84085ec6a859f7c365a308d6e4dcdf",
+    "external_declared_runner.py": "db7c0f17e4f5594228da8712fa130fe6bcea8ed144d2abcc7f49d5c5439d2897",
+    "saturation.py": "7e61b1d332906963024107eb141b83e473fdaad19fb3fb0869dde10bfd02c4bf",
+    "select_v87.py": "70442dd83087bc06d83b6a2f8d41ceb069dbf3323077f95ac9c0b775f51a6de3",
+    "select_v93.py": "80c52388d59c1d27a00b7dfd5aedef020b90646eff41929e7d75955f622cf7f0",
+    "source/compression.py": "ac2186c88c81fe84eb7b100c61897229366bfae0cccb55c366f02ee37b04995c",
+    "source/v83/joint.py": "204f27eb00da48f3dafe02066614460013c39e13b5441ecb08aa77a90e334dd4",
+    "source/v83/rmi.py": "5f349dd9b0a9bb63a6f4dbe16f0a7c1aba271016f61da3ba43e5a4f0888a39e4",
+    "source/v83/support_search.py": "96ea630bab4c2d9fb8f00dba9d6323fcf92879f4cea09b7ac1019f00bcd3d0fc"
+  },
+  "baseline_freeze": "115bc81482f09808286465e0a91c34a05300df35777e1a1d7546554ebd592e11",
+  "pilot": [
+    "q0000",
+    "q0007",
+    "q0012",
+    "q0016",
+    "q0017",
+    "q0018",
+    "q0026",
+    "q0040",
+    "q0043",
+    "q0044",
+    "q0048",
+    "q0059",
+    "q0061",
+    "q0063",
+    "q0064",
+    "q0077",
+    "q0081",
+    "q0083",
+    "q0090",
+    "q0094",
+    "q0098",
+    "q0102",
+    "q0115",
+    "q0124",
+    "q0143",
+    "q0159",
+    "q0171",
+    "q0187",
+    "q0204",
+    "q0220"
+  ],
+  "jobs": {
+    "q0000": {
+      "seed": 8236338216762689854,
+      "input": "c6cc5088d2c0007563a045827d9bca24c859edab04fd4aef95d0da756fc953ad",
+      "base": {
+        "A.json": "7d452691fcdd48ba12f537c9680343af7ef0c7bd55fc40324ac3a5a9b3ee8f54",
+        "A.json.gz": "be8302ebc4bb95e6807c159b16080bec6e610b7306fc08458d2c7dd8577594f1",
+        "dictionary.json.gz": "4c412ad68c604902e4653032cc542f9a71066fab44c4e06c45876e2bd4dcc7b6"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0001": {
+      "seed": 11091936194658546068,
+      "input": "917fcd4821edc98b3c1e2709831a9266766630b18773232aab8d87ef70d86aa9",
+      "base": {
+        "A.json": "38c498f2bc28c64dbe41ca6def36c20558442aba116a7754c0a9d4d108cd146f",
+        "A.json.gz": "c3f7e8489590b601af4f2e72d05120f4053e3478cebf509382a862c06242cf84",
+        "dictionary.json.gz": "50da60fcd87d07a70b2e92996c2a195b5297fd0802feadda5c9d5db2282eb301"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0002": {
+      "seed": 10372317394701340554,
+      "input": "ec25721599a2c62c1d78d9bf2237e90e2bcb96ddfbf725961c516748cee1de89",
+      "base": {
+        "A.json": "fba0fc1cca987a6f543640a4b4db7cb1d324c3fbf1caa2da2040dbdc4226d24b",
+        "A.json.gz": "c2e7040cfc915554ab83abb1bc4569023c7daf90ce1cecb8a1da1f507541367e",
+        "dictionary.json.gz": "78421c6bbc651ec3c1390ba5fec8fa027909049c747ce06e4e137abd6362ed43"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0003": {
+      "seed": 11368996403396897771,
+      "input": "acc952c4851856d4c7853264d5c38e888f75d67affac73d241af23c31748f610",
+      "base": {
+        "A.json": "dc6a3e36f414de6e6e0bdc8c9284c2680663bca38082ba0305d8d4fe0d46b78b",
+        "A.json.gz": "9e68a26abcdbdd9c3a08b6b00d268475de11d45a99500ef0fb36db5cce03f114",
+        "dictionary.json.gz": "a76b840ab9f4873ce01e82cd78b2b1ec0aceb86e8404c37aadca561520b8f54b"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0004": {
+      "seed": 5683055629519985140,
+      "input": "63dae4df1b1bd0f2be9a285ec92cdf3ba019b098499f7a87c4256be957e1135c",
+      "base": {
+        "A.json": "be1f107608ad038a9a6b5af197f65830647c7ecdcfe7b02431577ce6d8c9423d",
+        "A.json.gz": "3a6104afff2725c4380b693c8fc5f6c1c8c7794e1e546c964e0d0b252c8bda8d",
+        "dictionary.json.gz": "1809abd6c449afb3148dd8e51bc64c1ff5141919a402a4723649cb90c2868c6c"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0005": {
+      "seed": 8584940260558362206,
+      "input": "5d75de163ff8f1fd226e3efb66b758efbce7a3941ad37ed0ee1613397023fff1",
+      "base": {
+        "A.json": "6eceaaf3d435721cadcfa6067e3f34c4d67f832aaebe896812f84b8925e83ca8",
+        "A.json.gz": "d465c6effaa64efbde712501e023f4fb11c215e1d7bc9436bdf6053cae7eeb1d",
+        "dictionary.json.gz": "0489269b09357b9dbca03f20cc337e2d237af0903cdbb74e307e92167b826e17"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0006": {
+      "seed": 8750334338113455723,
+      "input": "1ffc6412296fb4eebdd138dd591012a19d5fe7be67d8c4d096f1e8186765d542",
+      "base": {
+        "A.json": "4088217677a8d5c75e94b81c421a54844223eb18aa39927f8f4c5847b264c4d2",
+        "A.json.gz": "cae7d35c79fb99eb1c315e261c3441041c486620df285653a9a71161c8205206",
+        "dictionary.json.gz": "f50b18c41c44fbedc82609d59c9105718ea51f054b58bbe8a0fdb34f8959586d"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0007": {
+      "seed": 6658199151915940796,
+      "input": "c549dc89afb3ebd55c7e8ed8c6e5d1f17af25fb01687838b94daeb09f7f4472c",
+      "base": {
+        "A.json": "9c89964bf3189d569468061ca7971b82440f0a26b0842bdc06de595cc16c4ed8",
+        "A.json.gz": "a8c5b3ec6ab591339d0f34272219dbb0892171a86167844d6e2767b5775de238",
+        "dictionary.json.gz": "22191087c1cbd18ce1b3fa78d987d5d160dad90191154ee789bbef1e69a1b2af"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0008": {
+      "seed": 9957724924634527936,
+      "input": "43aa1ba44d52765d269c594b7c37454ac0eb4befcf277e7c02cb2dc14d9edaf7",
+      "base": {
+        "A.json": "7ac68413a1da169e79ceb84461da52d8be90fe288a11862a6fa58d2b7439d360",
+        "A.json.gz": "199fbc25612cc78b7fb16efc558e5f1921e735b6dc0822c40973ac9ea5272b0a",
+        "dictionary.json.gz": "b1ba12603812e403909019830825ba436f431ac370345677c383f0e30c4ada28"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0009": {
+      "seed": 14909904140189950345,
+      "input": "ec3ba9c77ffa955ec9381a4029496febbb7470c568a7f8f7487b12a19e747a26",
+      "base": {
+        "A.json": "f9cadb93513550824b933e8bb452142ecd6986e75933763b98aa54766fef3cf3",
+        "A.json.gz": "cff61530347c80fb7a0e98bc8286fc18e384c3d24e33e1741fd88eaee5040c21",
+        "dictionary.json.gz": "fd64e304ab75a7ff91b9e5bf9edf2b3ddeaa2c1abdea47a86db1e648e911c4e9"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0010": {
+      "seed": 16705794502268968946,
+      "input": "a1f866bdf21327d34a298b1aeb3c68df1652efce24b6ecd85dcefccd503e65c6",
+      "base": {
+        "A.json": "fde6d1c91df894140e1c7cc33f9df17733da2c00ba253688af344cf704a02a48",
+        "A.json.gz": "e6c4981b37b8a1928c6e8999a20266716574024f67504ac8059f2d699317848d",
+        "dictionary.json.gz": "801d60f12c0b3d275bd7a8ece709ef3923b92ce73598aee4c72f703daba1f591"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0011": {
+      "seed": 7457128973113143460,
+      "input": "ac70eaf8156ee357dee8d16df554e98aeb2de137721ae0835a0e451d4fe50107",
+      "base": {
+        "A.json": "a589d87634d27e9391f23338cfd382837453389c89eda1f32515239faa028a3f",
+        "A.json.gz": "ab9888c2626d8131bf4c71dac34bcc0ccbe63357286f39a25e3e1649d8cce6c5",
+        "dictionary.json.gz": "d481963d2eedf5c7408964d1fb0314a4f4f7fdcb9ba32e8a44674ea0d2e97fc5"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0012": {
+      "seed": 16716810795848130789,
+      "input": "a8c9c9b9e49defe9e50991d62710e18f9438a9d52c6190ab9c49bdf576d8208a",
+      "base": {
+        "A.json": "826d03a8d6cb7aa282e51dd01c5fd0ccbfd221f3a3c570aeba9bca4522871fdf",
+        "A.json.gz": "17e29178fb6d415e02a140f78d7e620f63fa69ef33eb9410f05bfbd1381a5345",
+        "dictionary.json.gz": "5c031296804914d0bcaa7a81f90a62e3ce3bd12817662320ffd9f1a92538aff8"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0013": {
+      "seed": 5808031267484901744,
+      "input": "bc3d5c9c66a4e1a90762dc47921563163c3642dcfaf9141d56edaf2a6559aeef",
+      "base": {
+        "A.json": "7519d7e767ea0e5bd7b0546ada8bd1033b19ec8fff031dd17647f6dc151ef52a",
+        "A.json.gz": "34f3b8e52fa9287e952a4e892df1b5673362b2398c425af3bc3c0baefcdee10b",
+        "dictionary.json.gz": "97176315b092a045f0b9f75569ebbd827d1ee0a4504ad8a6e91809519789aaff"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0014": {
+      "seed": 15803890356316861912,
+      "input": "4e58cbb5659715827408c4758d29fe77b78b969d5c9ce233c69437cae8944545",
+      "base": {
+        "A.json": "beeb3e111ce2f654b07c0cb4aa8d71a4b86fdc0f93305a57928a03864faafca9",
+        "A.json.gz": "5dbdf679902fd484109bc1afec5daa3b28f9cc10d06dcfda14a56e0e7c6fddf5",
+        "dictionary.json.gz": "63cdeca0483edc568d085402a6a31b7c9991161bafb49c6969d505260670bc34"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0015": {
+      "seed": 17699484841202939137,
+      "input": "9b44a0c0bbfc723c5d45a1aa9198653af8c78052dd03c7d330f7b7ce431ee2e6",
+      "base": {
+        "A.json": "2b3ce720f36fc7cf0e63cc4adb8d7f74420c91116a52df0ea1564a0ba687f587",
+        "A.json.gz": "3064e57eca1e826a5b1625d86c83f2ee62e13d30cd3e949aadbcfbbad718d048",
+        "dictionary.json.gz": "fa38745475b8e324048eab2c6e0e6d1be3d1d904d7f8a937ba1078f185e3b913"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0016": {
+      "seed": 7860291642230229782,
+      "input": "f8f4cc33a97ca2a3a9e98079553d8ef967c447cd836c58fa9ce1e5269f0be5fd",
+      "base": {
+        "A.json": "06ab7b36b14eb28673c28e4eab1b68b1fa6712d99b61d62ba894c8c20cebd5cb",
+        "A.json.gz": "3906c876fc0c8802af5d5794386c45cef960f1b5adbf9fe9db80b4eef26ba6a5",
+        "dictionary.json.gz": "9444968bd20a7f64f3d2d14a9d260ea86555aa776f7241355da550ed1b88ef12"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0017": {
+      "seed": 15592293807268579055,
+      "input": "274227ef5458ed2bef31f9e46ea3381c608e80e051999fa829098ee09ce26622",
+      "base": {
+        "A.json": "a898d9fb9c2c7aaf905b4a8bef2e1c956ccfef2febef3e394890ea9e5cdeaa16",
+        "A.json.gz": "125b5f32bee22eb4b1877d06e9767d60ba91af5e9e12715f2bd213d6121c7f72",
+        "dictionary.json.gz": "fdf307b6b5175f61ac7bdb1712ee8abeb021df6c8332d8f518bcc8c7e3660845"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0018": {
+      "seed": 4441155489272802652,
+      "input": "e5d3dfdc487b4ed54f0faeb491a7059388a8f5950f0481195f8ba85b49825dc3",
+      "base": {
+        "A.json": "e7511b79a7ed3730b8aadd70fc0383f21dd9fdfab2280cb84084f1c4e32600f4",
+        "A.json.gz": "48604c7766333d707fefcd0b46fffc1ecd1136291d8515f124cb95da1956cd98",
+        "dictionary.json.gz": "96b579dc4fde6e5497dc6fb034eee430bb06644ca2c334ea85bdebb8abee450f"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0019": {
+      "seed": 13288084978690503468,
+      "input": "9cce6be6ac9bb6d7686d3dda055e31b63516acaf0a190027ead6a1d39b26d21a",
+      "base": {
+        "A.json": "78dd50b61f279056ea316381fcc35a6e0ca52c7d0d79a8095a3d6ec6fde799bb",
+        "A.json.gz": "6da1d98ddec134929cf7aeacf47a4cfc989443846d2fb7897f2b44bbedee743f",
+        "dictionary.json.gz": "cbfb106ee462b995b76242e0c0391c1595616a7f75e15f267fa9d3a92a648fe6"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0020": {
+      "seed": 13341717811895807394,
+      "input": "46810500c30967be671c0768aac17e10958a63a3af7675401ce9510c5e322983",
+      "base": {
+        "A.json": "08b8b52c21ccd612ffa26b062906f1b6cfa54992a3a54359ee1ee4b4c8c6ee3f",
+        "A.json.gz": "2ff62275684870a3de8069801a4db2cf926dea88a4154408aa6d220188b6bd40",
+        "dictionary.json.gz": "90e12198b4c18fcf98f005d2b5543f00653fd4208d269360a896fd0272f36f68"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0021": {
+      "seed": 7322006838709577651,
+      "input": "2859ba3f028b05dfb559ae454fb0132d65e2c133b1f7dd600e0c86e15e93e708",
+      "base": {
+        "A.json": "e691e922c46fd1871c8ffed2d46a67320571e84f7755f34fc6202003c8a1b488",
+        "A.json.gz": "94d40faff6a6bed1d66e5e7edd21782f063c5b7ff6d3091e2a64cb9e056356ef",
+        "dictionary.json.gz": "f360dda2fc2e6075b0cbe78d680225a8787336c26cfdffc0282389448781ba79"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0022": {
+      "seed": 1237940575587955620,
+      "input": "89aa9125cb3ff6b98f35ae5d60afc226f3319516b2d0e939fbe7731e59184495",
+      "base": {
+        "A.json": "cfac4e481c1fe40b82abe2e42901a128121dfbe274cf56536ed07bcc768fcbe2",
+        "A.json.gz": "4559a3830a398d1e378318866462fb3f04d08b0d7d7b6627cbcdc078196fe15e",
+        "dictionary.json.gz": "1f197af5903a34e08324473851e9b77053f1da8ab6b8a0c5f12b8e965c4e39d2"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0023": {
+      "seed": 13823207266279329183,
+      "input": "cd352fe696163164125ddd881ac231e11ab02920eb37db8301c269c3252aa704",
+      "base": {
+        "A.json": "b9fa171c1d513eb394aca49b5ce6207c6b99adebda5f739930138120d139771a",
+        "A.json.gz": "9cd29d336f3558efcd3ec087782c38e972155763a9b49dc5f7a6a0c3abe290d3",
+        "dictionary.json.gz": "83f5f7daacd7775b7b8fa283caacdc868d6685a89bf35abfddf15ad97ce8e395"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/bio_pop_growth"
+    },
+    "q0024": {
+      "seed": 11015576382802704986,
+      "input": "5c6f60d11ef2892c908a91109f2f943ba9a13cb7b23edf66bd5be3c1612605c7",
+      "base": {
+        "A.json": "f832afd0b0f8c49bc5adeaeed7ea5123e90c98636a970dae222a7e6771721b57",
+        "A.json.gz": "0767e4106d820271781042448b738c505cb7c7cd4f86677b1e5652bb62a8f9a7",
+        "dictionary.json.gz": "2ab5fccf8251e2dcb6936e8b5a006ae95f54e57563c46a619dd7c3fed8493efc"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0025": {
+      "seed": 14225562175838241819,
+      "input": "8b34fb7dd4733d9703f5dc34819c6976be5ca00fe439285ae646109dfce2d115",
+      "base": {
+        "A.json": "60bdc4e2788846428f12a196d8a8980422e60055d755b4fe319211ed0e97dba4",
+        "A.json.gz": "915cd828d5df192a39f8a28e137bf266b0e9e0325c040f0a1791ab9594db98f3",
+        "dictionary.json.gz": "cf72949bc466b092a5c1e47355173600d4b5099ecceddbe84e5835cf7dce9112"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0026": {
+      "seed": 11678176999704013806,
+      "input": "876497a5813d34249ae19e34228609519351c8280a82ddf855bd5e419a14d3f2",
+      "base": {
+        "A.json": "923e6831d3cb1dadfcbdbbb80a8514811eaf686a43aae7a5d19d4f8b9f57cd23",
+        "A.json.gz": "1ae2d58bf69873e1933e2c8587c65f5bc1165c5ea78d34592169fa441cad1118",
+        "dictionary.json.gz": "455e04e785f5cf743fea17727f18d482a4d5fa47fdbc6feed19ba4e2463fca71"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0027": {
+      "seed": 4288008592575656823,
+      "input": "2d8d82abeaa4e6103f2cbf0ac543d7faa35db32f13a973746f89d84adf6880f7",
+      "base": {
+        "A.json": "1b163aabbfbd3977046b6fa104ff962c8d6efbdb1777d3b33ae85189ea4592af",
+        "A.json.gz": "1f928bc062fe00679cc73697f86c787f9fdf850c05d597285bb3a783eb42dfbf",
+        "dictionary.json.gz": "e62e4cfdb318c9c6a17456e9cc77de55e36d03c1a9e6f45e801dbf86901f389c"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0028": {
+      "seed": 11132217486276986683,
+      "input": "f53ddf363283c122dd12268ffc2d38ba46154ce040288daf3b3c00a57e1ccfbb",
+      "base": {
+        "A.json": "edea3a0b0d675805c604f17c3230e1d424791478c37b802afa6435c21ed97f4b",
+        "A.json.gz": "a1c436d3c822e0104c8d643ac71173d5bb74c665640ba49fdafbb258cc59959f",
+        "dictionary.json.gz": "a233be57d60e8662678089e50c615b6f07e77b42caad6cb5cfd1f740345b7523"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0029": {
+      "seed": 7429768436437613897,
+      "input": "66810c87cbf78d4d6eb30676b8e8ca379fd712a75c556458d8d809b22e9d8a67",
+      "base": {
+        "A.json": "c233bdcdab4e319dfab3185f858e080b07e59ebb10a934a613a31ba6afca178c",
+        "A.json.gz": "43f817bbf2ee4a707da06788be35063b7721feba495be4fd7f873039079f261d",
+        "dictionary.json.gz": "9a91b37d91d7fc6c5fd9988ef881f8ffd38d7163249671a450e310264e5bb426"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0030": {
+      "seed": 6419770408126140306,
+      "input": "d1cb6d87bbd75f8cfdbdb9e9369bbd934e6cb91c6b4980d64afea3aa78dde542",
+      "base": {
+        "A.json": "8a54a372ce6ba1ee060416d69a7c8bd712b29c2bddffef51921374a68b23f990",
+        "A.json.gz": "04b7ecc9c98a48914a3ee52b143fae059bb4621ae30f3883ebed382a9e8aa91c",
+        "dictionary.json.gz": "02c4b5d5c89fb9e290aebf1831425bfb39a284f9830791f789ae60b07b988744"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0031": {
+      "seed": 8348922551116773219,
+      "input": "d959bb364f1de695f4f43363da3e7e901205bf89f34ab6aee0924bd7400e191f",
+      "base": {
+        "A.json": "d03021e8b2b3ded8dd4c56eac9cf4027d8be25b1729f614b44a1c30bf9ac9c02",
+        "A.json.gz": "b8409a8d5c00704dc4ffbb1a2bbf859fac39f7f32d62f9015d8c1f408563121d",
+        "dictionary.json.gz": "19f63aca9338717065a7e4e16c60ea6357061ba7a1df2ba02e80461b91559cb4"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0032": {
+      "seed": 543805086302135646,
+      "input": "437330c1170a7c146438ebe8bf36d1a41bd0767e608e923d31225e57c42e98b5",
+      "base": {
+        "A.json": "963761328c737b23a88046c0782c7082f4dcb14646060eca16b08f9e1f5b5c52",
+        "A.json.gz": "19b5cb77fc0343e62717c186804773286b93507776ddafffdd873a453c5d2897",
+        "dictionary.json.gz": "fe42465496a9aca94e9aa74f9ca6992ef9bb0fd4ec8f23aaa329f66964a12a4a"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0033": {
+      "seed": 4931196244070749670,
+      "input": "3a3d4476c135276f9a6906ea21f9f540349baefec12f5d3b29ae954938d2dc11",
+      "base": {
+        "A.json": "539dfbec67f59120fd9186e6e6328983389d1eca1811ff45a5d22a10c7b1d08c",
+        "A.json.gz": "585df91e871ef9390418afeec3709413cc2b152598cd71e7f6b85514babc7f4c",
+        "dictionary.json.gz": "0dbe1703367d37f2d3c8add1677fa102c1d036c041e5c18b0b1b27a5e0f52c8b"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0034": {
+      "seed": 8799580117457814066,
+      "input": "4e50679971d48ff1a371318dbcedc523ee368b1ed2f2e04dccca57ec0d913b8f",
+      "base": {
+        "A.json": "3aaacbd0d2303df3caa33444d1efc5f1b8c6dc2166166358f7dad8dfc1ce0d27",
+        "A.json.gz": "b901fb5defb9883be442c8fdea5fbeb5b4f3dd325d8543a264325b4d05771fba",
+        "dictionary.json.gz": "538e7b7f13cb1513e0f5f415f44dc641d0e8381bcacbaff0991b8bbea10082fb"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0035": {
+      "seed": 4549117163084073586,
+      "input": "d031855b4d0e348074b6a71da2b6efab390eb0d5fecd6889542d1a1ba6fc5c4d",
+      "base": {
+        "A.json": "1421c0fba44f15cb6d56cc5e98e2a335f2d1441b39cc9ab450887db7f78f2d1d",
+        "A.json.gz": "0b743e2844b3f37b4e0749d09a7e9a96a75ae5f99e7a2159dc864ed6725027f5",
+        "dictionary.json.gz": "325c0fd1dbf2cb7c749275d6772e7303a4862b5abe73c9cba3f83774c9b94e8f"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0036": {
+      "seed": 17109302072905534478,
+      "input": "b942d25efe00a07808b26879891636cf16ce7d97aff43055ad0a5236375510fc",
+      "base": {
+        "A.json": "1d8e9b98247e1725283ffd404594a89e5e5fd2afbf3c7e3f6c7b41f462fd89be",
+        "A.json.gz": "1339e9c8f1e8e95eb4d262c0aa33db6b76243f69c45731d5e58815e71e2db111",
+        "dictionary.json.gz": "dde8e7051db39a07a64e805b19d90ce9cea9ab5504b5c3c7bc37ff165a0ef54a"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0037": {
+      "seed": 15635967519484471967,
+      "input": "d767377984203e566f39ca88c7628c76095d4b0aca8a45b27c6c67d6a4d5c72f",
+      "base": {
+        "A.json": "b9973767b574231f084c043d8f2f3ebd04193df0db42fc60d3c2347846d9ba04",
+        "A.json.gz": "294fabfe2497c59b2c68f4bbfc524a37069dcfd5a3fe3d31ec87f0624199f42f",
+        "dictionary.json.gz": "bb937effd2b2083e9366a9220af456b7f621c3110180ec5cf4916afa9035e9d9"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0038": {
+      "seed": 17505311219073991741,
+      "input": "354f43edd564cac30053a49502ab81cb6d060703ea8d88c514505ad378669749",
+      "base": {
+        "A.json": "472c81b71dadf929a80c4deda56be9f24193dfac9cb24acaaac4fadb72687d0a",
+        "A.json.gz": "d35f55b8b3c57ecf09df7f9ee922652582d7ac86641c9d2cb118a45959e1aeaf",
+        "dictionary.json.gz": "8cf22f390c70d92a01fb727ef7760c7bb10a2296da74954275fa410d0c067acd"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0039": {
+      "seed": 13822148735835730174,
+      "input": "790948057a105b4c6354928abd8a37c486c8dace186ac947f8ccf743237079eb",
+      "base": {
+        "A.json": "fff1c7cf8b2d82bf858c5507102988acac9ce84e38b47721b5004c0000ebeb4e",
+        "A.json.gz": "a12d18427a28e8633fc8dfd3c81939e1a5c1e53c1aa44bdcb4aca273cf1ac46c",
+        "dictionary.json.gz": "d4c25874fd34294d89212553869b344f9644d126a4ad90a71e46aa6fb2f69aa1"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0040": {
+      "seed": 4045095928871665579,
+      "input": "2ce7f29199920fd569f17c5d75f77ca0e3dc042be936bc8c54931a9249d59601",
+      "base": {
+        "A.json": "e5ad2645c9f73a3cede8d924279c9221aec4faec5fc27c3ded22629f3ab719c6",
+        "A.json.gz": "71ac89b046fc9aa948b38fc54cb3b37e2722f304238c92ecdb3e55d3788e5d07",
+        "dictionary.json.gz": "97c265ef7f54e78af3dd46a60a6ac499dac431a95eac82a6fdabeac1cc5f9075"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0041": {
+      "seed": 5581292058747729200,
+      "input": "779cb439941b380c39fba4fd660b62914d23c82abd3649bb55253b154861cad1",
+      "base": {
+        "A.json": "9a54b3ba9b1536bd5a99f062bd3ca59fffb2b072f443519db172bb0d686e3bd8",
+        "A.json.gz": "0d9bccd2a76620fab89bb010e755d5aabc2b8be9d16d1aab5e2e862d089e7e96",
+        "dictionary.json.gz": "55f03ffb27fa1eec5d6fb3899e62a1d9f44250d9901054348face8b7cdf9ef9e"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0042": {
+      "seed": 14099806255495552320,
+      "input": "fe75a1aa89c38762e532154b5eaea7cd98f4326181658273179ba3ef48cc76df",
+      "base": {
+        "A.json": "d1262d7e458476a7e19250ddff5dead21021cbe89340833b3bfe84419fc9d0ee",
+        "A.json.gz": "b7d96ed3141032fb9225e4b37133f871295200d969d039358a05bd1699c98a81",
+        "dictionary.json.gz": "1e25bc09f3640cb38e41b21e6eba40ca67cd5f15eff17952eed7c918f98368c1"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0043": {
+      "seed": 11055677591397975081,
+      "input": "d71f1ee63aa5d4c5525af8473dd2ae93a8f264a8ee779c2aded52f2757621a82",
+      "base": {
+        "A.json": "3e7556bde86093b1f0be4e59dd920243e104fadd13014e87d9c123ad43b7ed43",
+        "A.json.gz": "e119355053ee677f7c6d86cfc22aded575ba0de857c28a6645d73a38562f2521",
+        "dictionary.json.gz": "0cb6b761df2d4af2d4a13c4e233ecdce1b62974de02891dc62568e5f0424ab4f"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0044": {
+      "seed": 2572078331693783547,
+      "input": "ac4108a1e45939f1ca5605805ac7834509d55d95222e4f548f3d1ae24b89c947",
+      "base": {
+        "A.json": "c584fc28d746f2fca9622c53722176cffeaa10297a6fe5fbfd72cb30cb0b7303",
+        "A.json.gz": "468a0551e690067b04d4309784bbad536512a0a8ca664f2418491c46e215328d",
+        "dictionary.json.gz": "2059753b22017fae80d81ff1b7769ff47d890967b5a07035641eb87b78d35a5e"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0045": {
+      "seed": 4251282843837897682,
+      "input": "b08691d4ccb2c7601db5f1baf9c3206591bd3ede9859a5f31fc0e1049a545ef1",
+      "base": {
+        "A.json": "be925e5b87b9f407db6c194f4019d7c8f071f17e3730e8edc5bdff0e3a7a3210",
+        "A.json.gz": "9c8b33cc65eca78aaf75c599c3b486eb69b9d54669dec52bc30d5548b9b5bdba",
+        "dictionary.json.gz": "212834e0293dfbb6b57d9b0c4df9c56a00d95cd6ae05b95a650958604b77ce92"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0046": {
+      "seed": 3627877722095986571,
+      "input": "e34d7dd32a513c6e05ace904c967ae42f29a4897afac833b349ea86903d8d836",
+      "base": {
+        "A.json": "69440c240bd35c1cd40bc220220123a5bfb19ef5af2a09f149e260f0d0f103f6",
+        "A.json.gz": "3fbda66597758cc038063c1cb1536d8a65d51c02fe6eb8124f99947dbc3c3759",
+        "dictionary.json.gz": "34cca5eb9a474bac1fb7b551526de32a15eb474e9ce9218ac63068e8f5a45235"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0047": {
+      "seed": 12698195367946454246,
+      "input": "bcfc1c22cc47772541572dc37ad6ad7abb769e2a500a920d394df6d4c6a5a3ed",
+      "base": {
+        "A.json": "2609ae35c4bc683e62c2a4a1833e9be9fa6e37fa3ce6d356c4d3209f5150ed35",
+        "A.json.gz": "a76959f702297351cd62da274a33d7d32713fc86e0c06f34f0f218be9d21218a",
+        "dictionary.json.gz": "6ef7ca13f80486ec0d426c81a2fd85ea7730c2afbaf1498fef9ccb4538eb426d"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0048": {
+      "seed": 731810688689662140,
+      "input": "5e75ed07d6463925e79de823118ad06044474d5131ee76334c94b504a871b081",
+      "base": {
+        "A.json": "e6047a6747ecc86abae934a62f96fbba4a128c4657ad6a0998dc5bd5784afd56",
+        "A.json.gz": "e1df446594875f74381fd1e3789133680ef26ebaed6d0e896c4963a5a76b46ab",
+        "dictionary.json.gz": "21864244db84288087091118645da2f5ad38d7dae12040a644c7b3ba6ef54d18"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0049": {
+      "seed": 10597783444550564001,
+      "input": "96ca88db396946785e08041f3a2252e497224f3caa479665104618278ad5fda0",
+      "base": {
+        "A.json": "3ca09c1fa80e9cf4bc3c3848254441b683855892759d8c32122459e42d9d77f8",
+        "A.json.gz": "2f5d5bad4fdc28a19cdc739bd5993380b65b158591d8d1e1e32813191c915488",
+        "dictionary.json.gz": "62c9ec0c747b1cc6829b3bf47e0daad26332320cb51efee209b7513336dab23e"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0050": {
+      "seed": 13847297888731413523,
+      "input": "09d0b0909e907039077b49d94208f5e2f1ef8d12bbad46fa1a854862d1660a79",
+      "base": {
+        "A.json": "3a1395d92437cac8283185fb09056c1e6e50d1f600362cb96e1a521eefb3dc8c",
+        "A.json.gz": "b3c71220103f53b7a1035dd7892daaa53f7be35cca35759fae91b070f45a1fc3",
+        "dictionary.json.gz": "2b3de74b376b97a26bea51d486671cd6c039243859d60f868d70eb09be939d2f"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0051": {
+      "seed": 7958673249164485079,
+      "input": "c620e08fe6530e01bca5c6c30ca70b6c35515ff6932e346a0e62914b255d09ba",
+      "base": {
+        "A.json": "49a946ccce3fa489b6793d2c7141214579aad3c514e16d7673af05d61ecf060a",
+        "A.json.gz": "c9be41816dd46b7b173923b4fe9085dadcb97b2474c46ce821f2ac6f77997050",
+        "dictionary.json.gz": "e2a8f5fe9ada7e46f169e95ded5b78f9fab64fcd469f7f6acdbdf75a81456cdc"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0052": {
+      "seed": 6672060637788687005,
+      "input": "dd1fe642fa306568fa3efca78e7744efecd9fb3f5694e1c6753476fbda48f032",
+      "base": {
+        "A.json": "98f4eed67649d405330b90be452a018b6e445f7fd0595c35649e1bc3764c14e0",
+        "A.json.gz": "3c10c790bee9d8b559c99c3a3644a38e511520a96697bdbf7df8928f7f17e834",
+        "dictionary.json.gz": "5d80e2c5022acd2ad04298cbecca355f1a9ac4b2322835b1532b6ddbc50965ae"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0053": {
+      "seed": 8450178165852532017,
+      "input": "f67cf688205bfc637d7bb2eb0f64494ddae21cde9c54f5eb760b900491aa3afc",
+      "base": {
+        "A.json": "ccf62a86b7c599a537516b8955f8b0cb28f9bc8c040db15cf875b9fca042d3b6",
+        "A.json.gz": "cae97b430d6bacce7c6154f021351c05a08b3e1b0e65340f35506e71245d803b",
+        "dictionary.json.gz": "be3b38e90b9906eb2aa5296acaa1517670cc9895a19954a20aca2da4b1888df7"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0054": {
+      "seed": 9574486371257124337,
+      "input": "d0b598d372c5d62fffb15d7763cf28952442c5b206c7676a5a7d3c9a2ef53beb",
+      "base": {
+        "A.json": "cddd6ffbf881a1cee690c2c8ae2f24ac6e872200a80b7e497fb6f47b4aa1cdd3",
+        "A.json.gz": "2b28b45b4677e5c51a9eed84b73058c7fac5edd26707df646a7642275b0715c9",
+        "dictionary.json.gz": "d2770a8280c97cfd0c8c8aa6b862e7a0d9ee5a118b5886e63fb1ccc58965d23b"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0055": {
+      "seed": 88269280638682338,
+      "input": "70bf91c5953380566dce366826838e3e858efc4720d32925ab4368c1e4924333",
+      "base": {
+        "A.json": "5d5aaeb052e31129e1292522e6de374018363cd58e338d56317752b920701ba8",
+        "A.json.gz": "db736f253716dfac80713f2b32f76c37a100f2a4203033ac732f86d6490f2e6c",
+        "dictionary.json.gz": "8125333944c0a9f3fb9a1b80f3581eefa7ca626ebff10f9351e665771e4b7eaa"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0056": {
+      "seed": 1550800760186172659,
+      "input": "f681f31f4d31602b8e564b7f1d39a680b776e158f72c13e0f546fd69e26c43cd",
+      "base": {
+        "A.json": "57247259fc22c8869de1f1f5a7d95e0ddf595f1de87aff5d86bb5977c1412ade",
+        "A.json.gz": "0f668d8fc83d8de94eb9c7c79a9d465db3539242dd222ceb7658525d5fc6120d",
+        "dictionary.json.gz": "3274a29bfa42c341b2e15ad23db8353e98e1d640d403d259a71ebd8c39e5290c"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0057": {
+      "seed": 11369899104462950239,
+      "input": "ef489a883d167d96d4695366df2d137d3b5646f3591ebdbe0d130bce714dfec1",
+      "base": {
+        "A.json": "47b58c3310ea8df70f611dc1c0cfe5103abae2a35f7c89cb6bd662b3946876a8",
+        "A.json.gz": "6ebf7beae80cca73ccffabba35959537398115a4d172aab4cebdf212292995bf",
+        "dictionary.json.gz": "cce2f0d526ead04c5cb57dadd687483e1ea22e8ad5d474671ba553575db677b2"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0058": {
+      "seed": 15881013347716502446,
+      "input": "404b6c8fe1ea5051db1c1b6473561c616e308aaf1701822b9dfb81aeb4682667",
+      "base": {
+        "A.json": "4be9a49d87a887170a99d80c40dfdef1acaeb5b097fe578d42a36f9b129b4db8",
+        "A.json.gz": "bf86373a8ddbdba3c293406df4ea2abef8c8c10d0aa8b282e6f78c064283b8ba",
+        "dictionary.json.gz": "50831d91dd14132843715b5d570f3284cada7fe81e38aba87ddb5da081ef8fd7"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0059": {
+      "seed": 3761449382609964148,
+      "input": "7f20e56afce441c500e70b99477ea2534529edd91a1128ca968bf1732d67f084",
+      "base": {
+        "A.json": "88e412bac04e284159e50869fd22e4154d58ed7e372eb861e0099c28d498f090",
+        "A.json.gz": "f2852f6452acc3db273728168d79c1ec1365c22c4d151b1179d79de37bdeb217",
+        "dictionary.json.gz": "ef2dd87bf83bb3567f4201927b91dee268e0ea0e533ffa88dc7b1490d2db1e6e"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/chem_react"
+    },
+    "q0060": {
+      "seed": 13054507043836506365,
+      "input": "f6853d15249a60277bd46eaf0fb106f5769b1e7b9f57dba900b59a7ce2bd2f61",
+      "base": {
+        "A.json": "b3bdffc7a803195833e5c3490bbefa5f121728f8066a7b6d98fb40e6cca25da6",
+        "A.json.gz": "41e9589e22fb11ffbdfafdbdde159fe6df70a603e8d13d2eea5d622753ad3872",
+        "dictionary.json.gz": "c837061b80fe87b1fc7b3a3a3f3f57153c8943d294b899973af898eb6ddcf578"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0061": {
+      "seed": 12728635366593566835,
+      "input": "44e7a09dd77b697d69425caa63f22827933ab0d840a56020f6dd52feffc0d8b6",
+      "base": {
+        "A.json": "286ac3a27883669dc7b9e75a91a5beb9d217956711d090c271122dfbf2fed8cd",
+        "A.json.gz": "d3237192f25d24bc9f42be2f89267b89617fefd9a02d72e3d849daa5f7c7f99d",
+        "dictionary.json.gz": "b65834aff9166977e321afbf7afd8efd02bb7d467b5a277b7885afae5820c9af"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0062": {
+      "seed": 4616846839005401566,
+      "input": "c1c45b4819128d8dba367e4f0de8d58257b4326578fe5d1a249382c6573f2d6a",
+      "base": {
+        "A.json": "9ef5e297329238e50dd340e31b1429bbb77b04969ce3961c514509b9f07f3089",
+        "A.json.gz": "70e37fea5d3b39ff95476f434e6631f7684fb833726d3bcc9af4bb4cddc78428",
+        "dictionary.json.gz": "fadad6438b87394f67735dc099550903271b417c40f946740712c88f1973e7ab"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0063": {
+      "seed": 11280351608279748650,
+      "input": "59528285bcf4cfc8dee29faad38bffc7de2c5da99fc9538efd024151cbf546d4",
+      "base": {
+        "A.json": "7dd09f156558416d1841e581eee5789f193fdf3a61050857c7f0a3eab3a8c477",
+        "A.json.gz": "3ad99938bf18ae928136ab7f9e53a2b85c92f66d975dbfb08f6312c6e700095d",
+        "dictionary.json.gz": "dcc14bfec6a4ea78d8bf432c97c0a6f0308c67be61b48339c30ff5e2db234dc7"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0064": {
+      "seed": 8417614815851345126,
+      "input": "055f9e709560f02c56593ffd552436b672704d42e388c06a6d4ebbddedd6b9a4",
+      "base": {
+        "A.json": "2706d1a9f6a60f98ccef5e6a29d5155b490556faa2c4789973da1f8c0fcc41d9",
+        "A.json.gz": "956b494077470f6538de261b185b764a6d4d34e6cf6c76203ccbc06d29fb1761",
+        "dictionary.json.gz": "7289c016e7f592008d7a0f6c9fa688e931c31649aca8badcb05045fb9113ece4"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0065": {
+      "seed": 14484130614260886247,
+      "input": "0a93bb751762e5c5515f8981483ec13c5b5f9ab5900ed4f6219bcf24c6faf131",
+      "base": {
+        "A.json": "6feafe9de2140e8449dcd9952967134a850553a10c9cfcc351f32e3a3b76b452",
+        "A.json.gz": "d34706a77f91bc537de45397888ac586d814577b2ac8dc8c1316f9d1f2c63968",
+        "dictionary.json.gz": "8d8e8b98ba32fc1faeacaba0e1088f236eeba816828c2a98e804587f100a8636"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0066": {
+      "seed": 5607794181368370259,
+      "input": "8ac3b480a27047c1f8812c5c50e3462925511f6e8be6a9c14b8cc9f45a9a606b",
+      "base": {
+        "A.json": "5ab6ad9d253702eaad84981caca240f34d801537509cf891bab5d5df49d9172e",
+        "A.json.gz": "4399d5e7a2e2368c0e6108ffb8299d87e8bca94177b439dc59707666dd5c857f",
+        "dictionary.json.gz": "bb52adf620c90d2d6566df40d601421af2261cf2be25a23d9a71559f04732634"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0067": {
+      "seed": 9957981673155517758,
+      "input": "f6effef5c96f4f8b073c8e577aefcc04bbdf7bee30f39729d8e0a07495cee782",
+      "base": {
+        "A.json": "e2ecbb0d39c3b052cfa33a4aeae7e20372f1b8eefe0206885af8371c50add069",
+        "A.json.gz": "3fd451b37b0e113da4ba47d2a660d29557cfd086010566412f0332ccae80637c",
+        "dictionary.json.gz": "0788f37d923961a5534227e46793a2e710ec8173628b0df2b24d4c3d573879c5"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0068": {
+      "seed": 7342161139626271428,
+      "input": "1bd31a3eefc81a088be465fe0ef50a7109e411b309d715c66e0dbdeafb1d1885",
+      "base": {
+        "A.json": "8a5526aa54b7c80d29487d790495679528a59f237fb29be439fe0914d3041a45",
+        "A.json.gz": "7e39746bee29106d7d93cac7e9d76a52f56f1ee8846320279b4f56f7c9a8dc21",
+        "dictionary.json.gz": "7a52fb067cdaabf5ce67ae84684b618f3ddd5b8f9185a1d18415aaf1a0c7e7ea"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0069": {
+      "seed": 4717850633234024325,
+      "input": "9eb23ca3bb3534bec9ee19a4b1bef56f0c896f79f85bc8f8da3205f6cc0374f4",
+      "base": {
+        "A.json": "4cdc140744d2ccbc9899ba5d1501fe8a812f5502d13ad8e0f5b4371975567bc0",
+        "A.json.gz": "c554aef66463d7f6032cf05ef9f74b0af11842f77571f8a55b5fbecad54f5f37",
+        "dictionary.json.gz": "e52982d39f46a863bec0cc78b19734b97b222491f1fd1dfbc1705f508ad75e70"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0070": {
+      "seed": 16472926243726055657,
+      "input": "37d9931d955816c94ad23cc46e95585d5434a459ccc480452b859481b86abde0",
+      "base": {
+        "A.json": "a8565ee9b84c7bb541dc5b1a4d64e97e5a6b1046172f54c15dd3eb190426fd18",
+        "A.json.gz": "3d7fad134450684bfb2a11c7d0dc7abb0c08438af1b0aab51c7434f8d68fba7c",
+        "dictionary.json.gz": "36f7a575db4afe033b580fd98fc4289ea8f41cc9817f8113552e78ed7d61a030"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0071": {
+      "seed": 14805377037602649088,
+      "input": "193f75a9861b1dafae0a1f1bcb2c43b02b8117ace3bcc4d5d484a97eaec41aeb",
+      "base": {
+        "A.json": "8d9ade1f3b32e7785fa172991b4997c9d118d9d3c96a25fef5dfd66774b25386",
+        "A.json.gz": "a07a637d703810be0980e4289ff5253be84e4631179c317a8fc9ef7be81554e5",
+        "dictionary.json.gz": "6628548fcaf79aaaf65062a93c286d818d401359882669f3d4597fd4a6c64cc0"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0072": {
+      "seed": 13160852690853662678,
+      "input": "577399947b13fb4c15b759398377206bccff10e2a4b35973d5ad21385880bc79",
+      "base": {
+        "A.json": "d5891689ae13ad80a556bdd6c715d7dfa2758d849d255e6bb331491d50db484a",
+        "A.json.gz": "78e2d2b78f042a4ccd3805dc32380efa308f2f24e39db13168cdc71d7f139790",
+        "dictionary.json.gz": "f480dc8b2c40467961a676066974f268bd69a359e5f35f3c30938ee85126809c"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0073": {
+      "seed": 16678540520517629847,
+      "input": "31ff290dc20ce407abd1247dd05a053b52caa2c87154039f2ba4e319734ec919",
+      "base": {
+        "A.json": "c150514ec0730eb6afba7ba8536b0eb0f931f38ba2886ab535436f18853f9118",
+        "A.json.gz": "4ced3720ab1f29a15ef3309e1b82660a35e0a7c7916bb04b24dded86d15aa601",
+        "dictionary.json.gz": "08c6253b08271d3f90ed9bbdb06658625ecb11d264d8622fcb668654f78af682"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0074": {
+      "seed": 17339866836652178004,
+      "input": "41049e1ac08f258db197d71053faf27cba37b797c9d4da679f81104840eb2384",
+      "base": {
+        "A.json": "d0f019c3dbeb3d940e4b20d23c6620f7925bae55b7c5405f0a6fe8ecfebba483",
+        "A.json.gz": "0727f5c28b63560443e319966dea76dcfd4318a37e62a6512fc3be932a8ab88f",
+        "dictionary.json.gz": "6d7ac616ed15ad90ac7dae8b42f30cb56585a458d3cfedf8ab4c1fb23f8d8167"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0075": {
+      "seed": 3060454856107120181,
+      "input": "4203eefe736ee276b5f1cebd4d9219548b6ba06bfa413c2852e8d5a0357119db",
+      "base": {
+        "A.json": "f6f21553fb4d0de43ad3b82dc2f3df9b8cff38f66a4d0c19055589033e8dd740",
+        "A.json.gz": "8f146b71167dd0d852e1f25935573c627e53c0293d07c833ec5b254b81afc08a",
+        "dictionary.json.gz": "e97697bd08629f06c072ee220342bd8c351cb10e4483d99fb1a58c9ebb7f30fd"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0076": {
+      "seed": 1642428643198070652,
+      "input": "56257365ca506dd34a1a15900dcccd05ff2fff86bd2ff93af351117bc1fe3493",
+      "base": {
+        "A.json": "fbcaf3298cae4dcaa029bb271a545d274a85ccd2e8a4bfcab789cd8acb07145b",
+        "A.json.gz": "ad721a1daff5b0e54f78831f3c2dc5fe9e630f05376f085153b6a01af051d13a",
+        "dictionary.json.gz": "5b84651cd6c101e7e63ca5a6281a24bd63cf803aa0c1fef529f273137bdb601f"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0077": {
+      "seed": 16709851313004311408,
+      "input": "c651f198a14fdc8a30233c717fa7b8f34a816d4488c99bb88e2e4e17c953c13a",
+      "base": {
+        "A.json": "ea44dcfa7f076d6cd6d74955461838fa5f5c417656f10f94b00760c7a5474330",
+        "A.json.gz": "dc8e400f08f8e1c0fa5539676682b920d01393468810040cd76cef9fdbc90933",
+        "dictionary.json.gz": "861e3eeb99c3a74c522d78e6eac9614e0dcb9bb096438a66e3a61ea25ff29a43"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0078": {
+      "seed": 5950096808347617698,
+      "input": "b9ae02743783a8a51acecd7c8788e6f28d5e2181dcb27f204b9fa469a8319fd7",
+      "base": {
+        "A.json": "2aef470543d7e65247ac4f509350d76f9f7408329c3bc91c8c4fbd2a8ccbf9ee",
+        "A.json.gz": "b03ace7f3c3e86f7f05e79c4f3143508be545e65b9f9feb3a1a19a10f2694a07",
+        "dictionary.json.gz": "a790d8afc7a877f3321a867d7050d2b698fb8e9980e9f5c602381cf1b8ff87cd"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0079": {
+      "seed": 2034688726618880497,
+      "input": "df098da246ad787db1cb25b8dead64ab26f4f7ef714ed4dcdc8986d6a65a7b23",
+      "base": {
+        "A.json": "c3eb7e80535de8a2ad20c30a0c312bad99f75725af08053f7fb8148017f14431",
+        "A.json.gz": "8bb38ed8311346d7740d97fc05152ded31f2a5c4498a0d5579b452297f01622a",
+        "dictionary.json.gz": "c14616e6edf8b0dbac1644c0302d4e6bc26bff8ab6e22f5adec76eabe558bdf1"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0080": {
+      "seed": 13218478643444803415,
+      "input": "010424b3cea95238bf0fcee9e296bf9d71b6d73965b54dbc25bb506cd0e35d70",
+      "base": {
+        "A.json": "08074cf0ba11f464c40ac83a1ac52fee6140300e1e5c844d37ea2af5108036e5",
+        "A.json.gz": "d4f00f8ea9f0bc480f01002324cfd48737cad1a2c5a1f185bafdfe751abb3ef0",
+        "dictionary.json.gz": "c210dfc4bed2567dbba9dea14acd740b384d6e2ec9f3f5c4a578521c9813ad75"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0081": {
+      "seed": 7088446870954316502,
+      "input": "07e6522719daf193011951cb03ce0688bdc41a38f5b3c86be779041bfd707854",
+      "base": {
+        "A.json": "54ac7beb40a7ec9fe71defc9a87b62a1206a362255d28c84dca5a305f9f31e91",
+        "A.json.gz": "f654b89c4c6c36674b441bf1a7d73e6b166b1a6aed609c646b781a6151e4ea96",
+        "dictionary.json.gz": "e0cbf83d7436f2123ed7c3d94d93751af58ecb2b079101d94e4f8a3ef0a6cc15"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0082": {
+      "seed": 4724136379894856406,
+      "input": "0a7c55eea73218bca19320b77e6893761d755cfc2e61fba6a27afb71d3a5f861",
+      "base": {
+        "A.json": "f3ba37bee791e6c37abea2c441a436fe5cd86a415a60f41c8cd61dd26792d2d8",
+        "A.json.gz": "e99f8116371c1e7f8d2e3c7798974b8cfaf7b0ca5448da701a6a11d24dd4b3f2",
+        "dictionary.json.gz": "0c0850cac7fa0380aae648335ac85405d0a89249d430c55a21981b30983df661"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0083": {
+      "seed": 3319975293485679330,
+      "input": "2b1d2125893baaa8b953c481938292edd19d41c0196d2fe4f426d56439fece8e",
+      "base": {
+        "A.json": "c395dd33aa7bbc93fe3332fbb872a5369ab221d6f973d410cb503c79a708ca48",
+        "A.json.gz": "1e6781a7f8bf3f36eb2371ec15a118f1f1a6b52e3b4f235dbc09eb9922bb91e8",
+        "dictionary.json.gz": "4a3fe4466db59aac2f9f7880bfb69f416f1bbca752345ca8db31e2c3c1f97384"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0084": {
+      "seed": 14501216068062116281,
+      "input": "e3d582146f6be51da602a7508ac5cbf1e642ab57d0ec57761e70634a181b180a",
+      "base": {
+        "A.json": "ceefe9f3d9e30a8ff52c2f3a790095a40c20aa96bbd882aaaf0f7d598993dbd4",
+        "A.json.gz": "b19f64123ff6902a6ef22ef89d088203e307c16dbb109993e9539133da4444c7",
+        "dictionary.json.gz": "2d3ece4b366dff8c813214c97c909616c0e221bb6fc3b9d5d0f69ad0cd633616"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/matsci"
+    },
+    "q0085": {
+      "seed": 2826772989310598410,
+      "input": "b7d1817fd71479a47bf15619ad8bb8a0d28c51266c931b8f4cdae092f80c21d7",
+      "base": {
+        "A.json": "79399001431f8ecd10e06541842846040418be75fc24f8ca578747ef0b97e296",
+        "A.json.gz": "2d9d226b7a44fb0ba7f3dbaa98f1a017aacc0ca31c77db7794c948572d5b39af",
+        "dictionary.json.gz": "5260d3c7f7664032fac41702f60821a6dc5c0d50af2cca1f0d8ccf1c58f7626e"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0086": {
+      "seed": 1156556162342839970,
+      "input": "a4afd4680753e6facbc43eef41bcd442704c56c16184e5968e8af212ad859c61",
+      "base": {
+        "A.json": "9621f13d13d04378ae20f43126ddea6f59249e97364d9acf7e4212bb31a49392",
+        "A.json.gz": "55e9a484a56b9626ec527c25849ef67bd5bc097b0cb088010cc78f9d97438ffd",
+        "dictionary.json.gz": "fd1bdfafab2c644b5979f304ad02d531c19e697bc70e54bdbc94f2f708461069"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0087": {
+      "seed": 2728894074833655614,
+      "input": "9beebb7438c7ae39cc498d5d36bd810a95c23f79a2170b556ed64616ffae351c",
+      "base": {
+        "A.json": "02786d8d4d58eecd5d59945925bbac352d7892d01c658f39aa546b00f24c8eaf",
+        "A.json.gz": "aa7d7407eda2df04497f02b4301a9a5a9bbb9d7411db979a342b1327f43de5ba",
+        "dictionary.json.gz": "36110a81f33eabebdbd81add7c94e3cf6cdf7d6f35eac0a7108bb7f26410a15a"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0088": {
+      "seed": 12353887792833047048,
+      "input": "0c16bd1d99c83bd36c177eec6a6567d14fa49d7a7938ee60a5472585ddef22f5",
+      "base": {
+        "A.json": "4ac20b520a2372a0e3d8a34e8c432afa6875a80b2fdb012d9beba43d0fe8e3b4",
+        "A.json.gz": "146136202e78320d0fb567e4f61d4f66b5ff235a879d26ee6646c751a28ef1cf",
+        "dictionary.json.gz": "4511af725c02606a1da6b4095a4c9860e790d307ca80f43d23c112d171dcdd71"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0089": {
+      "seed": 17548541594946010004,
+      "input": "a9001735283dc11d61ff08c0904486919fad8740d83189c7b37188c458bb264e",
+      "base": {
+        "A.json": "13ce9187dd61fa67eed81f24c50a667d1155cae8a691da36538afed5764691fc",
+        "A.json.gz": "aba42c8f19513fef75678777a74b090598e1c35f8725e4866c8f3ea8e6aaf381",
+        "dictionary.json.gz": "b3bfb52e41fe0be2c05fdf84e324ed6050334649e599ad0292fc03b1e9eb9c15"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0090": {
+      "seed": 2901976228425333372,
+      "input": "14fc952e509f3c637a1c05b613ed8edc5a28958899cea0402e0776119d581fa8",
+      "base": {
+        "A.json": "900236fda0d2595cbe1ce371bba5e5d6b89019a9c1912cf10401fbe7e13e3692",
+        "A.json.gz": "9e15f9e9f616da4bbfe80c65934dc188156fe14a708ad124fecd64fb52de496e",
+        "dictionary.json.gz": "cfebfeef54df75c1d7299715d0a7eb7ec4a7b34c5a57a40b62f25e58b2fdb43f"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0091": {
+      "seed": 10417705266788331326,
+      "input": "73aee6b3842efcc963fe00b4e8152477fb79b4d5cb02023095a7f3575885fd50",
+      "base": {
+        "A.json": "b7a4f04933a677a7f845e68ed2adcdc2e819eb870af0cd8fa1966fce4b755ea8",
+        "A.json.gz": "640aeb4ff7980f4997184b955d2a28174a0c9a885c8cb9d7e46548de53fc0186",
+        "dictionary.json.gz": "86d9de3ad5d605d5d003ff6c2d2bcca66d49345da08dc5346f7bf5fff6c907e9"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0092": {
+      "seed": 12056656962759392119,
+      "input": "ca1e48542f7853eda3b338052e7aac9be51197aaa8a5481d70472e4833afaba3",
+      "base": {
+        "A.json": "1ec2305b52596a561d49b5a070e0c16f0c5bdb25c814c3b3898e7fb3bc767ec4",
+        "A.json.gz": "cba39746d7d3fedfbd19625e08456d7b44f80c4cf2f28ff42508f9572fa3100f",
+        "dictionary.json.gz": "e89169a7f0c1ffdba9e73981114da44aab6b983e82c9c6d58bca1740cfa6509c"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0093": {
+      "seed": 1982812723434918384,
+      "input": "cce093ebc34db6ba6258ab5c54633b9b999f5f2c53ffe20a08c691a441aba7b1",
+      "base": {
+        "A.json": "7be4df2d9f82b3cd983833f5da052dadb2965fd84c0f931b9925f2f05a16efd0",
+        "A.json.gz": "b93eccd8fd37fe0eb9ed3baa5eb67bc33f31aab8628f556a9fff872b1740e805",
+        "dictionary.json.gz": "9d867554648f7df0057a71cf0eaeb9327d580ffb867aee48424a8c28b8e4637d"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0094": {
+      "seed": 11336993815427212263,
+      "input": "59f503e5f4f1d05ec06bd6036b1089dd9357ac1046601d4cf8a7761153002b10",
+      "base": {
+        "A.json": "b51bde064c9aa2c3222c90ee8c6e21515e934b1bbb1726025d3b835f62e4286b",
+        "A.json.gz": "34ca30f7aa4021a619b06bea6f3ed2f77a7ad12014c5eebc9f876d2ba7318d65",
+        "dictionary.json.gz": "f235724e457495b4e0f7073060c5eb37656b5ec38ff24030e7be7ca905c14b04"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0095": {
+      "seed": 15805388742425680210,
+      "input": "33c71e93102877c9c943e0d47b9e077c6c35a8893a611628fea9cc3a046e1fa6",
+      "base": {
+        "A.json": "2253ae471ef81eaef9d5190d7ab61eb5b888658f21172ae3029abbacc062d68d",
+        "A.json.gz": "9944307dc4d6b6aee122243bbee06c2f9e75f3efcd14b351fcf7d2f437c9e429",
+        "dictionary.json.gz": "2942a9743f2b6aedc0d8b822a4f174b931e6c31bf96ff78d34c6b2e5eb92baaf"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0096": {
+      "seed": 15244885556897888285,
+      "input": "d24b7efaf14a4ce1cfc381df8e9ea370539ff50288681aea6ad1643b0eef1eeb",
+      "base": {
+        "A.json": "ee5048b8cd3b7a443c2e0f8c0b00e1f869ddcae3726c9907c49309b5f8d1c963",
+        "A.json.gz": "6dd113e7f33d634646447ab030a853437862d68363e61b22f03f564d0884e180",
+        "dictionary.json.gz": "511f660f47a629c411c63da56411aab9438f4d60560c667b4e98f0172d5f9189"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0097": {
+      "seed": 1047304654415176400,
+      "input": "4bc10fc9d4d06e0f9065fcd88bfdb9300babb9de22dc66bf7a29ac0236eb4f9c",
+      "base": {
+        "A.json": "9204275ffb90cc25332fdc9b7ce235e6c909783c00143b1a38c0339a24885972",
+        "A.json.gz": "6e5c79f09443af3ef220996f918c2f7102524b5d1adfd26ae07d780e89c4e2b5",
+        "dictionary.json.gz": "fe02fa8bb18f1086b531ccbce96bcf43163cd153424034f08689a2176dc6eefc"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0098": {
+      "seed": 12266475613356443796,
+      "input": "ab33bb3cc4612089c13875599a45562814c1ff5e22e1a30ecca35d7650bfb20e",
+      "base": {
+        "A.json": "c042eee4819b87fd00a3e1b64334d9febe733c4b4cc96960adbe74475cb9bd5c",
+        "A.json.gz": "4812fb49174fd1b2b9bdcd3d0e8d989d33fb2285b8b8b30ceb4f7b2c64fd4c95",
+        "dictionary.json.gz": "0c10271697da7e51e3136d095963df682de9538df266dc8d024eef8bf9c6728b"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0099": {
+      "seed": 11589605059487603758,
+      "input": "a71b00cdd583abc8e1a4711c12de25ab31ee31b55d74b07a66cdbee39e9eecf0",
+      "base": {
+        "A.json": "32267d787de86b9da52adf980775e1148ecd7f6d8248241d4e3cd29c3810b461",
+        "A.json.gz": "3c6c696fec506ad27ad13121432f1bbcdf0fb23a33d5eec3e9674e8c3621c903",
+        "dictionary.json.gz": "ee68de2fff43c7b99d75f9006d93be5a6f34477bbef1ddf9de47fdeabb304f62"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0100": {
+      "seed": 11455778159556880434,
+      "input": "9d61c96ef6d6528a48024d03c42ec5ffef782394f8f6d906eb3e326ce382d63c",
+      "base": {
+        "A.json": "527218c8525199333cbf48e2dd5a30c05935c10d028318acc9bab83fcd72c328",
+        "A.json.gz": "a801efafc249eca78f9bd67fca634e9f7d9edb29819d8ba44cb0060c18d28e26",
+        "dictionary.json.gz": "ff2e93778de21422b322bb297cf69bf506ae11c3c12169bca8630f8685ad20f3"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0101": {
+      "seed": 10561127778154806645,
+      "input": "f691600b10011670b358ae1fe200205b6f307bcb3e9399334136a1f3b0e2155b",
+      "base": {
+        "A.json": "b959aeb67532c8be250decc4cd153ea24ad190d3c4f1eacf16870d10f506d1fd",
+        "A.json.gz": "c34ac05602b26bc10b6c7838551e2104d42e9519a8f7e4c0c2f5171290cc5115",
+        "dictionary.json.gz": "4ff0424eece174f2616ee435cef1fb347a087bf7eeeade091c84bda3ab2c4e3c"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0102": {
+      "seed": 15227897273196044026,
+      "input": "c9e5225a3b96e5dffab8b593589caea9ab3729f770a166b1bc790693b7f34904",
+      "base": {
+        "A.json": "7fd23cceb6b8652026b539750e4b5631144f414d80f0bb0beaf3e9ceddc16c65",
+        "A.json.gz": "27aa15ebf0123e63563fc252cb101c8ce3bf58fa20797ba33acef51a68a10032",
+        "dictionary.json.gz": "fa785643bb534d6b5594a73ea1bfc40817c94ed5ed8d165ca8bebe3b8a34d953"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0103": {
+      "seed": 6455495903629233449,
+      "input": "b59ea0fea018b151489a274e448446858102ee4be6b518f43b620b045471f30d",
+      "base": {
+        "A.json": "331379aafda0b52e97ff6b8a4e27c262050757e074ca2567c5cf623589e11e5f",
+        "A.json.gz": "0bf502766fc97d1b451da9fb4e6d0a4949f88279ade34aff5303cb283df5268a",
+        "dictionary.json.gz": "c60bb7edfaa8363e75a6a3e468ab02ff4dd7dc79ef06b7d969fcca23c62748ad"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0104": {
+      "seed": 13916054663103907895,
+      "input": "745eac60557200c4d97023814461a5d147f56e9f6d4f31af1d7371bfca986e1f",
+      "base": {
+        "A.json": "5fe08d9bd5ccd650c6206fbde558c5a7080d56acd9ce692eac904eb78240438a",
+        "A.json.gz": "ab43ed79b91cf91af0f324db73b31f58515ea2aced04639cf068f4b168526370",
+        "dictionary.json.gz": "50cdb3890d0619d8d78ce99683bcd829cf792f1ea34a5e92322d8a08b8dbbcff"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0105": {
+      "seed": 17336286238224240940,
+      "input": "04914df2088285e6301876e8bedd438822cfd5ff6a6f7e5c08d6209c28fb5474",
+      "base": {
+        "A.json": "22799684e2bb2aa59a81813975bd74ea3e9af71a51a0ede673203b415921adc5",
+        "A.json.gz": "0e70a4474737e35db98644eb75bf73a11869fa3d8d62b304993a5f1f590beca3",
+        "dictionary.json.gz": "c678b6d21f288a0b3689d84661c96b17e52901b8c6e021ac991b676b3734219e"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0106": {
+      "seed": 17372642104285404650,
+      "input": "5d1cfd0b6d131051c0849aa877a4c0dc7222cc604185f2478824f290073bc33b",
+      "base": {
+        "A.json": "7bcfc69966e45e332e6b79c66f2b99289ddeaed3bc151748ed3379ecf966898c",
+        "A.json.gz": "f138b6872b5734bf5d31243ce16672df7b8fc99afd6bcb16c43167d20dc12a07",
+        "dictionary.json.gz": "a5573f1e83ea6c83912125497cdff6db0cf7650981ffd4cb07a2eb3782ea286f"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0107": {
+      "seed": 2524144443388452907,
+      "input": "7a8a4336f0f2c1d2b7ae7c8be5d91c71ea89e66cc6029e316986bfd6fe279262",
+      "base": {
+        "A.json": "0a9316a798d6ecec1fb978a86d5b172d4bbe81ce6e72dd3240b4f5417f879783",
+        "A.json.gz": "c577fe40c017024f2ec6953d8a5d285ce06f697ff19e934310b77323fb037f0e",
+        "dictionary.json.gz": "7e11b6b47cc683e135ca893aad1dad0bb70436b4f93d910a39904d87aa60d566"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0108": {
+      "seed": 2362669556266322620,
+      "input": "684262c6cee2322d1183df829d647362860d39bc0444a5b75a653590da5f63d4",
+      "base": {
+        "A.json": "9a093608241a5f31663b17a5501c376c8b5a2d31c2e84f82f2f1ec16c3225597",
+        "A.json.gz": "229bf06d65c8ddb88727b81c8e96cb9f5dac62a7c3186f032db2b9b15595b357",
+        "dictionary.json.gz": "7dfc577dbb5b0c7afa6a8c7dd7d13de0a1f47e7375f033205ebb78e32d87a84c"
+      },
+      "dimension": 2,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0109": {
+      "seed": 7217238861557986616,
+      "input": "4ab986dd2b11c9caf2618b3faba1a34bb604d3c1febce2ce7e68f799f5fe90a0",
+      "base": {
+        "A.json": "c63c48e415b679e0b83d7da1b69b1cc5d8f300f3db4ac21790e747a61bd92750",
+        "A.json.gz": "08e5eac7b1eaf263c16670816757a7f7a478f2d38eeedff35fc123ca5d78570a",
+        "dictionary.json.gz": "6c836353ac9428d8e723bd783c664ad99a4dc566002f7d996b13604897bc7cf0"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0110": {
+      "seed": 13926515090492369227,
+      "input": "cf5189d7c1c4b32c81d88c392e6a5ba62ac004d196bc47b0cbbb10b8d264cfd5",
+      "base": {
+        "A.json": "edc6b9c604bdddf1a2abc165b8e68e03443e04d50b7475b7ea364027221029d1",
+        "A.json.gz": "9fb75c4e507e1b2041ea3590b5978107ceb662d38536430e6007aa34c73242af",
+        "dictionary.json.gz": "00b76119a45aa0b142a758989ad962ef8124013f7061b0ea5220a8ef7992d14e"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0111": {
+      "seed": 16275241399668435841,
+      "input": "f3662910eec10a6fdfc99f2d811d871b41a3b314ba3e831af2109b16b7540181",
+      "base": {
+        "A.json": "ce0cc67f8806c3f6d02dcb20d535adde3e4dc44d6e8faa7eed47cc09bbccb6d1",
+        "A.json.gz": "7717b85cf7372078f7899ddf68aaf3a6bfdb71ac25f7fadeb2d33d91d87ef8b7",
+        "dictionary.json.gz": "cf83f2f487a3d6aa2f6b40d90d4af3a47432d4acc684d1dfb4c8eb76bce692e6"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0112": {
+      "seed": 7750592045744771862,
+      "input": "bed619aaf227e5474a5fcb1fcce4998b9dc6e26e4782150bff77d36ce39882de",
+      "base": {
+        "A.json": "8c3583d4d8cc1aecd57835650592b2e5d2a547f038614c2bbbdb1a2d84797112",
+        "A.json.gz": "ba81eeb5e3611a1d82247567a24bb4b614d0b7efa5868d5b848d010de7c0a2c2",
+        "dictionary.json.gz": "99128b804c9ed8f9659c40803dd15675deb5787f67f1de3e5b444a8fcd2f0996"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0113": {
+      "seed": 233379614635975356,
+      "input": "a418f9484c297845b05e5e508b3140295684818b316e4f86315113df393e8a14",
+      "base": {
+        "A.json": "d2cf08ff61675c4ce7997390f72606dfb5f25286e1cfa76cb6c75bd7d94400be",
+        "A.json.gz": "a3f38fabceb18f17e169228a99c35a0db4a73b6b24d703550d7665be2f62e765",
+        "dictionary.json.gz": "c72899ce15c1d9a68cbefc58334e3fb68378ffc8328800f52846aa2a99fc2b93"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0114": {
+      "seed": 10768418502885196012,
+      "input": "34178e62ddb0566986dcc5eb811775228b622290f64ebdca871c311b79f2f790",
+      "base": {
+        "A.json": "bd259ec8a3c4c1efad8961f01a7fb5b51f44b3645d085f729c266585137e9ae4",
+        "A.json.gz": "e31b2ea2911ad7efb0311e01e6192d0bbead10870fe9ce60fb38ec18df026f78",
+        "dictionary.json.gz": "f433bd3b98b1d9fa45ba8f6160a3122e4e58cd8c2f3457918c2b3007733555c3"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0115": {
+      "seed": 2140931802079757775,
+      "input": "d5a2aa898d7b4139d2c33884f48254177670bff6208574af01bb90f74c7acb33",
+      "base": {
+        "A.json": "cd1a927f4067a48a9fac06a34f906de5f262345bb224d47fe79efb4e90c9b071",
+        "A.json.gz": "671cff6d85dc3989d582aba2258a64d947f3063d8b7e3cf75776c2e5569e4daa",
+        "dictionary.json.gz": "acbe15f3ef9abfc81834d4b4719d86927ec6264f728e547be6776237de097edf"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0116": {
+      "seed": 9418405896581496696,
+      "input": "85455d1c71b355cb7340a55975299f9eff61f6fd5c7b13e60582dc4d864d4518",
+      "base": {
+        "A.json": "a12ea91e30ec057fb30752c2c0152e6da6a22d76454d332cbd8df35cb2b603c7",
+        "A.json.gz": "fc1aa3a0c4d4747e72bcd53528260ab620f0c5eff90315c06deaab241a501f38",
+        "dictionary.json.gz": "da411b5c04ffe976293324065dee73571ea5273f591401385555cf12a7540a19"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0117": {
+      "seed": 14232753081574874361,
+      "input": "7753b82dd45dd47e9b52c5704352c476bd017f408911c96bfecc3c3d4e992fb7",
+      "base": {
+        "A.json": "702a55d13eb02dba3abf2a7cce20eedb158b36c0410f6b491039718c67335fd8",
+        "A.json.gz": "6bc2a8ac093e48783367ed2472b26dca5f13f745bb36d9179416e9e85bd99b55",
+        "dictionary.json.gz": "3d1cf1163ed5fac0645e8a3375567b2ae708136790b0577ca0e1d45d6b4e1ce9"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0118": {
+      "seed": 12235234062142872779,
+      "input": "da634c23a19c83edc9bc3ad507548be3bb158c9dffec1f1a40bb4982f429fa85",
+      "base": {
+        "A.json": "a04ee6671a24fb199ffd6b5ac0074eba27bdc50800ac6a044960e60ac9a9956b",
+        "A.json.gz": "950bd0c7ebf5364923f4d5853a3e09e027313b77fdbe2718b91d3c1b47313523",
+        "dictionary.json.gz": "237dea07ac6cf4164c2de5ea506a851f205f4b9129e8c4147b1af30814cd365d"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0119": {
+      "seed": 9396714766204164757,
+      "input": "4764bd9bb1a1766ca14e91d558d945cafc404dc2a5b06e4ca13cbd543200a551",
+      "base": {
+        "A.json": "bd5cb7f324a3afc04ca769e4f35c75af2e27ef739c5eb7004db75c5dbc49cb70",
+        "A.json.gz": "5d9549ec50d6e464409059ea438d262c9e38a21a902b9c6103787c4611d0a0b2",
+        "dictionary.json.gz": "84ca3ede69b3638803675829a2d00c47eae8ebba5351cdf904858f5b40f0749f"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0120": {
+      "seed": 12142723709988468979,
+      "input": "1f3e272fa29e20a3d0ff3dc935c6271482c1c9ad4bdd56ff47aa7ccf7eb749a7",
+      "base": {
+        "A.json": "21d9e9604b3076a62286ff6d2260654d7cafeb9315bd44e6e3eb7f2d3d96ad4f",
+        "A.json.gz": "18a22fbe6c2c8705f9bc28f581180412851251071b3acbc52c80e40e8d9fdd2c",
+        "dictionary.json.gz": "045effe7c1faeb41e43f28c8c5066b2692b7700680a76e24962ca6d736f3d591"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0121": {
+      "seed": 674528593392716373,
+      "input": "35a46b7e436f9fedc136361b9130329ff22be5768b09026d9ef701cac65e7649",
+      "base": {
+        "A.json": "68f680c43dfc104adb8c8b9e4072e1aa82d4d1313e011790a8e33ff1712a7ed6",
+        "A.json.gz": "390b5d8b85ff359e7cffab26790d1ca49d2e5433655d1207dc61d354d48c19b4",
+        "dictionary.json.gz": "8c65ace5b9a0766f5a4288216f0bd0a85b493639074a6bbcb204aeef890b8641"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0122": {
+      "seed": 10038496126692296498,
+      "input": "9ac15dbce9a29c7f172b64d6ac557730f627d1da7948ff2ae3d572f333ab9cff",
+      "base": {
+        "A.json": "5bd76800b141796f96ba4ded9be0eb466f411876718c1c56b4d45e11e03e387f",
+        "A.json.gz": "757187b6b1c9deb503dd01f8b5ac081275c9037b906633743b5014ffc537df4f",
+        "dictionary.json.gz": "c335ba91505305995b618bfd843ebda7db88b476b3f03aee4e46dd693eb57712"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0123": {
+      "seed": 7497566731326018358,
+      "input": "564fd0a6ca505b4b2abe50e3a377e081edf9c7afdc4b4d5ea03e8e528492c7b5",
+      "base": {
+        "A.json": "df85a107cfe14ca3e8aedb8cf18aaa3ccfe8740bc7e5d19dae10a7089ba5bc0f",
+        "A.json.gz": "b48744f79492a3adabb792b7a1d5c92441a56a1438165782ece61135bbe7d115",
+        "dictionary.json.gz": "5e8057c80688d4ce6229d6e247ddb9075e87d6c9c060cd03622849803b795ec7"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0124": {
+      "seed": 4495868009967021274,
+      "input": "ee6d3133b3e176dba4a8e0aa1662162f5830543058014f002bc95afcac5fa1f6",
+      "base": {
+        "A.json": "9703b8cb1a8a68d4d3207e502083b9918027161df7c16355eb645bdf68f5f177",
+        "A.json.gz": "69fe6380511cb3d2b5861909f9f322f96c1c3ec1894feb8fb04e3aaad8697990",
+        "dictionary.json.gz": "b113bb97ca893ccd72848f89b4431bdaa0c01621e47c15965f879f7c26b3c772"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0125": {
+      "seed": 13350537092845212691,
+      "input": "4b87cb8b6c6afe6a297c94b3ebc36cb00091fd5133bd1682ffbe7fd04e7bb25f",
+      "base": {
+        "A.json": "37c6707d5a15598260ea92591f1189043e81c02f8b4a51ff4a0cef03f92b16d8",
+        "A.json.gz": "32c0d74e64bc7ef072b65fec6f2dea6fac7ecf00505833edac5835e1c2ca72ea",
+        "dictionary.json.gz": "e363cab523f73c66ffa73f65957f4e5ca58eb247cd83c72b02f90df5ca1ccdcb"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0126": {
+      "seed": 1197358794799747328,
+      "input": "a5cc7350c4c5416f67e6a58b4b81b1b0b3035a38bfc71525091fcdb7d9cc5de8",
+      "base": {
+        "A.json": "cfb52a0725a4a5c4ddf6774685b653170a1ebeb3e89ebea121fd2a380f29728c",
+        "A.json.gz": "c3d525de710ada8493a59942b5517cc94c846cbd2a8757e35686c1ffc7f8a362",
+        "dictionary.json.gz": "f38c43bd1a64727cb1ee434e698a7de6cbd300eedccb21a8f6b5e201cf386b5c"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0127": {
+      "seed": 13625745092516353598,
+      "input": "fb6ecf5f93c2988df18ec4add27984ae8ee29b367c9abcff6fd4f2857a19be0e",
+      "base": {
+        "A.json": "b9fe6b89896e1f5865b8e747b7cc149fcc4db2edce5d21fdb426f6f52b966184",
+        "A.json.gz": "18d6613032d13342726aae051a7ce9d47d38a75b94708b101d01ca6df31c65ba",
+        "dictionary.json.gz": "4083511c90571bd4d1169bff3df2c8c1a62c788e3f4cc0c4e0db9bd7afa872fe"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0128": {
+      "seed": 3142089242197414638,
+      "input": "16216cdb743a76cbef7affdac6ed342714cd1f4ceb36932bcfbafeb5d879a80a",
+      "base": {
+        "A.json": "4889b27d3ec8e72e165b6608c50406c8beeca6966cd936147708ebd28aae3427",
+        "A.json.gz": "4158e74057c7c721e83306384f63c8c98b9811d7ec1cc0f46e377b9df40430f6",
+        "dictionary.json.gz": "34a772db5e8e8ca0d2899989f60fe911bdfb7739f20ebbb891be9c4724e2234a"
+      },
+      "dimension": 3,
+      "stratum": "lsr_synth/phys_osc"
+    },
+    "q0129": {
+      "seed": 5443781574779015220,
+      "input": "9e298d25af71ce680f88e1b71a76b362c587f2e0434ce1738da870e1d2da6e34",
+      "base": {
+        "A.json": "08d1dbb0388300e6a8ac717dbcc9bc22644afab781209bb0ec2be40c83140908",
+        "A.json.gz": "444c82ca52518fe2e209428c3908178315d435c723324b1c8d7c4a9cbb0d97e0",
+        "dictionary.json.gz": "571afe1ed386430ad3de51b31fa9d2ebcacc76abff04e6f29538087558f314ae"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0130": {
+      "seed": 12145021991849641131,
+      "input": "9b706072755b9de26c2b8cc2fb78d77cd32dc6b389831d63d542edfef77d7b01",
+      "base": {
+        "A.json": "f5b633511519827e0f82f85022e0182903892e38f9a81f15841f13e6f0d9b281",
+        "A.json.gz": "4135ea7c877b832ff909dcfb3ed54e69d80ba69730f1e026a09d833f7c4ce4a2",
+        "dictionary.json.gz": "b8b9e868edf21b13823b78b9685d43ad9591f824b9b7e34d36a4522229021340"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0131": {
+      "seed": 4695869958694811137,
+      "input": "4661a62c0655effea90cae4bf027d6f681019b7139dcd6a24b3351e7768d9214",
+      "base": {
+        "A.json": "b8a556b800628a0d7de364af87e049e2fcaf98870fca82ca701791cc8815795d",
+        "A.json.gz": "2276c16ef902ec94bcaff4a16e6cc027db8f845fdd6bf4aea9aa1e99d18029ab",
+        "dictionary.json.gz": "24fdd001421e3a62d9fdf2a658a03362be099100f3b744c0a44d964e948a34fc"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0132": {
+      "seed": 5721951210954359988,
+      "input": "be2636cc2696ba045b789641ad84a2b5d43de724895933302d9b78fac0a865e5",
+      "base": {
+        "A.json": "a5fed50ef8439701135c51a977acc2e86b8946fd9c4e2f5695131b2c9898458b",
+        "A.json.gz": "b84c2b41a401752cb333f7c22e7f7f5e5e56b3bace7282e623fccec107c5568d",
+        "dictionary.json.gz": "b4172e8e0a1d07f3a75811107880eb201160a05b569551db9b0d0c061e026141"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0133": {
+      "seed": 17504886915368967486,
+      "input": "285b09e0b2095f8fb9389cbae0a6da7e01637970ae31b51358cb2ece2b73d354",
+      "base": {
+        "A.json": "5f01a38b2af8bff154b232dc7b2154375e587bb6e1400850f232f66ee2652fe9",
+        "A.json.gz": "ee2284fd32c18fc4c656b9f6856584c138f624c93c511637f3c86d1ad30ba6a7",
+        "dictionary.json.gz": "654b3026cd51245e6cb4f959e3b74039f1768bbaad35c68157f1493b4afdc1df"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0134": {
+      "seed": 8266266249961912043,
+      "input": "3708a3fe15294e095d44d91b31c90992a9961e018233b76d8cc1105c4178212b",
+      "base": {
+        "A.json": "6898801e907f87823f1dc44239c811e11bebe4300661d638b2192537933e0803",
+        "A.json.gz": "fb6957cb612affc86663c860f8f0f54941b6047e2fbd22d116fe49f8ccd20bdf",
+        "dictionary.json.gz": "88c26460490ba5618de9de22905406c7adf46340580ae5fe5092b4c7f339f124"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0135": {
+      "seed": 11263479763369588511,
+      "input": "5f2d88ef79ed8b36e52119f89b74404050f0b4310c27ea70c1ab52686ac4dee5",
+      "base": {
+        "A.json": "018dabb908352303ae32cc76aeae6761644ecbcfa13199120048c96a18ee9a05",
+        "A.json.gz": "07fbec018f1c9a15f876eced1639ac8405c59b12e67a90b41e02d3829019c1ae",
+        "dictionary.json.gz": "55336a7550159d61f8b6ef7cb885ebf8ad27cad635160f62069973d3c19e1559"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0136": {
+      "seed": 9029271774892211019,
+      "input": "a6af79c6ddd58e92e4f7fb640e8e8b1cbaa177396deb8afeecaef3a65dc2ad89",
+      "base": {
+        "A.json": "c5b11930d6e4e98c584acd14140ea97878673e6aaef44406d1c67a7fb0cb9648",
+        "A.json.gz": "8c919e1de89a17b0c4368a1bcd2360187b5fced829c440fe6c22f7e47759d41a",
+        "dictionary.json.gz": "44650b06be5f6e1ac00da1cabd973f6f0b53794c124dade9fd1e7e4b6856ee59"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0137": {
+      "seed": 881232191389406588,
+      "input": "871d406af571938d382f07f4202511e4c916abdf7ddd9de04a7bc599f1e2d3cb",
+      "base": {
+        "A.json": "16ae276e6e37cbca53837c8a55d020df22fddf6e61aa26cce8eeb35b68ee143b",
+        "A.json.gz": "dcb5c1ae96827c9af371215c4d2a52eacaa8f2146aafc51936b8879c9faff843",
+        "dictionary.json.gz": "bd12086243d32459d903181c0715772079b04f590c6259234264bbe083180358"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0138": {
+      "seed": 7628700748508360543,
+      "input": "efda4e4e237b15052b3a5244ec14d71849554f4d8cd689a481b439c64fdaf467",
+      "base": {
+        "A.json": "18c7e864f5bdf7e49b98ddcd741a59364107714319fa3c5a33fc85b910fa26e3",
+        "A.json.gz": "1fc175ac6a7bb8fa357ee5b063aa53b42a31ec26ba0746dd017589b1c8617018",
+        "dictionary.json.gz": "22330fa2813a16430e8cb9c0a83138ee7819c1660a2c5d6e8deecf5f45aafe54"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0139": {
+      "seed": 11646327584739476573,
+      "input": "431429763f685c6d45924b0fc15929b6f17add186e55d1d1834e95845b28d0ca",
+      "base": {
+        "A.json": "f6870dc2569142665b8c25960e312f034aa5b313cdebc46be9988c20fd3fec12",
+        "A.json.gz": "942f24739b28574890c3c89da72c3c52e5298becc3f46372723176156130cc82",
+        "dictionary.json.gz": "f3eca000b5136c8a117ff677367e872a727397ecba43d0fbf47038ade403af65"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0140": {
+      "seed": 13745585811065956844,
+      "input": "7156d1333ce9175ef1515db96e3659dfe0ec82b5cc43fb47718ec879fecd48fd",
+      "base": {
+        "A.json": "2cd6eea2b890b2160d086260d8a29e3a7fe9bfdfde29a420cb2ecbb950d3df78",
+        "A.json.gz": "8805ee446bb93576d20050b93b88c275fe9ea134a3ac39e9336ac335c1fc28dd",
+        "dictionary.json.gz": "d5855219385f3167d8f919556e1031f4aa62bdfab47768e687ee5124ea6357b8"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0141": {
+      "seed": 16490139170767651473,
+      "input": "baf0a5fcb6bb8949af13e46c9e896411f6e64cf14babb50b9960d8a308e2a732",
+      "base": {
+        "A.json": "e6f497c1bf2dc7f7231be0cc8752583d9496502976431e13828fd8f55dc211ba",
+        "A.json.gz": "dac39823273ff85e0571f537c664282e055a6c115743b2c738ad107093b348bf",
+        "dictionary.json.gz": "51002a70522e1fb98044fc771733e0d744760525dfa49549392865aedd21df16"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0142": {
+      "seed": 677558390512922440,
+      "input": "df8ea96593f91216867afca5794d544c062de9c2030c074a1a42c8e0fbe05273",
+      "base": {
+        "A.json": "f95925c5ef8dc7a2d579dbb551330d3dab19e848115475e9577108ee2566efec",
+        "A.json.gz": "235b0a1ce67780e63096ce252a551ca53542f8cb9c5dadcd8814bd1a78e120b2",
+        "dictionary.json.gz": "6d62ddc42fe4b4754edab33236ddc34c89c168bb2f731b8ec18d46bbf3637f04"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0143": {
+      "seed": 72465244157019597,
+      "input": "421676f6b5b4f7d328bdad2d8bd77e87a49d7e7a8c480fadf792224746411fae",
+      "base": {
+        "A.json": "a9d163e339315e2a5e6330ac3fc8144370bfaa394fd03036b7377ffd30de5b8c",
+        "A.json.gz": "029a185204cff656daf79aa43e1e0cc6ebba35fce7fde5f807c4003c122c9223",
+        "dictionary.json.gz": "e4575a5e35bd0712fac7d36a5c063861a30e01eb4e06335ef3620fb1b7e2f5d6"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0144": {
+      "seed": 9790711080184093454,
+      "input": "5395ff44f6abe9bcad442b0014d66d2f70929ffc5d7321fa85d532954c8f5a7b",
+      "base": {
+        "A.json": "587e86d5ce9902a4222e54e43142710551eaf34559e3d60f9f9b8e1b96432ce5",
+        "A.json.gz": "a91dde5e39baa9aadffe958407bcfc2b8bb8d43492cde2ad2dac81da6e391d1d",
+        "dictionary.json.gz": "7673d9bca63f25937c99c776a234119e50b275a260c28cc46e8a4dd9deaa9062"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0145": {
+      "seed": 7637342735600462881,
+      "input": "6ea5f7014c2cf5d0b7ddf3826d06a5176883565ce9256fbe5ac360f6a7516e29",
+      "base": {
+        "A.json": "54e39f7f07c2e3171f769773d5d75012674bee91debabb79e4b6dc4d58769d73",
+        "A.json.gz": "cd509bd275f4637032080a5f449cd9c3d652aeb91229067e68877f7f2adbe3c3",
+        "dictionary.json.gz": "a1aac4cfc71552da350e79a338b535b9c4f8aa27222dbcff6649785c90154aee"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0146": {
+      "seed": 5326298472087052403,
+      "input": "c156427ffc0d871e704a8daf59a96ae097f56c4d8d980f23bdad0d25903f7402",
+      "base": {
+        "A.json": "243e84f821b3ca1383dfc3ef5919730e1e95419c55ae4d82647214ec64bf69de",
+        "A.json.gz": "bc7d225d0c15b0274fffd4c6447f104e4f334b6e720bc41965ff1ff39ee205cd",
+        "dictionary.json.gz": "eff39f324864f8161afcbb6876c49d437ee6a99070a83f2c598931bfdd4554e7"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0147": {
+      "seed": 18018108625712667698,
+      "input": "7941edddffc120548fe825e4fb59c619f263660f5269fc940de4b330a4bab4fd",
+      "base": {
+        "A.json": "59292121b8f23eb729107e21a7094a7e1830cd7abaf85e63014d1b2a68b4ce2f",
+        "A.json.gz": "9847c48675afab69e2cdf5dd0c3d9f9f68d9e830e25cc0975236baa200afbdc9",
+        "dictionary.json.gz": "99e09c58b7436a9b724e4bee6e9802947809638a4835803cda932826d7b347e6"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0148": {
+      "seed": 7065762182317164118,
+      "input": "54aa4d1aae891fde2cc139e74fde58fcd827cd3ed721bac751c042f08fbd42f3",
+      "base": {
+        "A.json": "9edefc8533038d167c31d1d4c67f604864e22a25e7e2b8d889af4099d6009393",
+        "A.json.gz": "b051be33c5f2b3b1b4adc749d3a4b2e2c7d96d80a4fe288b9021a224c76d6953",
+        "dictionary.json.gz": "006fe98f65a2d2caca58df1a99218a02e1d5a53e2dd53b1b3fd6bb373b71a6ef"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0149": {
+      "seed": 4832495095332072639,
+      "input": "5f63b4339fc7579b82d826422eb99aee2e40737e8fefa1440b467c597b49fb6d",
+      "base": {
+        "A.json": "c89cac46d9f7a20230d830f3ab0bc5a0c864e747a63d12f01c1ecf93006177aa",
+        "A.json.gz": "02f7a9ddff7a28e45e9f12cb20ddf7efee958882da9055075f4b3ec96138956c",
+        "dictionary.json.gz": "b73bfb925812b64a983fecd2e341b7e8a52d95626466877dddf3ed548b686556"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0150": {
+      "seed": 6851178346767341366,
+      "input": "38578202c3ccfa807726253abc788ffd66ed072b97fd651158c37bcf18a0f96a",
+      "base": {
+        "A.json": "1459a3b5a5bb5643493146834b418422b3e735df226f78a12661f9420ac5a949",
+        "A.json.gz": "745b5f35f9c1aae3409b1b830e01052ee9082df621a0aa810c3829297e63e879",
+        "dictionary.json.gz": "833a96f4f939fbe856a9f72d3c595aea834b75670ba4a9e4b68af3cfb1b0fc17"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0151": {
+      "seed": 16063934003780767474,
+      "input": "d7052447a169827ec21393ddfff2fc55f2097a8f0aa24daad42de1643e1867db",
+      "base": {
+        "A.json": "7651d240c1857bf309ac2fd87cf611f55058ddd542c2fb4c964806520a94801d",
+        "A.json.gz": "7a375ec83212918927dbacca716e4b600e056405c090741dca205e8f49dd8de4",
+        "dictionary.json.gz": "44821995e2f4b166132ec50c99d015ca65acb25a22565b117ce252c95f8cbad1"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0152": {
+      "seed": 7414784579788131956,
+      "input": "08dccf5df2e1669ec03d25b940e51ff0a6b2bd96cd41e434df388d8591639b9f",
+      "base": {
+        "A.json": "e142babbf77982a9871448cc812c1ff3826571df6ece66970dff15f7b5331b55",
+        "A.json.gz": "4bb4eb083358d8110cf692d3c95f8e67712d6566d39667eeefe4f01b6150f665",
+        "dictionary.json.gz": "541f98ff127b5d27bdc76b042f7bba3edfa7f4dc3f7f86de00f37b24f2138151"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0153": {
+      "seed": 4052915685753634636,
+      "input": "5b0035db5f98dff04503658f85396ec99a9faa71ff1035cef51aaba40544ca78",
+      "base": {
+        "A.json": "fb0220f997b49cc032517c0aae552871ea8cf335d978362b8b2dfd85e4cef686",
+        "A.json.gz": "82855968902821fb9936c1d3efc4d38e777e16aaed2454d301d1d99a62c09f9f",
+        "dictionary.json.gz": "4830d55d9bf3f546b1b3dbcc61d3c90c7222746c64022a2a88387ca1f6686b59"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0154": {
+      "seed": 11502694780648851141,
+      "input": "ceb75d2f04d616cd7e8ea5f558dd2e30b5e09ac6c705f6a4304422b26dee86be",
+      "base": {
+        "A.json": "9b1110715ae9a6e055910b760055f39d1def0c2d606bc333b94201f47ad4c430",
+        "A.json.gz": "51d91109157fa3a5bd93d6d7b803a494bfd27d89350bdc0ecb73a12f9fd3c2ac",
+        "dictionary.json.gz": "49a887332a564e2eb762f819eb34e8a25073814ca2a19ccd00a789dbeb4dada5"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0155": {
+      "seed": 2961558342906874881,
+      "input": "e6c5c48847c40b7f4a913ee82a715d8069aeab8b6ef161f951d0be8b2aabcac4",
+      "base": {
+        "A.json": "a236fae6cda820b8718132a6bf662733f769a18c1f563dfe0f0c3a1d5ee403a0",
+        "A.json.gz": "fff9b25b10ac6603ec7b29275b0aa532bbd50d511fc648062b3ab5101325179e",
+        "dictionary.json.gz": "af83ef988a3184bc8b424258694fbd2de227eba7f08b930f25c90c80489e72a8"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0156": {
+      "seed": 12672212268020512021,
+      "input": "8c83586dda241a7543bca1f4edcfd55c575559f42d751cc16f0faae970db80f0",
+      "base": {
+        "A.json": "9c67d2e805a51214f017d03393e4424eb26459f8d238455ffb9dff25a52fb180",
+        "A.json.gz": "222908e383a0d466f3bd4b3070276e70fea8eb3c22f893a7892564301022d9ec",
+        "dictionary.json.gz": "3cd20945a28695e5ae4410ef6812c8d1290ee18930a5970802acd42115ffc6e5"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0157": {
+      "seed": 17745561947985305851,
+      "input": "0e2243af187b3612f341330a1590f2c2f036c9f500fa89f7c8be33ddf57cfaab",
+      "base": {
+        "A.json": "18c6123eda7af52baeeda0ad3abd33d42e03011595052a1a5bde12fe46b16bb3",
+        "A.json.gz": "d8ce0adb1fbf9e7b966c1163b583cdf74da01203156e14d85059b1ebb7c2cdd0",
+        "dictionary.json.gz": "6e597d0ae1f1df3c9b332cffb9371ac63e7f4c0242334800e93efbad3ec68a63"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0158": {
+      "seed": 1690388835616962420,
+      "input": "961bd18b5a69ca81cbbfa3dde423a0697a81b86a705b327b972bd8b59fba382f",
+      "base": {
+        "A.json": "2aa0027a32d238faa60623902358239b31049337466f7b24ad8143cb109b0dbb",
+        "A.json.gz": "3d552b93e02ccdf98be20e736e1bf6b196f93cd55cc31620b2907ba23a919a79",
+        "dictionary.json.gz": "b0c772ab6506102b400a57ac099800a8828edc71449288ed01e9e1bb6110b1bd"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0159": {
+      "seed": 2728210194196622377,
+      "input": "fa8f052efe44293aa54ba46a6768cb103be3d39f93d03269a03cfb3cf4224760",
+      "base": {
+        "A.json": "acc3dc1d00ad3788e229dd92cbcfcb37b8fedf013cbd70ccfe7bf5a414a1e06f",
+        "A.json.gz": "a87f80293b8f41a989b39d0441b06ba5acd1651a7661df77c149da50e0dc181d",
+        "dictionary.json.gz": "b7464b29eac5d61e48d9a0b687a4648da028674e9c498bef8ca46f34ee1d3d5c"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0160": {
+      "seed": 11044751633465582225,
+      "input": "aa342408f16caccaf531e2d5ba734eaea274489787980cdd3adcb3e7f9284914",
+      "base": {
+        "A.json": "7d79f6fa010de8dc083350bbeff9309ac6810eb3cf86d5f14ba7fed56adfca3d",
+        "A.json.gz": "b26aee17b55799a152835bf8953936dd6b1317164e59cf59d0e3abf649acca08",
+        "dictionary.json.gz": "be3dc41103ea3561d922e1ac8f87b3047ba10f22b8494f614865665824910125"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0161": {
+      "seed": 14551416606016003753,
+      "input": "55eb2daa4063b263da0a471cf97d219a1135bf304225707cf59f148d4dadf976",
+      "base": {
+        "A.json": "6330c9984143a1a9b3ce1fcb902b3fa39249b65d6315464e7f9f0f3c53a29890",
+        "A.json.gz": "5b8bab055e35f7e9b556a793cfe1fff5594b83220ca275c9c8fab7d52cc28637",
+        "dictionary.json.gz": "6a34910be2d84458c0bdee475f6cc84c0e050f87bd0600a993704f0e3c9bd6c7"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0162": {
+      "seed": 4077500209678809693,
+      "input": "c991a1378b096e69311e2de38ce49b78b0e61ac531ce9619f68d10d088e83b8e",
+      "base": {
+        "A.json": "adbcbe054343e79959d66a25f65a24a07888df623488cf1556383cce6775cac1",
+        "A.json.gz": "67d0ec4c6a5d0cb02eb5f0a408333bbf80f78d77162f69f6e5b8370ded8df2c9",
+        "dictionary.json.gz": "b1be5eb3a5b1504c074e384c08d6e1bc1e8ab09280ef5a03634be2c26ee267db"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0163": {
+      "seed": 13317554090085560102,
+      "input": "3747a91cb5462f378ba2153ec02c76c58dd5d05e0f499ccb7b3c9b3b311c1edf",
+      "base": {
+        "A.json": "ac8aa65a27d652ead3b980944ff50ef980a8805e2ea46008ec0bf9290bab2f70",
+        "A.json.gz": "dd8e3687ed2b60a1a3b498a4e609ef5507e1f8892d24c9b84050b7615475ba4a",
+        "dictionary.json.gz": "81ce021a2d916d925ce7c4662eccfd76acac2b176b61933c100cede84c870c80"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0164": {
+      "seed": 1033181668956790245,
+      "input": "afc7abb348743a465505c8d97691a3b4ac7b5fad3854f549f3866d4b41b95c14",
+      "base": {
+        "A.json": "e8cbe6bca2664e918f6eb61d774f0274f7cc890a5125c2cd6728f716dbac5ab7",
+        "A.json.gz": "b7b9d00ddd1817035c70ff6c8fef6242741f40fcae143c14e2abb922217d2f45",
+        "dictionary.json.gz": "5841c3fe1fb6e39360adafa00f4eb81dcc3321d7898e5d086888214f4471eba6"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0165": {
+      "seed": 2744252470529335308,
+      "input": "eaef8c695639ebda042285c99efd16c7691031bd9873dba143fffed91f13ecfd",
+      "base": {
+        "A.json": "9a96ca1cfb4f70e3c6ae3cf99b8429f4f75c596b6ae52ed1bd3700fc420f9f1f",
+        "A.json.gz": "6399a02146bc1a73b0583c5aeb8a2b145d106b52a715011f3ab0e57781c7af67",
+        "dictionary.json.gz": "402c1dbcead1c14c43dd9c7923ded4a40e4a1d11a6d992c00e67217dda44fab3"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0166": {
+      "seed": 2598832414751958370,
+      "input": "9cb6fe4157d0bc1dedc452a965e597ee24859c7a6b002a2fc5a7656db23d658c",
+      "base": {
+        "A.json": "0789dbf04f0eda4c931d5ea533959e2a04e5671f116bd5af4784f027f2881c89",
+        "A.json.gz": "87794c17f9b6b6fd2c21c7e439ca68050eaed6f9f74ebd8ba5b32734362adecc",
+        "dictionary.json.gz": "55fb8ac688e33e0f35f636aa77521e7adbf0735c8d62e795d0f64449676a50c9"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0167": {
+      "seed": 14913750039155016764,
+      "input": "e2fd4b4b25e7082f0099ef9810c251b1ec9fcae8721ea3867a5a8144ae9e83e1",
+      "base": {
+        "A.json": "35b0a946cc765c2d1b6f73f87f05edd579c998fed8b2a56f488c75526d154edc",
+        "A.json.gz": "72d71477ec0d85dba8f6df77cbf7535889bbb078ef28e937eaa21f28d7a84ef4",
+        "dictionary.json.gz": "b1c263a330a2cbb9b1280921f38713fa36b0519850c4372ab0f08928988ab646"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0168": {
+      "seed": 5836836790738274954,
+      "input": "0f3ec2d511e306dfe7d8f96944a4939f48e027a49b9d52136d999aee84d335ce",
+      "base": {
+        "A.json": "4537073e9c2ab4d17ae90a1b01d0db29fff5f9256d2df737431d84eccfbdff52",
+        "A.json.gz": "462df3eea4cd2a11708dbcd6e67fa966a543bdaf3a0763a5a65bd66bcff9a2e2",
+        "dictionary.json.gz": "d6a164878b93a18f3669a0e24887b92d0def813ce098bc9b1e9fc284023a9997"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0169": {
+      "seed": 7869991926961530291,
+      "input": "fd60a066e58df3bb2f99451040f45fbd41319d7a5f58364e019be0975c278ecf",
+      "base": {
+        "A.json": "53ef0d2b1ad57afc37b1e707c76bddb9d46a6764caa21a3006ee6329e09f89fc",
+        "A.json.gz": "6e0e524af9bce34ee16f5cf0b3ce7cb51ee8d3ccece8cf72cbc5ab4d5a7e4113",
+        "dictionary.json.gz": "f70a8abaef606807b2b80574694583267700bf1255f93b6c595ea18c37d832e4"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0170": {
+      "seed": 17822573113952837776,
+      "input": "86fa87a615ab923f0dae70281eaa7568e67aab060424689318d11cf92969ef03",
+      "base": {
+        "A.json": "ae7c3d1d57270842bed275e29476944163ae99cfbe09fc7e5a1c809428653db3",
+        "A.json.gz": "69cb9a5ef6a39830f5da0d8a821ef713feea08f0a64e069a8e5b539fdb0d5f99",
+        "dictionary.json.gz": "c81c37ec1b873aafdd2dfd8ae290e586f2fd4fe98a36ee35a1aca17f8f7efcf1"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0171": {
+      "seed": 13834720194795770390,
+      "input": "0972c96f844de01c91b13b9654580695732154f69fdc13bdecef8ee1142924f6",
+      "base": {
+        "A.json": "aa877d1eb9ea75e6f5e19b4125caaaf2ef42456a65183d9db0e612ad6e59ec5b",
+        "A.json.gz": "cd8ce244356c0e1af5d67a4721fb713d3b2078a72b72998a38734907fd9eae77",
+        "dictionary.json.gz": "646be05ff97c6640ddfb36affca3d2c23542fe6d1b88d837942afaf8747b5b10"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0172": {
+      "seed": 272626966904158478,
+      "input": "a70ab5debf1e45e0b16c92cc93fde6dd3e8ddb13814b3ebed690947969d2fa44",
+      "base": {
+        "A.json": "e5d65e41329ca3082c6269b5e8976b23ec90b89591b8927aa7c80470a32bce22",
+        "A.json.gz": "ecc3a306c99601d50ca51aa2fab85a014aef8bee23859c482871bb993b67d49f",
+        "dictionary.json.gz": "2f9df9af5dd2fcffdf6e2551c47f8425f95ccdd04ee7201d33ec87e5f2204bf2"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0173": {
+      "seed": 3459961948952623562,
+      "input": "567c35a935b3c6295554e27b9aa959378ae76e6df78beec1f9786cbe8afbdb08",
+      "base": {
+        "A.json": "4720d7272d3142a3c0376961404d7be062022829d455196237d566e015b1da43",
+        "A.json.gz": "df2c20d0d91dc3da624c6bd07421dc0d73fc6afd0c70262d35c304eff77ea61f",
+        "dictionary.json.gz": "03ad37f4c23b65ad7e6951d24067a4155a8c6c84bc6b438f4746563423e6a3a2"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0174": {
+      "seed": 14204239622373663544,
+      "input": "3456910b8be5df620e37541b5323168c4e2e13aac4dacf29823cc8da6e5502df",
+      "base": {
+        "A.json": "b899129a9448fad6a5542c767ffb8f45e30fa8b237b5d8c60d6ddac6b17430a5",
+        "A.json.gz": "28a444e7bda9406e283da51e466de8a738f006c4eeeb6889781608855d4c2157",
+        "dictionary.json.gz": "4a06c3537dd10c7e75f038b4b7f59c1114ff8b65538ee880bdd11196ad005913"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0175": {
+      "seed": 13702454506606942197,
+      "input": "fd254a688c20686d9aad69c54f259c7ba8d353fdd8fbbd0b3700cc46d89d39e4",
+      "base": {
+        "A.json": "2c9cc81e401d76562bd3826b155a0a70ff4ec4a873e864eb212becad87542da1",
+        "A.json.gz": "ca8e1fee3066928d7042537cc78e74370afb8a4ab64906e2e958f743ff60e505",
+        "dictionary.json.gz": "d70e30ddde4b7ae39dbea739106968ea4e993d8958c0160b3b755cb6c4bf8d58"
+      },
+      "dimension": 2,
+      "stratum": "Transform:2"
+    },
+    "q0176": {
+      "seed": 16976548411341781596,
+      "input": "7b3ee949c7f46e8cf82079de90d0aac033797f83d3a5e18f0016eaeff1b2d776",
+      "base": {
+        "A.json": "c424b56a9f23c506fb8062035574a5be3844ee919cad5c114b011d7bc2a651bf",
+        "A.json.gz": "8fd38fbfe7ae9ed307e2a9577c055512ed3f8addf6bdcbde089091c37b9d0dac",
+        "dictionary.json.gz": "7c2889dd540d026789b3aa521ef5f4310741cb67fb3e67c5812546dd94d40c58"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0177": {
+      "seed": 13420178978734639887,
+      "input": "78c6d2674325a8cfdc70d4bd4429e1dac7aa9bfa4b571137f44228d85845ecaf",
+      "base": {
+        "A.json": "02bf134f689bf22b7ac9bb685e4d6d3257fc1d209de583c0164a72b6325f61e1",
+        "A.json.gz": "3241460325f99c11d8d817ab3a1d740ce5943079f5766ff946a83b35ac4c140a",
+        "dictionary.json.gz": "e85aa9022d86b1c28a38cd47fb312c8cb1d9a757df4002741c73666061416905"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0178": {
+      "seed": 3487977499543980316,
+      "input": "a32be65bf1632d305daf57152bc9876c0fac152f4ab58cdab3065933dc0d4317",
+      "base": {
+        "A.json": "2e650c4499e85ebfb4239348cb813303d5d20a68911ab3f87ab58e148be0bbf4",
+        "A.json.gz": "10c534b28937119e551283d49ca2620eb621ea6160b066539b32c8aa9c37e240",
+        "dictionary.json.gz": "9e4cb0a6fcfef5f5f0f7fe3101fdbe0dcb498b8f930f9a488e054dbd65d70375"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0179": {
+      "seed": 11599580398147691198,
+      "input": "53cedb570f0a9ce94bc59540245832d1ffb4ed6b5ce2a27064b396e0f55aaed9",
+      "base": {
+        "A.json": "bf8a60307add45d1e8dcf73e96ac1bfe841b11d89890dd09aaf8c76bcaac242e",
+        "A.json.gz": "74d2bff71f9cd0fa6ddaff5f20f0abdd43179c68b637ffd3cc263232cff8e866",
+        "dictionary.json.gz": "e3be8c922befe93192f0df115791322327475f489448e006fe1c08f1ab186815"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0180": {
+      "seed": 3924475553759985796,
+      "input": "c5ee1dd28425fb7b00584a5a0196f7cdd535813f6837459de3ae058fe987e883",
+      "base": {
+        "A.json": "0f80df1dda3f0618b4f5a4cdc26693990ef414f312ff904b289fdac47b42368b",
+        "A.json.gz": "626e1ab8eff13c163467185d8c0aa2fe427612a445de5113867ed50ed18c3ac1",
+        "dictionary.json.gz": "4bc55d10b62bb8b91655068549bf639f7ebbba90b4c7a1fff2d26fbda5719505"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0181": {
+      "seed": 1922503060573769192,
+      "input": "b82d7e620cd3eca4fae2c3b6cd832e085416f4bf71df18db02488bfddc5c2b14",
+      "base": {
+        "A.json": "80aa87de7013e8ee6d5a21990647559524b7e476c786fe8d776a72726a3ce513",
+        "A.json.gz": "97696836cc90ffcdad6a3e2ab28053f8bf7bcffc98939b5c8dc156c80aa593bb",
+        "dictionary.json.gz": "61824dd89d17ac44f62aaaf9d2fd7f17899ee7fa9f3468b54d8c7689e71490d9"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0182": {
+      "seed": 6288254798411366051,
+      "input": "58ae110aac8d608f30289303182d995fdd38dab5331bc581ec3867c0eb4fbe87",
+      "base": {
+        "A.json": "3ec6b97fcdb0f0c4811482108440d7d1fc2efa92772f31ca7bd400e183456447",
+        "A.json.gz": "cdd28002fd55efdadc31db2b60605ae64a530d7617bbc900dcfe0ca641069f36",
+        "dictionary.json.gz": "88c0efb0c776b8fa41ab9f2960f5c9e70c9085b06c221950682ffcab9daa4c65"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0183": {
+      "seed": 16120165999191433313,
+      "input": "2afe775455c555e21b67c6de6c83019083ea78b52ca14d0eaecfb524bfa93ef0",
+      "base": {
+        "A.json": "c1feaa48207bb213c41a4927a110c69e90d347f1746e3cf362ce5a6509f1a19d",
+        "A.json.gz": "ac4fb1cd7021b1aede44257764797ac4dc802bdb5636ad3ad67529fd1837ff9e",
+        "dictionary.json.gz": "cfd492c56887ac317d5f2deeff602361bb599793292ddb80fb9dee1c4537e60b"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0184": {
+      "seed": 5817359859206005902,
+      "input": "bb7b0a51eb8759fd774ddf4a1b6757944acb178c0816ca335349785d1d875b48",
+      "base": {
+        "A.json": "e2a50bd002d524ce78228ae59fa0f3fad612d565e5b2be42b1ac77318be09866",
+        "A.json.gz": "54880ab46b4aa01326a091e7893ae81aaf72192960199dc755a6f9819c086305",
+        "dictionary.json.gz": "a8a7d97d8a01823623b14f341951846df64e2bcb08705b8baa1607fafc22bdf8"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0185": {
+      "seed": 7734611966673664479,
+      "input": "cfad87d01239e830bc745dce1dd67c6e9c4699b0e55c470a2eb1bc9b8af7a722",
+      "base": {
+        "A.json": "a135a77ffe8de942ef4687906f46331c8cc80c0155562151c410ee0f96cf6a48",
+        "A.json.gz": "ed4b55a9d744f5b5c80492f52fa546f868f10224819a74f6cdf2a4ff870a981d",
+        "dictionary.json.gz": "0eba968f891122d9718bdcb1f2ade6cb1781a7b82a95e1756a913d399f86c0ea"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0186": {
+      "seed": 12608704397361295366,
+      "input": "c799825daee577676f5b77fe3c8b85353af220fa33651de671b961ca5a9c5f8e",
+      "base": {
+        "A.json": "2b48063958d9a07810cac499adb5ed5023ba4fb5fd43dbc075099d2058f808af",
+        "A.json.gz": "5fbe10ce78f32a688f99ff6cc36b00164a1fb2d1b7a613513c978f5793bddc12",
+        "dictionary.json.gz": "fe1c762bfee6b527a06f8627f96d39103fdc7d521034533e4cec76c097c61218"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0187": {
+      "seed": 13073832412381468658,
+      "input": "de7cf526c34dc8928237c45bfd032bd1c889af592060216a3ea3ee604cdc4082",
+      "base": {
+        "A.json": "47f8cc28c21ad5e6f30cb50e2917a0d34d93ad62193e19311b77e636eb138f69",
+        "A.json.gz": "40a839ec1c849a11e15aafbdedd7562d9b87fa1f9eb6a262123942ba0294645d",
+        "dictionary.json.gz": "d1d08d28f60448e9a06a57a24a67682f511cf2ed9ba02a7407cfbdf369d5c486"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0188": {
+      "seed": 1252152065595063136,
+      "input": "81148558cae4c552eac47b0bd98a1521090647ea9d732a32d14dfadc39e15ec7",
+      "base": {
+        "A.json": "4371a850e4ef5e6a9cff8db65a58e9970c65c76e835d93002fa815d2a9256936",
+        "A.json.gz": "f462af3df90796df2ddebcd1307e2a54596ba25c7f53d732ebd137f461d32ed8",
+        "dictionary.json.gz": "9a1a2613470b8888d2905e92d055f0e327f158642e53cdc5d726fd877eb362bb"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0189": {
+      "seed": 16348169893481128260,
+      "input": "dca9e395eb489b971b6b42c00991528e98df3212a47aa4d848d408c3dc5aff27",
+      "base": {
+        "A.json": "b2df38391f414b9c1b316a26993568c9fc655325ee8ef7f9bfe9ae7a2cb6366f",
+        "A.json.gz": "0303ba76f37e9695febe376d5755280d8b8089887c48a4c3edd22d294edc6f58",
+        "dictionary.json.gz": "d0b4f702b7d5417dfc51f0e6056a49c5c9c80ae9d25a77e6c1f01e4fb8db3d65"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0190": {
+      "seed": 4406265288953738763,
+      "input": "6c887a331b4c60bb53176b3ced81a02b16367b64aec4c5393f7f6667dddf3ba3",
+      "base": {
+        "A.json": "81919104680e636a09569b977a05b43ab6d50afb52b965374c9c0a079f2063db",
+        "A.json.gz": "6e24b3c5d5d302ae6e0f4194e3281441653dd177805ac53c14b031dc1850827d",
+        "dictionary.json.gz": "95f99116f0f4573fc3f3fcce29188df99e35e48cce210c8adf73999bffd1da5f"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0191": {
+      "seed": 2397122999279890868,
+      "input": "1c223e805b7221b4e56b6247b516119acc6ccf78925b465962c010f6e9de46d1",
+      "base": {
+        "A.json": "f2f838b8bd1f3a0acc5900aeefd30623dc1eea32e6fe5743ecd2a406ec7ef97d",
+        "A.json.gz": "08ea1510742f24768d1c88ca424d00387743791a7563467ffa229c7c230551e8",
+        "dictionary.json.gz": "fd73aaa5d7c99e6566dd4f76a51f815d0da1bda2fd0831fa8252ed7fb090d229"
+      },
+      "dimension": 2,
+      "stratum": "Transform:2"
+    },
+    "q0192": {
+      "seed": 15295113692352077926,
+      "input": "cc856187c56cb13c0a32665dbb50077157fbbbc4e611087272e61944b8866b5a",
+      "base": {
+        "A.json": "0906cd722c1eca513e7360d4dea8a0226c0169b12e4666942a4721dac1bcddd7",
+        "A.json.gz": "ccf8170beaf71b0b75fc1718449250fe0720bf58225af38a018fe3865679afa5",
+        "dictionary.json.gz": "0484f366cfb75a9909a3c8d3a66c9fc4890b9746b0b999b4a8121461d34b6376"
+      },
+      "dimension": 2,
+      "stratum": "Transform:2"
+    },
+    "q0193": {
+      "seed": 1771100566528158782,
+      "input": "97bd2499fa0067654163bb3785190fa6dd2cb6babbd057a79bf5d6de5e5019b3",
+      "base": {
+        "A.json": "89b69b63af4c22756e8ab5dd52feee6f3660b855c1e61631f29d98039d697b1f",
+        "A.json.gz": "2c5993c111aa52871f94930a609fb71a020f0a34a811cd60847d6a502a2ef4ed",
+        "dictionary.json.gz": "7432916f59001b7322ebedd63aa0c9474c9bbb6b1012c8991a593c3476107789"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0194": {
+      "seed": 9061954677238465417,
+      "input": "f8ec2bead9feea09155facc2f648320b6dedc9e91cd608589a8f1683a16187fb",
+      "base": {
+        "A.json": "3748dc4cc884d2fb3ae9a9c4f23c207477ccb33eeca95d5a99f612cb5980326c",
+        "A.json.gz": "56a874e2ffd818ec1122dcee2e23a5f6a6a52076489b343deab0d973bc659702",
+        "dictionary.json.gz": "6cdb90182b579b116cb66a9c924b2cfd5143d55e045ca0f2ff37a8878a809564"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0195": {
+      "seed": 15350801222097439786,
+      "input": "0018c5c6f863b9e04f709f3795e063ae9b9d1ca4a97dedaa3497177891825c90",
+      "base": {
+        "A.json": "7da16536e54bbe4df2485054975ec2b6891597045e1ee06e2793e98db7429eca",
+        "A.json.gz": "d40427d84848eb6bb14602e70899028311793fae9fb6dc57f6ab8374c35e08eb",
+        "dictionary.json.gz": "2747702b5b0ed8d95035249148cea99ac1a9e4be689010561c8a3c0c56b72b64"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0196": {
+      "seed": 10736106546429913517,
+      "input": "a3ac4c9774f5b5edd8edcc47bad957a15b6ed869a687cf2f36609831c2460391",
+      "base": {
+        "A.json": "d04705485194814755f234bef7113b84c7f196f2ff5dc3ef40cb100bd614280a",
+        "A.json.gz": "99fb2d4d9b6e4c2d89fdb2575af9b3d99713a8e280c4a8b3d63b341fb74ee7bc",
+        "dictionary.json.gz": "66734705426102d79e5277a137d0c2e0e11368f1eabbe850b8e463b62331dbb7"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0197": {
+      "seed": 5040886373231373439,
+      "input": "169d64a535f6f89f1f46e03344ffc0c7d87dd8b9e7aece8533fa72338b937fa1",
+      "base": {
+        "A.json": "d127edabec3b2ec974d942f40fc1c2f4b8572f316feec2fb780c8daf14f7fb62",
+        "A.json.gz": "b8ea070163cf9c85a2cc73e3e618b5e0dfd4e3d1d41005e7562c8fb79b646021",
+        "dictionary.json.gz": "54a08cb4e27588f9adb4ed94524c44bf8063c4da95dc5e0e7231340db524c715"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0198": {
+      "seed": 15749123124852592094,
+      "input": "32b78cfe55e010adb7ffd66c4395139e058dfc80082631a00bf4123cdf84ac85",
+      "base": {
+        "A.json": "279226abd88405148172eda5788395f64725c30db4ed9a36335ef55a152a4ff8",
+        "A.json.gz": "659f2b8b691ba0d0c2173ecf4ee43c9b01e050b4bd695e5135c0e3cc006e0c74",
+        "dictionary.json.gz": "9862c5a314fbae86a8dd8e21bdaa3097c522733dbf3d2fd17f38a7b0e1470d78"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0199": {
+      "seed": 18426439469663411991,
+      "input": "b83df35dae817825adbe85ffe2a0fe0e1cd245a1fbd1935b4fb2121f780cf914",
+      "base": {
+        "A.json": "94d0e7431a77237d71a62c7f59028dc3045119d58ee8e87f61579567735d9de5",
+        "A.json.gz": "f57fbe91f087f6123f67adeae3c32a9fc3ec84dd4571fd7b1a1a61cc50791bf8",
+        "dictionary.json.gz": "a8a48e9efdaef6d873554de9bf6450a62f3736aba022d892ca38a50560530efe"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0200": {
+      "seed": 11329465380688790716,
+      "input": "22881addae2e01f26316ff6cfe7cf5c67911cc730533584866864922139eede2",
+      "base": {
+        "A.json": "166f24a38a34e3dc4e322adea5b0b575ffe3a08ae0af6a79995a8cc508ae91b2",
+        "A.json.gz": "6be7b102639fa2dd8c4e670782da8bdf41e6e8a1c6b549a324717104f8425042",
+        "dictionary.json.gz": "76b88c2fc7f94ee9f1de4ae5d6a36a62df0a9d4471da4961d3e15b45973c1d10"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0201": {
+      "seed": 14723907864532185525,
+      "input": "0770656edb55dab3a943f16ac04329edbca91fc8411052fc104b33d6159de033",
+      "base": {
+        "A.json": "d15a6303db5f3b29f16144c292ad5f082df09c58b9f6a53191a5dc07164f5e78",
+        "A.json.gz": "0c1e61f6f892852eb6034e9b9739a8f0faf86b4650b44c12edf5cc9bdbd08ee4",
+        "dictionary.json.gz": "cfe85498a488c1a961d4194851950e326733477fe79dc845a5de752cd101c91e"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0202": {
+      "seed": 12494065952700778742,
+      "input": "2e57f2f29144555e57e528582fce8a206ae7bea3d53895711538139a1514fbb5",
+      "base": {
+        "A.json": "0d36843262f9a480712e2e589174dfeab0dbfabf82a9ffc50906293f9f58787f",
+        "A.json.gz": "feef690197a4dfcde0d18ed3beb3ca6f9c0b0bde07070e93f0c6851a19bbb1fb",
+        "dictionary.json.gz": "a02d5966b7348ef6817be32a4c0b42b48b3d0f8325951c47521bc26002dc0aac"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0203": {
+      "seed": 14166795091117792991,
+      "input": "960c42086942af7536c7ce1552674df3a225407bed908c52e8d59651f2c29cd0",
+      "base": {
+        "A.json": "b2594e5cacf05c5c2611a8e7dcbbd7aaf04da5cba5c22ef09563fbac909ad694",
+        "A.json.gz": "aba5f654c755776c2d7d8f670c0ed1386dd5b11771332e4019fc4f8a6ac3ccca",
+        "dictionary.json.gz": "7379e46f0f073f5fef9ac1ec791452e1a54ee1d3b11fa8908cb82cb5b7b107b2"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0204": {
+      "seed": 10958914521943378493,
+      "input": "c5047d96192e681e319288a45d7fe217c8b26a5d22f42a43883afd513397996d",
+      "base": {
+        "A.json": "c0254f20f2ace44624b39488f22c994cda47afb44e240ee643c6aca1b499d546",
+        "A.json.gz": "3bbeeafb0d095493ec84ac0019cb5d9ddf5698b70c87fb6325a88415f21c3a76",
+        "dictionary.json.gz": "956ada179eb7ecb48cad720a3db5d1c68c0f2f7086d87b73cccafc5c4287714d"
+      },
+      "dimension": 8,
+      "stratum": "Transform:8"
+    },
+    "q0205": {
+      "seed": 11961542884039621229,
+      "input": "3a4cc5e8b7f4354cf80a4eb4b7f5224c33419775ce8b81411269214bfc007a5d",
+      "base": {
+        "A.json": "b0731027bac18fe33306b92f25304e92578a1c8f3820b0556565def264d5d6ea",
+        "A.json.gz": "337b2d5808f3ca50ca0e458c2e25f39ba77cee423d544688c9797aeecca61990",
+        "dictionary.json.gz": "27265ee9dcf296de8e473a54e1fc54ed42a49ced19340162f5288e55ac0fc9fc"
+      },
+      "dimension": 8,
+      "stratum": "Transform:8"
+    },
+    "q0206": {
+      "seed": 1289659701497913039,
+      "input": "e0980ba44ce2040fb85169ed44a70e0c5e2ae7407201cbb61f30860ecec1bb05",
+      "base": {
+        "A.json": "ccf12e5951ed6cda027a8e7cca17db397d8835d2d3a68aa4ba88106628f0613d",
+        "A.json.gz": "f91180e90b2a145dc101745d9c21ce9d21e62a35755c22b58998c80f07708aa8",
+        "dictionary.json.gz": "491efd04732f7dab696c699829cd7c54b666c83bfbcbc7b843ab99f84d729a88"
+      },
+      "dimension": 8,
+      "stratum": "Transform:8"
+    },
+    "q0207": {
+      "seed": 17062242962375594863,
+      "input": "79378e7f383e29d403292a0990443e3b2abe70e82bdb05f26c4b5a9c0151d817",
+      "base": {
+        "A.json": "1d076a8022d0a0a67028da047bd5a215ce984a9c1cc59f2e9bdaa04946e3f1c9",
+        "A.json.gz": "ae542251df34c6600b9040cb1fd6ca40eeb18b6561a5aae4667e287c6141dde9",
+        "dictionary.json.gz": "3a5814aef7bfa1bc18e8091a2660b3ac28faf4226583fb4a620fcb240ed02ec4"
+      },
+      "dimension": 8,
+      "stratum": "Transform:8"
+    },
+    "q0208": {
+      "seed": 15623531713650540466,
+      "input": "818495ce7a22e531e9583b1e342de46acc890e96de1857183d77c26daf434cf8",
+      "base": {
+        "A.json": "0ab3d205866dd1455061e4e7df8364cab4d274c4b3d1d28193b4c64d6bbb36b9",
+        "A.json.gz": "6ca333982b4372b8c757259eea5a9bd4afd3d41579a3c77f22f48025b7d5b86a",
+        "dictionary.json.gz": "cc3a587b59d087654f94d229e5dc53f622153516f5d5ce1e153556940e742b0f"
+      },
+      "dimension": 8,
+      "stratum": "Transform:8"
+    },
+    "q0209": {
+      "seed": 16223027409400916855,
+      "input": "81a6d1a46510609a892672e25bac02746617fc9c27d3f9216bb484d4647c84ad",
+      "base": {
+        "A.json": "123b5a8505d758cbdcb7cea0390edeaec7b9ea979606bc0cfd7d8c38c66499c6",
+        "A.json.gz": "1bc1da7d07ec3a85f791107e38bd19296d1b7b88034f40b4eddf28461b5d12f2",
+        "dictionary.json.gz": "311a5985d7c99f077a598f051be6dab5626ae7b653afb14d4b3720eea0d00b2f"
+      },
+      "dimension": 8,
+      "stratum": "Transform:8"
+    },
+    "q0210": {
+      "seed": 12552575027782041202,
+      "input": "b484fed19a2c74fa55fbc0ccec844032c611caf523ee0875a4d4a609001dc968",
+      "base": {
+        "A.json": "ef7d9ff0756f419b6fe03ab518eeede3b394d7ec1dcf20dfe0bb029d13a70a32",
+        "A.json.gz": "2a05766a62e30c470fc3375931853830d140fd42a890fd339f39fd29f2ebf8cf",
+        "dictionary.json.gz": "6a7f86d86221f47b7756c80c48541d58af095fd9c6eca661ab6f47d5e51647bd"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0211": {
+      "seed": 11919008027790614522,
+      "input": "aca5acbf95a784ba435cd296b3059feccd986f1b9baa4444c54b10462fd813c4",
+      "base": {
+        "A.json": "29fa6f239a32902b3b1d9d410ee84276cdf94663c4306a809999810bc624c578",
+        "A.json.gz": "ead63eea816bd551e39663fc64d0b6ff7eaf7bcb3c183488dffcb681a98c1b5b",
+        "dictionary.json.gz": "c5299d2887fb7c289d01f46ee03cd24b155c77055a1734d0f3537453f28f268b"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0212": {
+      "seed": 12520927082852225008,
+      "input": "29a53b80f8b2a3ff265e6e26cb6b49975545ec3c300694479c1960222a75d9f2",
+      "base": {
+        "A.json": "f363680c5928babaaf795227d0fce6ead0ca1bd99b8b882d4e596115c5e746b4",
+        "A.json.gz": "90132041ea78891bd094cb6ad15df8583b257a2ae86963a462509772ddd2993f",
+        "dictionary.json.gz": "5c201c25f7dda90450b5aa13af75017a63bc8c970aab49e3874fb7e738bf5151"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0213": {
+      "seed": 17453188156850178239,
+      "input": "8f614bd87809500305a2efde969cbf9bad8d9abd880f6f790f5c32ef83db9352",
+      "base": {
+        "A.json": "19c127299cfdc340b0ce091eff257833b1da5c544de651ca298690cdb24c118c",
+        "A.json.gz": "f1c058f953bebfeeb291bfc6c0a5ae2542ce9d4a77b8d7aedca00a312d96e932",
+        "dictionary.json.gz": "0b235cee350c29b195a0de8a9d6f4c46ea889cd79c44c5ec91f7a276052e4558"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0214": {
+      "seed": 6220666719515900841,
+      "input": "038a2a982426e4c2ffe93b86520dab6016383676412025be9e71fe0aa6c466a0",
+      "base": {
+        "A.json": "c0b33860afe937af30cad13a4b24049ff2d10480d2f75c32adbf4055fc20e59c",
+        "A.json.gz": "c358a3be55813a396bbefe0e010458ec9b989f981e1fd8ab3f361da452515da9",
+        "dictionary.json.gz": "7a83f443e8b64adf23fa193b8b850acfbfa746c2b100e158ac02dfe9f92cd468"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0215": {
+      "seed": 12420594116030168365,
+      "input": "9a26cca4d78cacab8735cd01517c05548745bd793aab0fbc2cbf0f88d3bf3e89",
+      "base": {
+        "A.json": "fe8faece202865ae9ffefaf59d5fc3e72077cbb8454163a3552699b95caccb2c",
+        "A.json.gz": "566f46b747ff3498226420e1bde0c2640412c961f4aed3914019921ec629b812",
+        "dictionary.json.gz": "300e0740cd3cd6fe2a14d4d2d51a7268a7782b8366b47f57ac3e4000a29da3da"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0216": {
+      "seed": 8925892114649046026,
+      "input": "185020a8af9642f2f1db64dbf3e2aafb2eeb52feda4200c5e23cceb4fbef4c22",
+      "base": {
+        "A.json": "a0ba8388c5a949b6edba999e704898e2b4b8765d83d357514da407a7d1b6f822",
+        "A.json.gz": "b66aa4bbdc2f6593cf99780706fc3e0d11cf537b3fb197030fad6015903159e3",
+        "dictionary.json.gz": "437064cc1f9c4c767463b41c0eb02db7b3d17e1cbe89424f7c9042f7a46c3d3e"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0217": {
+      "seed": 13116961057755700662,
+      "input": "a9c64a45f2b1d7d6c95a20a57c192ac51cdd8a6422eeb45d7f5296f2fd76a3d8",
+      "base": {
+        "A.json": "a827ce84cb5542025076653783f749ebba1b1721cc4b15e7d66cbae22671f279",
+        "A.json.gz": "37db75402dd1aabc3b13b989d2d2385d3e0738cdfe3a6d58d71a2c655e7e8aef",
+        "dictionary.json.gz": "5a553bf8e728f851e909cd21bf5a9540e2b218b4087e4f7c8510c9f9ffd8dd3d"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0218": {
+      "seed": 12491277260996150149,
+      "input": "a25f2403a49064864b2f875ca80d5b76d10a0ce621373d5a6f7774bcf324176c",
+      "base": {
+        "A.json": "2b68b4f8bce806646727fce293bfbe84296c9f5f36817f885d6519cdb274db43",
+        "A.json.gz": "17edd6778b179da9e75ec640593c3190d47cd3bd1bf5c96a6d8713044dd7f333",
+        "dictionary.json.gz": "da7894bc3d4d35548e3187238d029f1aad0d7aea2fd5b471be3d7f1def908158"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0219": {
+      "seed": 17167838872318576165,
+      "input": "611295252a65a14e86c6121712e1ee861e7685ee29e4dd6dd0e7b9d60d76c12a",
+      "base": {
+        "A.json": "49d0b65e607769b4627d36fc1c41ffe122d2a2ba3568cbf5ca9979e7117a5f5a",
+        "A.json.gz": "f54517b8bdf026789146f67ea66595a8b8e5394ecf021addfb62f93109b96c39",
+        "dictionary.json.gz": "3e0c6c04be1b20d2fd04d3f74b167d84d26d593740587c1cc91fd500aae31cb0"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0220": {
+      "seed": 12589005792987161619,
+      "input": "2796003a685347d98736defd30a0eae56c0df3a37e1d424b78fe93b3902ec23a",
+      "base": {
+        "A.json": "5db7a102c5fb1ac26d763d0a2023a7b3e3510d64efc47c694f92843fb35f7a06",
+        "A.json.gz": "76c1495622deee913049d91aaeb1465d8f0a3921c9a17daf6036b232ae17e2ae",
+        "dictionary.json.gz": "b5ed586111349ef6c7ca505df30034ac5cc4a2be18ab2eb67d2527da573d603c"
+      },
+      "dimension": 2,
+      "stratum": "Transform:2"
+    },
+    "q0221": {
+      "seed": 11683091012507597592,
+      "input": "cca513ba21c6b4cfe9cf90e708280ae9ab82038b779673e390bb7249d11678bc",
+      "base": {
+        "A.json": "710a336c0a5c48335a8deffdef1b201fccd01ee83db55339b1aa0369441915f4",
+        "A.json.gz": "6e9afc3ec5f8d80e178e55c3fa18f8ec30c970acf0dc3151a54407cebff92e59",
+        "dictionary.json.gz": "770bb625c7371310311a18dc4fb0f695032ac3ed2e417a6afa31914bfe1d5a7f"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0222": {
+      "seed": 15824337244392738755,
+      "input": "f4bbc55eb37f2c40cee60225daca7f4f988c5ca9e5aa0603ab5936fd974bd0d3",
+      "base": {
+        "A.json": "5605ef0f17dc915af42dbc117558c4e74a09a1a4050dd050c2a61d377b5aee54",
+        "A.json.gz": "5daf737d3c0b6317a9ca41b4c77b249718e8e67ecd01d6cbf53c6a97865f43ef",
+        "dictionary.json.gz": "ab4629ad6a3336978879fb78616f3670c8462ac42e275eefc2ccec0cedd0c119"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0223": {
+      "seed": 16693387917362931255,
+      "input": "2e28d77888a7c0d4d90b0fca74fbf8526e4bd4718556d8b703fb36281485395e",
+      "base": {
+        "A.json": "539c38e702a72273994d97e26743b183db8cb8a9df9f4dbfeadfd04b8107377e",
+        "A.json.gz": "7ba01f7a44aad7e1fd54f7fb7a0efbf09f03a055ad50f524239b812ba821bf60",
+        "dictionary.json.gz": "7983edfd5be2f8d0c169661f13a0c868785fafb86ddc79022080bb5caebfaf87"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0224": {
+      "seed": 2164093351196542344,
+      "input": "c531948f19f73e5ac0f44197aa78d2c136693e33eb135e8091520e7cc46d41bb",
+      "base": {
+        "A.json": "06950dcb8471af3563420b057f9b2f8a0644fe0ef4e60092a33fb36eec6ff76a",
+        "A.json.gz": "f9683d92d9a9b8c6a8bf9b26d054acb479db972ed5c0c953fa70672dcc4bf6c4",
+        "dictionary.json.gz": "81fc7f89f9ef3a1aa9068073db36b1d029311e6ff6a76dd80ce613f25d9b7ab7"
+      },
+      "dimension": 2,
+      "stratum": "Transform:2"
+    },
+    "q0225": {
+      "seed": 17217374537397028924,
+      "input": "8ab8b6cb2de74d91537e046c07e54e9b5af5cdebb814aa79128027529dd1cbc0",
+      "base": {
+        "A.json": "4bd549bb8257b1a895526978578064282d4bf09fee65ac50cca966824b74daf4",
+        "A.json.gz": "553ae907f5d9aee30af42122ad7f9cc374afc300d8e14803db875cf3c0af2745",
+        "dictionary.json.gz": "318d1611fcaacb22069152f6353f96d763092970d064ccf4274d15e2c5870db5"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0226": {
+      "seed": 10986999861472300173,
+      "input": "2afc6b10feb86a413f1351de48ea554f38b87fc43921ed809ea0d83b3e6ad20b",
+      "base": {
+        "A.json": "0512e9e5a24bbca7c42a223f5b22008517f11c7d417f097daf7237092f830250",
+        "A.json.gz": "6fb245267d211ea7eb4c46f26d1fd87543449697ce320c51b447eb2c8fad7505",
+        "dictionary.json.gz": "948f9e3f50c74336d16b0fdfdb7349d773a213a9a74b0f99ffcb290687f5e8d0"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0227": {
+      "seed": 7066259677279133482,
+      "input": "d73754b2b2a2de0e5c0f3a779c19e538df1801c938239fe39fafdcd1cde234e2",
+      "base": {
+        "A.json": "648e5f7b76bdd339faa2957b25fb9005209aaf3f1407f10fc6554a4b9a19e06c",
+        "A.json.gz": "ff34702b843dc04bd7e3c9ea393aa7ec1181416af95d8f861711bd1c423c7f09",
+        "dictionary.json.gz": "faa1ec983e8b9cd90ccbfe1f10c8be4066c63a34e12acb3a1cf28525db8b8ee7"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0228": {
+      "seed": 324255320035415845,
+      "input": "e375e5ebe911400dd341c515277bf7483467b47550347a4226aceca2a2ba15ce",
+      "base": {
+        "A.json": "5c2143f4cad78443dd13d78b33cc0870e48873b47c80147cf09fe16b791adaf4",
+        "A.json.gz": "81e2db36a4dabf6acdf8cc714cbe4f2b714eb1dcd07a5160cb950c17fa8a5a0f",
+        "dictionary.json.gz": "8293fc91168763d5952a46f369cc2420efa89d7e1b21af293474e6e07f96b14f"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0229": {
+      "seed": 17704823813476280644,
+      "input": "b84ac25cc7fb949cb5c8cdd8cd253d325dd0e73cf7e3346d0ad66533226b2aea",
+      "base": {
+        "A.json": "547e930b3d300a29a5940061b97946cd9993bcea9be114c24e0747e85018938b",
+        "A.json.gz": "4564b32ba1ed581806685a63d50b3b172a9674d18fb72afda3fdc262f44ac8ba",
+        "dictionary.json.gz": "4bc987b1a08b3bce433eff88801ec8161dee24c1d3610336a81b52e1b2849cbb"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0230": {
+      "seed": 12382198776999467216,
+      "input": "c7471cd5378e8606e544a97895f83bf5795f7267a1d5155fe65cb373820d2a27",
+      "base": {
+        "A.json": "ba7e65323d660a11360e98d8751425de666189c5c2cd6ac928c808b099b05b6d",
+        "A.json.gz": "a3e9b9ed0aed1d8d7cb64cff8329162ecd2f9d0e7181cae294cfc6e38e82a7fb",
+        "dictionary.json.gz": "cbdd938f4cdf39ead14a0f1ec5601c24eb9540c751afe2b69f1ee6388d4f4eca"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0231": {
+      "seed": 4196319851004007967,
+      "input": "83f75fa15b50cdc602da48553001a09d77dfa619dcbe90d4d98c4b0cf4721e0a",
+      "base": {
+        "A.json": "b8b56d815b45cceea1ca37b93fe649ab8079ecb70237f3d4be2a12a00bfdb678",
+        "A.json.gz": "f520919734e0944f1a779da18bd9cd2aca1afaebde4376ac8e259267326b5ae2",
+        "dictionary.json.gz": "5229231457f8494452e9138ce8281bc20fbd4d861e7341b1119a3721a5f661c9"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0232": {
+      "seed": 17653875464352338549,
+      "input": "06e3991df829599d0d41c652440eacfd244a3ce23dd30d438c6ca8e8ac37e5eb",
+      "base": {
+        "A.json": "b4d6212c5ca189825b8ec4e5bbf73562959940e610a35350edc165c29ffdd1f2",
+        "A.json.gz": "1a5b89f425db0705045af89fc3fb761bb0684db03353b1cc51d308353827795a",
+        "dictionary.json.gz": "70423574002861101a316851cf443a4c8c3e88702fada8ced3badc9263954cb6"
+      },
+      "dimension": 3,
+      "stratum": "Transform:3"
+    },
+    "q0233": {
+      "seed": 17124700090295641833,
+      "input": "549e8d7991a4a8ce913a118588d2e53912048a20415a4460598edc0bd9db9c76",
+      "base": {
+        "A.json": "802cd8bf1a6db7c2dfe4761e25fe575b08a1e87f57c713baf655db7654e43661",
+        "A.json.gz": "d2ab0a9696a67cb6c48724787beb3ade6bb28983b0469ab77b7cbc5ff42bba76",
+        "dictionary.json.gz": "de43b77eef3bf97ffe253fa0cee4ea0b29993e4aa6056f22c57e7f4f21f91aff"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0234": {
+      "seed": 2830856216781183131,
+      "input": "8a5054bd1d1efe415841113c44a79647373e059b6fd9063e4ba931f550a6f989",
+      "base": {
+        "A.json": "c5c94ad345525439a6d1deedf8505d7ca0b67d0194981bea0f0bacfb15eceac9",
+        "A.json.gz": "36d9acb34bb98c9d81bfc0a128f276e4652f4650844cc26ee121abad91a13b0f",
+        "dictionary.json.gz": "e7921db4c0745dc5bbc3d3f661768d6e114bd8667e0a80fc8fce7a6e7402acb4"
+      },
+      "dimension": 5,
+      "stratum": "Transform:5"
+    },
+    "q0235": {
+      "seed": 8726461561553866311,
+      "input": "e9949bf0d7bbd98a3cdb18f353f19668659d33266d1e45e73f447c00235a5f6d",
+      "base": {
+        "A.json": "5ca41b6806a76782fbcd3fc19a68d83b282fff6414641bb51f58deb7b58104fa",
+        "A.json.gz": "bb65a36cfb5791187ff9f561b379249d16a6b5a26a64f2699488b51b2b966c50",
+        "dictionary.json.gz": "1452b1a448a7e25794f4820ac3ba6bc85beacae614dd098644fc2b59f3df4534"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0236": {
+      "seed": 4571909178958868891,
+      "input": "f9b86f7706834b0b716f33b5c278408874b3091acb796b4fbd24acba1806ad53",
+      "base": {
+        "A.json": "4cc1ebacdada81d01b55d7f1cbff2835c5ce35cf8f05982e619520d9da9609ad",
+        "A.json.gz": "4e7fd94c0f9de20fec3471912f066aa05b3fe475efdd99e0b6d531bcc5473821",
+        "dictionary.json.gz": "f403186d64c23cd7260ec4e10b1704a53e6d092e16ce990e3b6dac0e1cc7163c"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0237": {
+      "seed": 16495186482307121605,
+      "input": "bc0d1d5514ee8d2b439b2139001d2e9fe190be83f5f7018e8fc3266b2282f7d3",
+      "base": {
+        "A.json": "7df4ce87a0b045c3d03e8d2411dc43f484699c43a98d1ebe85c28d4ff4c7d24d",
+        "A.json.gz": "c503adf40c703cea9e302fde44144c127281f8a7bf33aefdcf0b3efbd9cca45c",
+        "dictionary.json.gz": "76a6657396607edb9e74246fd1a42bad5544e034058e725cc4fa8b9810b65d53"
+      },
+      "dimension": 4,
+      "stratum": "Transform:4"
+    },
+    "q0238": {
+      "seed": 13701689817796855507,
+      "input": "22a8ec77fe62a4d35f1894e818043522383d1b4b450fd0d5904efa2e6d1fb501",
+      "base": {
+        "A.json": "66582c29f2c02c8b9c33ecb1631656c76b9a2c78d369a10bbbf2778962b6a80b",
+        "A.json.gz": "ce2d25ccd174f5c6623cc218345a244ad92feaa26185660ababd123ce523e63c",
+        "dictionary.json.gz": "f48feb19c5c3fbc28d4077c90a770ae28a69e22ad82d2b4f81f5eb786f382e03"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    },
+    "q0239": {
+      "seed": 221099081824214795,
+      "input": "1a49b88e42320c3dd72618a509a861405e8e9b9737b8e20d240e94f67f8da926",
+      "base": {
+        "A.json": "215401b27f1659fb5dc52c1187d5174cdacb6e69a5508165a8133cc8dd7df9e6",
+        "A.json.gz": "9a17aba7ec0aa4fbd1ca6b6b60056011fd6695963df5cf979a952573126aaedb",
+        "dictionary.json.gz": "651def3eee35dcd88bf482f6bfc4d196049073d3db45c171fc8e55d4edf5b9b5"
+      },
+      "dimension": 6,
+      "stratum": "Transform:6"
+    }
+  },
+  "arms": [
+    "A",
+    "G0",
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+  ],
+  "workers": 4,
+  "limits": {
+    "ast_attempts": 2400,
+    "designs": 12500,
+    "svd": 12500,
+    "optimizer": 130,
+    "cpu_seconds": 60,
+    "wall_seconds": 100
+  },
+  "test": "historical fit/selection only, universal sign domain, raw 20 nodes. S2 0/8 NOT_RUN",
+  "grammar": "An intercept plus one constructed nonlinear term. G0 explores the frozen restricted dictionary. G1-G4 may recursively edit expressions, with at most one independent internal slot per expression.",
+  "search": "12 shared starts, up to 2 rounds, four parents, 8 candidates per parent, 2 reserved exploration and 6 prioritized per round. Bounded multistart VP; one fitted feature plus intercept. All trials fit-only.",
+  "pilot_gate": "All 30 terminal and all arms preserve A. At least one legal added recursive expression per arm overall. All 30 complete without arm errors or reaching hard limits. At least one calibrated, contextual and placebo credit actually exercised.",
+  "score": "Original assess_symbolic only after all 240 frozen. Primary added pool HIT beyond A, contrasting G1-G0,G2-G1,G3-G2,G3-G4. Full denominators.",
+  "budget_compare": "Common realized per-task incremental CPU prefix, also charge baseline separately. No from-scratch equal-total-cost superiority claim.",
+  "provenance": "Seed and row IDs pinned to prior request SHA; no task metadata passed to solver."
+}

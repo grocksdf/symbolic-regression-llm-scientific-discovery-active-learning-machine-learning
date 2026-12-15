@@ -1,0 +1,64 @@
+{
+  "arms": [
+    {
+      "id": "A",
+      "scope": "repaired old baseline; no additional search; anchor only"
+    },
+    {
+      "id": "G0",
+      "scope": "same search machinery and added budget, old restricted grammar; ordinary complete-formula score"
+    },
+    {
+      "id": "G1",
+      "scope": "recursive grammar, fixed internal numeric values per frozen initialization; same ordinary search policy"
+    },
+    {
+      "id": "G2",
+      "scope": "G1 plus bounded fit-only nonlinear constant calibration with projected outer coefficients; ordinary complete-formula ranking"
+    },
+    {
+      "id": "G3",
+      "scope": "G2 plus context-conditioned projected tangent prioritization for expansion; exact candidate evaluation and shared exploration reservoir"
+    },
+    {
+      "id": "G4",
+      "scope": "G3 with permuted context credit inside matched legality/cost strata; same evaluation and fallback"
+    }
+  ],
+  "cost": "Register numeric caps after label-free timing/size preflight, before outcome inspection. Same incremental wall/CPU/function evaluations/AST attempts/SVD/optimizer calls caps, all failures charged; compare common consumed-budget checkpoints, do not claim equal realized cost simply from same candidate count.",
+  "data_boundary": "All historical 240 tasks exposed development cohort; reuse existing fit/selection identities; no task names/reference/diagnosis/test responses in generator. Candidate and selection freezes before evaluation. S2 independent gate 0/8 NOT_RUN.",
+  "freeze": "Original v9.3 717 files; proof-repaired copy separately pinned and independently verified on local machine; existing historical results immutable.",
+  "implementation": "Only numeric kernel and correctness program supplied now; no completed recursive solver, no real-data performance claim. Local author must register exact budgets and execution before first target-aware pilot.",
+  "main_contrasts": [
+    "G1-G0 language",
+    "G2-G1 internal calibration (separate shared-skeleton diagnostic)",
+    "G3-G2 contextual allocation",
+    "G3-G4 placebo control"
+  ],
+  "primary_outcome": "Additional task-level legal pool topology hits beyond baseline, on full registered denominator and same assessor; exact equality/parameter recovery distinct. First-hit consumed resources, Top1, UNKNOWN, cap/domain/numeric failures, source-family uncertainty, full train-only selection metrics. Prediction generalization only in separately authorized frozen evaluation.",
+  "project": "RMI S2.4 Proof-carrying Contextual Composition Search (working name)",
+  "stages": [
+    {
+      "id": "Q0",
+      "purpose": "Read-only verification of new experiment sources and actual artifacts, original A pool reproduction, reciprocal patch, recorded 72 mixed-partial witnesses, 146 syntax diagnostics and 6 overcap cases. Do not infer missing evidence."
+    },
+    {
+      "id": "Q1",
+      "purpose": "Implement one common typed recursive AST compiler. Domain proof and node convention unchanged. Run synthetic syntax/reachability, constant calibration, unit, rank, equivariance and invalid-operation tests. Compare domain proof completeness separately."
+    },
+    {
+      "id": "Q2",
+      "purpose": "Before any new target/score, freeze 30-task pilot via SHA task identities, six per domain, Transform one each of dimensions 2/3/4/5/6/8. Seed and rows same historical registered 150 fit + 50 selection. Pilot for operational reachability/cost; full 240 denominator remains."
+    },
+    {
+      "id": "Q3",
+      "purpose": "Run incremental paired arms with common immutable baseline pool, common added resource ledger, fixed selection MDL. If budget preflight passes, use the frozen same rules on all 240. No new official ID/OOD tuning. Any later full benchmark evaluation requires a new freeze, remains development."
+    },
+    {
+      "id": "Q4",
+      "purpose": "After freeze, independent structure assessor and source-family report; separate same-skeleton calibration diagnostic from fixed-resource algorithm comparison. Existing original topology retained; new conditional equivalence proof separate. Unknown never PASS."
+    }
+  ],
+  "status": "PROPOSED_NOT_REGISTERED_FOR_BENCHMARK_EXECUTION",
+  "stop_rules": "No new legal complete structures => implementation/reachability diagnosis; no G1 improvement => do not assume mathematical impossibility; G3 must beat G2 and G4 in predeclared primary metric under common budget and without increased unaccounted failures before innovation claim. Otherwise stop optimizing credit. All data exposure history remains."
+}
