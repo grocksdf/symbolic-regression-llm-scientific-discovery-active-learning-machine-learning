@@ -73,8 +73,8 @@ def inventory():
     for d in source_scopes:
         if d.exists():
             hints[str(d)]=[p.name for p in d.iterdir() if re.search('nesty|isal|hybrid|restart|qwen',p.name,re.I)]
-    wrapper=H/'PYSR_WRAPPER_RETRY.log'
-    tested=wrapper.exists() and 'PySRRegressor' in wrapper.read_text(errors='replace')
+    wrapper=H/'PYSR_WRAPPER_LOCAL_TEMP.log'
+    tested=wrapper.exists() and 'WRAPPER_OK' in wrapper.read_text(errors='replace')
     return dict(env=env,python=sys.version,available_bytes=memory,memory_minimum=4*2**30,
         local_artifact_hints=hints,source_audits=read(H/'UPSTREAM_SOURCE.json'),
         comparator=dict(NestyNet=dict(status='UNAVAILABLE_LOCAL',reason='Official public source pinned, local checkout and runnable dependency set not found in inspected locations.'),
