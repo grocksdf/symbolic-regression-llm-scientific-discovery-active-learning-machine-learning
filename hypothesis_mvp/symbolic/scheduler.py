@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor, TimeoutError
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass, field, is_dataclass
 from hashlib import sha256
 import json
 import multiprocessing as mp
@@ -64,6 +64,13 @@ class MultiEngineResult:
     evaluation_budget: int = 0
     evaluations_used: int = 0
     isolated_failures: tuple[Mapping[str, Any], ...] = ()
+
+
+class EngineExecutionError(RuntimeError):
+    """Terminal engine failure with all original attempt records preserved."""
+    def __init__(self, message, records):
+        super().__init__(message)
+        self.run_records = tuple(asdict(row) if is_dataclass(row) else dict(vars(row)) for row in records)
 
 
 @dataclass(frozen=True)
@@ -319,10 +326,10 @@ def _refuse_partial_engine_degradation(
     summary = "; ".join(
         f"{row.engine}:{row.status}:{row.error_type}" for row in records
         if row.engine in silent)
-    raise RuntimeError(
+    raise EngineExecutionError(
         "allocated symbolic engine(s) produced no candidate and the run "
         "refused to degrade silently (set FORMULA_ENGINE_ALLOW_DEGRADED=1 to "
-        f"override): {summary}")
+        f"override): {summary}", records)
 
 
 def _aggregate(results: Sequence[EngineResult], budget: int, used: int) -> tuple[EngineResult, ...]:
@@ -418,8 +425,8 @@ class EngineScheduler:
         if not results:
             summary = "; ".join(
                 f"{row.engine}:{row.status}:{row.error_type}" for row in records)
-            raise RuntimeError(
-                "all allocated symbolic engines failed; no fallback was used: " + summary)
+            raise EngineExecutionError(
+                "all allocated symbolic engines failed; no fallback was used: " + summary, records)
         aggregated = _aggregate(results, budget, len(records))
         failures = tuple(asdict(row) for row in records if row.status != "succeeded")
         isolated_failures = _refuse_partial_engine_degradation(records)

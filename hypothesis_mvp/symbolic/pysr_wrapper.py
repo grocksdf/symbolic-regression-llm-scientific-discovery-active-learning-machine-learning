@@ -128,10 +128,13 @@ class PolynomialLassoRegressor(SymbolicRegressor):
         literals reserve sufficient syntax for rendering fitted amplitudes.
         """
         from hypothesis_mvp.discovery.pcpi_adapter import structural_terms
+        from hypothesis_mvp.pcpi.reference.expanded_formula_basis import compile_fixed_formula_support
+        parser = (compile_fixed_formula_support if self.expression_contract ==
+                  "pcpi-expanded-fixed-inner-v1" else structural_terms)
         names = self._poly.get_feature_names_out()
         scores = np.abs(scaled.T @ target)
         if not np.all(np.isfinite(scores)):
-            raise ValueError("nonfinite closed polynomial feature screening")
+            raise ValueError("nonfinite bounded polynomial feature screening")
         order = sorted(range(len(names)), key=lambda i: (-scores[i], i))
         selected, pieces = [], ["-1.2345678901234567e-308"]
         for index in order:
@@ -143,13 +146,13 @@ class PolynomialLassoRegressor(SymbolicRegressor):
                 continue
             proposal = [*pieces, f"(-1.2345678901234567e-308)*{feature}"]
             try:
-                structural_terms(" + ".join(proposal), n_features)
+                parser(" + ".join(proposal), n_features)
             except ValueError:
                 continue
             selected.append(index)
             pieces = proposal
         if not selected:
-            raise ValueError("no feature fits registered closed expression contract")
+            raise ValueError("no feature fits registered bounded expression contract")
         return np.asarray(selected, dtype=int)
 
     def fit(self, X: np.ndarray, y: np.ndarray) -> "PolynomialLassoRegressor":
@@ -160,12 +163,17 @@ class PolynomialLassoRegressor(SymbolicRegressor):
         self._target_scale = max(float(np.std(target)), np.finfo(float).eps)
         normalized_target = (target - self._target_mean) / self._target_scale
         self._selected_features = (self._admit_training_library(scaled, normalized_target, X.shape[1])
-            if self.expression_contract == "pcpi-closed-basis-v1" else np.arange(scaled.shape[1]))
+            if self.expression_contract in {"pcpi-closed-basis-v1", "pcpi-expanded-fixed-inner-v1"}
+            else np.arange(scaled.shape[1]))
         scaled = scaled[:, self._selected_features]
         self._model.fit(scaled, normalized_target)
         self._feature_names = self._poly.get_feature_names_out()[self._selected_features]
-        if self.expression_contract in {
-                "pcpi-closed-basis-v1", "pcpi-expanded-fixed-inner-v1"}:
+        if self.expression_contract == "pcpi-expanded-fixed-inner-v1":
+            from hypothesis_mvp.pcpi.reference.expanded_formula_basis import compile_fixed_formula_support
+            # Use the same raw-AST contract as pre-fit screening and the Bank.
+            # Normalize sklearn's power notation exactly as the scheduler does.
+            compile_fixed_formula_support(self.best_expression().replace("^", "**"), X.shape[1])
+        elif self.expression_contract == "pcpi-closed-basis-v1":
             import sympy as sp
             from hypothesis_mvp.discovery.pcpi_adapter import structural_terms
             structural_terms(str(sp.sympify(self.best_expression())), X.shape[1])
@@ -208,6 +216,7 @@ class PolynomialLassoRegressor(SymbolicRegressor):
                     "pcpi-closed-basis-v1", "pcpi-expanded-fixed-inner-v1"}
                 else "all-polynomial-features"),
             "selected_feature_count": None if self._selected_features is None else len(self._selected_features),
+            "validation_contract": self.expression_contract,
             "lasso_fit_count": 1 if self._feature_names is not None else 0,
             "skill_controls": list(self.skill_controls),
         }

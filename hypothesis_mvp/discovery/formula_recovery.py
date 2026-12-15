@@ -28,7 +28,8 @@ class FormulaNotEvaluable(ValueError):
     """A malformed or unsupported formula is a separate audit outcome."""
 
 
-def _parse(expression: str, input_symbols: Sequence[str], *, truth: bool):
+def _parse(expression: str, input_symbols: Sequence[str], *, truth: bool,
+           max_ast_nodes: int = 256):
     text = str(expression)
     if len(text) > 4096 or not text or not input_symbols:
         raise FormulaNotEvaluable("invalid-expression-budget-or-inputs")
@@ -39,7 +40,9 @@ def _parse(expression: str, input_symbols: Sequence[str], *, truth: bool):
         tree = ast.parse(text, mode="eval")
     except SyntaxError as error:
         raise FormulaNotEvaluable("invalid-expression-syntax") from error
-    if len(list(ast.walk(tree))) > 256:
+    if type(max_ast_nodes) is not int or not 1<=max_ast_nodes<=512:
+        raise FormulaNotEvaluable("invalid-evaluator-node-budget")
+    if len(list(ast.walk(tree))) > max_ast_nodes:
         raise FormulaNotEvaluable("expression-ast-budget")
     inputs = {name: sp.Symbol(f"x{i}") for i, name in enumerate(names)}
     inputs.update({f"x{i}": sp.Symbol(f"x{i}") for i in range(len(names))})

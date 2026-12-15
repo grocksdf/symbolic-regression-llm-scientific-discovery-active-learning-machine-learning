@@ -726,3 +726,7 @@ through this adapter and finalize its contiguous query manifest.
   lifecycle, checkpoint, source-integrity and no-data freeze Gate before one
   user-executed held-out-closed development run; it is not confirmation and a
   negative result remains valid evidence.
+
+## GitHub synchronization
+
+For completed code changes, validate the change, commit the scoped files and push to the corresponding project-owned GitHub branch. Keep credentials, local datasets and sealed evidence out of commits. Record any push failure with the local commit ID.

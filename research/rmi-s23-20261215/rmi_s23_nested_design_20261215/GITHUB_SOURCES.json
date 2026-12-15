@@ -1,0 +1,32 @@
+[
+  {
+    "file": "src/CheckConstraints.jl",
+    "url": "https://github.com/astroautomata/SymbolicRegression.jl/blob/master/src/CheckConstraints.jl",
+    "git_blob_sha": "61947e96be8ed853fa69aed5cfb485c053b429c1"
+  },
+  {
+    "file": "nestynet_sr/sr_search/factorized_search/config.py",
+    "url": "https://github.com/RodrigoIbata/NestyNet_SR/blob/main/nestynet_sr/sr_search/factorized_search/config.py",
+    "git_blob_sha": "3e718f08007075246c138348b3227e1f172515ef"
+  },
+  {
+    "file": "nestynet_sr/sr_search/factorized_search/bridge.py",
+    "url": "https://github.com/RodrigoIbata/NestyNet_SR/blob/main/nestynet_sr/sr_search/factorized_search/bridge.py",
+    "git_blob_sha": "b42d82103a250c6643fdd3e7d4df929cd80a344a"
+  },
+  {
+    "file": "nestynet_sr/run_SR.py",
+    "url": "https://github.com/RodrigoIbata/NestyNet_SR/blob/main/nestynet_sr/run_SR.py",
+    "git_blob_sha": "3a088aea48e47390c3990e7b5284f52dfbdf1f74"
+  },
+  {
+    "file": "core/exploitation.py",
+    "url": "https://github.com/wuxiangdong586-max/RGP/blob/main/core/exploitation.py",
+    "git_blob_sha": "01d710f0dbf49426c8dd65abc37cb966a77df741"
+  },
+  {
+    "file": "core/srl_sr.py",
+    "url": "https://github.com/wuxiangdong586-max/RGP/blob/main/core/srl_sr.py",
+    "git_blob_sha": "e54a9bfd81a4230d7fe96118d0b276ce0f0df218"
+  }
+]

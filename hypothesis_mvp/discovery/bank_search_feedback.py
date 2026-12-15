@@ -44,7 +44,8 @@ def mixture_location_feedback(locations, scales, degrees, log_weights, targets):
     nu, logw, y = (np.asarray(v, dtype=float) for v in (degrees, log_weights, targets))
     if (mu.ndim != 2 or not len(mu) or mu.shape[1] == 0 or scale.shape != mu.shape
             or nu.shape != (mu.shape[1],) or logw.shape != nu.shape or y.shape != (len(mu),)
-            or any(not np.all(np.isfinite(v)) for v in (mu, scale, nu, y))
+            or any(not np.all(np.isfinite(v)) for v in (mu, scale, y))
+            or np.any(np.isnan(nu))
             or np.any(scale <= 0) or np.any(nu <= 0) or np.any(np.isnan(logw))
             or np.any(logw == np.inf) or not np.any(np.isfinite(logw))
             or abs(float(logsumexp(logw))) > 1e-10):
@@ -59,11 +60,14 @@ def mixture_location_feedback(locations, scales, degrees, log_weights, targets):
         z = residual / scale
         ratio = np.empty_like(z)
         small = np.abs(z) <= 1
-        broadcast_nu = np.broadcast_to(nu, z.shape)
+        gaussian = np.isposinf(nu)
+        finite_nu = np.where(gaussian, 1., nu)
+        broadcast_nu = np.broadcast_to(finite_nu, z.shape)
         ratio[small] = z[small] / (broadcast_nu[small] + z[small] ** 2)
         inv = 1. / z[~small]
         ratio[~small] = inv / (1. + broadcast_nu[~small] * inv ** 2)
-        component_score = (nu + 1.) * ratio / scale
+        component_score = (finite_nu + 1.) * ratio / scale
+        component_score[:, gaussian] = z[:, gaussian] / scale[:, gaussian]
         score = np.sum(responsibility * component_score, axis=1)
         map_residual = residual[:, int(np.argmax(logw))]
     if not all(np.all(np.isfinite(v)) for v in (log_density, responsibility, score, map_residual)):

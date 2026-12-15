@@ -142,6 +142,7 @@ class ProviderSettings:
     thinking_type: str = ""
     reasoning_effort: str = ""
     do_sample: bool | None = None
+    retry_empty_content: bool = False
 
     @classmethod
     def from_environment(cls, **overrides: Any) -> "ProviderSettings":
@@ -388,10 +389,18 @@ class ProposalRuntime:
         telemetry["provider_usage_status"] = (
             "reported" if valid_usage else "missing" if usage is None else "invalid")
         choices = body.get("choices") if isinstance(body, dict) else None
-        message = choices[0].get("message") if isinstance(choices, list) and choices else None
+        first = choices[0] if isinstance(choices, list) and choices and isinstance(choices[0], dict) else {}
+        message = first.get("message")
         content = message.get("content") if isinstance(message, dict) else None
+        reason = first.get("finish_reason")
+        telemetry["provider_finish_reason"] = reason if reason in {"stop", "length", "tool_calls", "content_filter", "function_call"} else "unknown"
+        telemetry["provider_content_chars"] = len(content) if isinstance(content,str) else 0
+        thinking = message.get("reasoning_content") if isinstance(message,dict) else None
+        telemetry["provider_reasoning_chars"] = len(thinking) if isinstance(thinking,str) else 0
         if not isinstance(content, str) or not content.strip():
-            raise ProtocolError("provider_content_missing")
+            error = ProtocolError("provider_content_missing")
+            error.provider_telemetry = telemetry
+            raise error
         return content, telemetry
 
     def _request(self, messages: Sequence[Mapping[str, str]], prompt_hash: str) -> tuple[str, dict[str, Any]]:
@@ -416,13 +425,17 @@ class ProposalRuntime:
                 self._telemetry.append(aggregate)
                 return content, aggregate
             except Exception as error:
-                outcome = {"provider_attempt_index": attempt, "provider_error": repr(error)}
+                outcome = {**getattr(error, "provider_telemetry", {}),
+                           "provider_attempt_index": attempt, "provider_error": repr(error)}
                 outcomes.append(outcome)
                 if isinstance(error, ProtocolError) and str(error) == "provider_content_missing":
-                    # Identical retries cannot repair a completed response whose
-                    # generation mode yielded no answer channel. The registered
-                    # provider mode must be corrected before another protocol.
-                    break
+                    # Legacy fail-fast remains the default. A new protocol may
+                    # opt into a bounded retry for an untruncated empty answer;
+                    # length/filter/tool termination cannot be repaired this way.
+                    if (not self.settings.retry_empty_content
+                            or outcome.get("provider_finish_reason") in {"length", "content_filter", "tool_calls", "function_call"}
+                            or outcome.get("provider_http_status") != 200):
+                        break
                 if "401" in str(error) or "402" in str(error) or "403" in str(error):
                     self._disabled.add(route.key)
                     break
