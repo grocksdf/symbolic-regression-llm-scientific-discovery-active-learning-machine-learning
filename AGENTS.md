@@ -727,6 +727,17 @@ through this adapter and finalize its contiguous query manifest.
   user-executed held-out-closed development run; it is not confirmation and a
   negative result remains valid evidence.
 
+## Research collaboration
+
+For research decisions and multi-domain work, use the project roles under
+`.codex/agents/` and the handoff in `research/governance/README_zh.md`.
+The active research state and original experiment register in the workspace
+remain canonical. Parallelize independent read-only review, assign one writer
+per file, and have an independent reviewer assess any proposed promotion.
+Continue using the original data permissions, source freezes, execution gates,
+evidence boundaries, and delivery workflow. Routine in-scope work can proceed
+without opening a new research case.
+
 ## GitHub synchronization
 
 For completed code changes, validate the change, commit the scoped files and push to the corresponding project-owned GitHub branch. Keep credentials, local datasets and sealed evidence out of commits. Record any push failure with the local commit ID.
